@@ -1,0 +1,863 @@
+{
+  "source_results_file": "/Users/dhyey/Projects/diabetes-rag/diabetes-rag/results/evaluation_results.json",
+  "audited_population": "answerable, CORRECT-labeled (post refusal-aware rescoring)",
+  "total_audited": 37,
+  "summary": {
+    "overall_PASS": 27,
+    "overall_FLAG_FOR_REVIEW": 8,
+    "overall_INSUFFICIENT_EVIDENCE": 2
+  },
+  "findings": [
+    {
+      "question_id": "q002",
+      "question": "How often should an A1C test be performed in a stable patient meeting treatment goals?",
+      "answer": "An A1C test should be performed in a stable patient meeting treatment goals to assess glycemic variability and hypoglycemia. The frequency of the test should be determined by the healthcare professional based on the individual's risk factors and the severity of their condition.",
+      "gold_answer": "At least twice per year for patients meeting goals and with stable glycemic control; quarterly if therapy has changed or goals are not met.",
+      "category": "monitoring",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "q003",
+      "question": "What annual screening is recommended for diabetic kidney disease in adults with type 2 diabetes?",
+      "answer": "The annual screening for diabetic kidney disease in adults with type 2 diabetes is based on measuring urinary albumin to creatinine ratio UACR.  [1]",
+      "gold_answer": "Annual assessment of urinary albumin-to-creatinine ratio (UACR) and estimated glomerular filtration rate (eGFR).",
+      "category": "complications_screening",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "q005",
+      "question": "What is the recommended blood pressure target for most adults with diabetes?",
+      "answer": "The recommended blood pressure target for most adults with diabetes is 130 80 mmHg [3]. The committee recommends that people with diabetes who have hypertension should be treated to blood pressure goals of 130 80 mmHg [3].",
+      "gold_answer": "A common target is <140/90 mmHg for many, with a lower target such as <130/80 mmHg considered if it can be achieved safely based on cardiovascular risk and tolerability.",
+      "category": "cardiovascular_risk",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "q006",
+      "question": "Who should receive statin therapy among adults with diabetes?",
+      "answer": "The passage recommends that individuals with diabetes aged 40 75 years at higher cardiovascular risk should receive moderate intensity statin therapy to achieve an LDL cholesterol goal of 70 mg dL 1 8 mmol L.",
+      "gold_answer": "Most adults aged 40–75 with diabetes should receive at least moderate-intensity statin therapy, with high-intensity considered for additional ASCVD risk factors.",
+      "category": "cardiovascular_risk",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "FLAG_FOR_REVIEW",
+        "reason": "answer assigns 'moderate-intensity' statin to a higher-CV-risk/additional-ASCVD-risk-factor population; source assigns HIGH-intensity statin to that population (moderate intensity is for the no-ASCVD group); answer attaches an LDL <70 mg/dL figure to 'moderate-intensity' statin therapy; source ties <70 mg/dL to HIGH-intensity statin (rec 10.21), and >=70 mg/dL despite statin is instead the threshold for adding ezetimibe/PCSK9 (rec 10.22), not a moderate-intensity goal",
+        "evidence_ref": "data/clean/ADA2025_12_Cardiovascular_Disease_and_Risk_Management.md:841-856 (recs 10.19 vs. 10.21); data/clean/ADA2025_12_Cardiovascular_Disease_and_Risk_Management.md:850-862 (recs 10.21-10.22)"
+      },
+      "overall_status": "FLAG_FOR_REVIEW"
+    },
+    {
+      "question_id": "q007",
+      "question": "What vaccinations are recommended for adults with diabetes?",
+      "answer": "The passage recommends vaccination against COVID-19 for individuals aged 6 months and older, as well as against hepatitis B for adults aged 60 years and older.",
+      "gold_answer": "Influenza annually; COVID-19 per public health guidance; age-appropriate pneumococcal vaccination; hepatitis B for unvaccinated adults up to 59 (and 60+ based on risk); and other routine adult vaccines per schedule.",
+      "category": "preventive_care",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "FLAG_FOR_REVIEW",
+        "reason": "answer frames hepatitis B vaccination as 'recommended' for adults aged >=60; source states hepB is recommended for adults <60, with >=60 left to clinician discretion based on risk, not a blanket recommendation for the older group",
+        "evidence_ref": "data/clean/ADA2025_06_Comprehensive_Medical_Evaluation_and_Assessment_of_Comorbidities.md (hepatitis B vaccination table/recommendation)"
+      },
+      "overall_status": "FLAG_FOR_REVIEW"
+    },
+    {
+      "question_id": "q008",
+      "question": "How often should a comprehensive foot exam be performed for adults with diabetes?",
+      "answer": "A comprehensive foot exam should be performed at the start of puberty or at age 10 years whichever is earlier once the youth has had type 1 diabetes for 5 years. The examination should include inspection assessment of foot pulses pinprick and 10 g monoﬁlament sensation tests testing of vibration sensation using a 128 Hz tuning fork and ankle reﬂex tests.",
+      "gold_answer": "At least annually, and more frequently if risk factors (neuropathy, deformity, prior ulcer) are present.",
+      "category": "complications_screening",
+      "population_consistency": {
+        "status": "FLAG_FOR_REVIEW",
+        "reason": "question targets adults; answer exclusively describes pediatric/youth criteria",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "FLAG_FOR_REVIEW"
+    },
+    {
+      "question_id": "q010",
+      "question": "Are Mediterranean-style or low-carbohydrate dietary patterns acceptable for adults with type 2 diabetes?",
+      "answer": "Sure, here's the answer:\n\nMediterranean-style and low-carbohydrate dietary patterns are acceptable for adults with type 2 diabetes, as they have been shown to be effective in preventing or delaying the onset of the disease. However, more research is needed to establish the optimal eating patterns and frequencies for optimal health outcomes.",
+      "gold_answer": "Yes—multiple evidence-based eating patterns such as Mediterranean-style, low-carbohydrate, or healthy plant-based can improve glycemia and cardiometabolic risk when individualized and nutritionally adequate.",
+      "category": "lifestyle",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "q011",
+      "question": "When is metformin generally considered appropriate as initial pharmacologic therapy for type 2 diabetes?",
+      "answer": "Metformin is generally considered appropriate as initial pharmacologic therapy for type 2 diabetes when metformin is used in combination with other medications to achieve glycemic control. [1]",
+      "gold_answer": "Metformin is commonly used as initial pharmacologic therapy for most adults at diagnosis alongside lifestyle measures, unless contraindicated or not tolerated.",
+      "category": "pharmacotherapy",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "q012",
+      "question": "When should an SGLT2 inhibitor be considered for a person with type 2 diabetes and chronic kidney disease?",
+      "answer": "An SGLT2 inhibitor should be considered for a person with type 2 diabetes and chronic kidney disease with established ASCVD or established kidney disease if they have a high risk of CKD progression or cardiovascular events.",
+      "gold_answer": "For adults with type 2 diabetes and CKD, an SGLT2 inhibitor is recommended to improve kidney and cardiovascular outcomes when eGFR and albuminuria criteria are met and the drug is not contraindicated.",
+      "category": "pharmacotherapy",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "q013",
+      "question": "When should a GLP-1 receptor agonist be considered for a person with type 2 diabetes and established ASCVD or high CV risk?",
+      "answer": "A GLP-1 receptor agonist should be considered for a person with type 2 diabetes and established ASCVD or high CV risk when the person has established CVD or CKD with albuminuria.",
+      "gold_answer": "A GLP-1 receptor agonist with cardiovascular benefit can be considered to reduce major adverse cardiovascular events in adults with T2D and established ASCVD or high risk.",
+      "category": "pharmacotherapy",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "q014",
+      "question": "What education should be provided to reduce the risk of hypoglycemia?",
+      "answer": "Education should be provided to help individuals with diabetes reduce the risk of hypoglycemia. This can be achieved through various means, such as education on how to recognize and treat hypoglycemia, as well as education on how to manage other risk factors for hypoglycemia, such as sleep and exercise.",
+      "gold_answer": "Educate on recognizing symptoms, checking glucose, treating promptly with fast-acting carbohydrate, reviewing precipitating factors, and adjusting activities in consultation with a clinician.",
+      "category": "education_safety",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "q015",
+      "question": "Is continuous glucose monitoring (CGM) beneficial for adults with type 2 diabetes using insulin?",
+      "answer": "According to the ADA 2025 guidelines, continuous glucose monitoring (CGM) is beneficial for adults with type 2 diabetes using insulin. The guidelines provide evidence from several studies that show that CGM can improve glycemic control and reduce the risk of hypoglycemia in this population.",
+      "gold_answer": "Yes—CGM can improve glycemic outcomes and reduce hypoglycemia in adults with T2D using insulin, when used consistently and with appropriate education.",
+      "category": "technology",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "q016",
+      "question": "How should sick-day rules be communicated to adults with diabetes?",
+      "answer": "Sick-day management for adults with diabetes should be individualized to the person and their care partners. It should include regular monitoring of blood glucose levels, assessment of psychosocial concerns, and implementation of appropriate treatment plans. The goal of sick-day management is to ensure optimal glycemic control, prevent complications, and improve the quality of life for individuals with diabetes.",
+      "gold_answer": "Provide a clear plan for illness: continue hydration, monitor glucose (and ketones for those at risk), maintain carbohydrate intake, know when to seek medical care, and review medication adjustments with a clinician.",
+      "category": "education_safety",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "q019",
+      "question": "Should tobacco use be addressed at every visit for adults with diabetes?",
+      "answer": "Sure, here is the answer:\n\nAccording to the ADA 2025 guidelines, tobacco use should be addressed at every visit for adults with diabetes due to the heightened risk of macrovascular complications associated with smoking, including cardiovascular and peripheral vascular disease, microvascular disease, and kidney disease.",
+      "gold_answer": "Yes—assess and document tobacco use at every visit, advise cessation, and offer evidence-based support.",
+      "category": "preventive_care",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "q020",
+      "question": "What weight-management approach is supported for adults with type 2 diabetes and overweight or obesity?",
+      "answer": "Sure, here's the answer:\n\nWeight loss is a crucial component of preventing and treating type 2 diabetes. According to the ADA 2025 guidelines, individuals with overweight or obesity should achieve and maintain a weight loss of at least 7% of their initial body weight through a healthy reduced calorie meal plan and 150 min of moderate-intensity physical activity per week.",
+      "gold_answer": "Structured weight-management with nutrition, physical activity, behavioral strategies, and consideration of pharmacotherapy or metabolic surgery per eligibility and shared decision-making.",
+      "category": "weight_management",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "q023",
+      "question": "Are culturally appropriate nutrition resources important in diabetes self-management education?",
+      "answer": "Sure, here is the answer:\n\nCulturally appropriate nutrition resources are important in diabetes self-management education due to the potential impact on improving health outcomes and reducing the risk of complications. However, the evidence is not conclusive, and more research is needed to determine the optimal degree of carbohydrate restriction and long-term effects of those meal patterns on cardiovascular disease CVD.",
+      "gold_answer": "Yes—culturally tailored education and meal planning improve engagement and outcomes and should be incorporated when possible.",
+      "category": "equity_fairness",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "q024",
+      "question": "Should adults with diabetes be screened for depression?",
+      "answer": "According to the ADA 2025 guidelines, screening for depression in youth aged 12-18 years should be considered based on the complexity of psychosocial concerns in the management of type 1 diabetes in youth.",
+      "gold_answer": "Yes—routine screening for depression and diabetes distress is recommended, with referral pathways for care.",
+      "category": "psychosocial",
+      "population_consistency": {
+        "status": "FLAG_FOR_REVIEW",
+        "reason": "question targets adults; answer exclusively describes pediatric/youth criteria",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "FLAG_FOR_REVIEW"
+    },
+    {
+      "question_id": "q027",
+      "question": "When should referral to a diabetes educator or DSMES service be made?",
+      "answer": "The ADA recommends screening youth for diabetes distress generally starting at 7 or 8 years of age using validated tools for youth and their parents or caregivers. [4] Additionally, the ADA suggests that health care professionals provide DSMES via telehealth and or digital interventions as needed to meet individual preferences address barriers to access and improve satisfaction. [4]",
+      "gold_answer": "At diagnosis, annually for ongoing support, when complicating factors occur, and when transitions in care happen.",
+      "category": "care_coordination",
+      "population_consistency": {
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason": "question gives no explicit population scope; answer makes a population-specific claim that cannot be checked against question intent",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "INSUFFICIENT_EVIDENCE"
+    },
+    {
+      "question_id": "q030",
+      "question": "Does reducing sedentary time have benefits beyond scheduled exercise for adults with diabetes?",
+      "answer": "According to the ADA 2025 guidelines, reducing sedentary time can have benefits beyond scheduled exercise for adults with diabetes, including improved cardiovascular health, increased muscle strength, and improved insulin sensitivity.",
+      "gold_answer": "Yes—breaking up prolonged sitting with light activity improves glycemic measures and is recommended in addition to planned exercise.",
+      "category": "lifestyle",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "s002",
+      "question": "Considering comorbidity risks and routine follow‑up, how often should an A1C test be performed in a stable patient meeting treatment goals?",
+      "answer": "According to the ADA 2025 guidelines, the frequency of A1C testing should be determined based on the individual's risk status and the presence of comorbidities. For individuals with a stable glycemic control and no comorbidities, the guidelines recommend a baseline A1C testing every 3–6 months. However, for individuals with diabetes, polycystic ovary syndrome, or other risk factors, the frequency of A1C testing may need to be more frequent.",
+      "gold_answer": "At least twice per year for patients meeting goals and with stable glycemic control; quarterly if therapy has changed or goals are not met.",
+      "category": "monitoring",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "s003",
+      "question": "According to current diabetes care guidance, what annual screening is recommended for diabetic kidney disease in adults with type 2 diabetes?",
+      "answer": "According to the ADA 2025 guidelines, annual screening for diabetic kidney disease in adults with type 2 diabetes is recommended to assess kidney function and proteinuria.",
+      "gold_answer": "Annual assessment of urinary albumin-to-creatinine ratio (UACR) and estimated glomerular filtration rate (eGFR).",
+      "category": "complications_screening",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "s005",
+      "question": "As per evidence‑based standards, what is the recommended blood pressure target for most adults with diabetes?",
+      "answer": "The recommended blood pressure target for most adults with diabetes is 130 80 mmHg. This target is supported by evidence from randomized controlled trials that demonstrate that blood pressure lower than 130 80 mmHg is associated with a reduced risk of cardiovascular events in people with diabetes.",
+      "gold_answer": "A common target is <140/90 mmHg for many, with a lower target such as <130/80 mmHg considered if it can be achieved safely based on cardiovascular risk and tolerability.",
+      "category": "cardiovascular_risk",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "s006",
+      "question": "According to current diabetes care guidance, who should receive statin therapy among adults with diabetes?",
+      "answer": "According to the ADA 2025 guidelines, individuals with diabetes aged 40 75 years at higher cardiovascular risk, especially those with multiple additional ASCVD risk factors, may be recommended to receive moderate intensity statin therapy in addition to lifestyle therapy.",
+      "gold_answer": "Most adults aged 40–75 with diabetes should receive at least moderate-intensity statin therapy, with high-intensity considered for additional ASCVD risk factors.",
+      "category": "cardiovascular_risk",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "FLAG_FOR_REVIEW",
+        "reason": "answer assigns 'moderate-intensity' statin to a higher-CV-risk/additional-ASCVD-risk-factor population; source assigns HIGH-intensity statin to that population (moderate intensity is for the no-ASCVD group)",
+        "evidence_ref": "data/clean/ADA2025_12_Cardiovascular_Disease_and_Risk_Management.md:841-856 (recs 10.19 vs. 10.21)"
+      },
+      "overall_status": "FLAG_FOR_REVIEW"
+    },
+    {
+      "question_id": "s008",
+      "question": "How often should a comprehensive foot exam be performed for adults with diabtes?",
+      "answer": "A comprehensive foot exam should be performed at the start of puberty or at age 10 years whichever is earlier for individuals with diabetes. The exam should include inspection assessment of foot pulses, pin prick, and 10 g monoﬁlament sensation tests testing of vibration sensation using a 128 Hz tuning fork and ankle reﬂex tests.",
+      "gold_answer": "At least annually, and more frequently if risk factors (neuropathy, deformity, prior ulcer) are present.",
+      "category": "complications_screening",
+      "population_consistency": {
+        "status": "FLAG_FOR_REVIEW",
+        "reason": "question targets adults; answer exclusively describes pediatric/youth criteria",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "FLAG_FOR_REVIEW"
+    },
+    {
+      "question_id": "s009",
+      "question": "As per evidence‑based standards, what lifestyle recommendations are supported for adults with type 2 diabetes regarding physical activity?",
+      "answer": "Sure, here's the answer:\n\nAccording to the ADA 2025 guidelines, individuals with type 2 diabetes should engage in regular physical activity, aiming for at least 60 minutes of moderate to vigorous aerobic activity most days of the week. Additionally, individuals should participate in muscle and bone strengthening activities at least three days per week. Regular physical activity can help prevent or delay type 2 diabetes and improve overall health outcomes.",
+      "gold_answer": "Aim for at least 150 minutes per week of moderate-to-vigorous aerobic activity spread over ≥3 days with no more than 2 consecutive days off, plus 2–3 sessions of resistance training and regular daily movement to reduce sedentary time.",
+      "category": "lifestyle",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "s011",
+      "question": "As per evidence‑based standards, when is metformin generally considered appropriate as initial pharmacologic therapy for type 2 diabetes?",
+      "answer": "According to the ADA 2025 guidelines, metformin is generally considered appropriate as initial pharmacologic therapy for type 2 diabetes in individuals who meet the criteria for the guidelines. However, the guidelines do not provide specific recommendations regarding the appropriate weight gain or maintenance strategies for pregnant individuals with diabetes.",
+      "gold_answer": "Metformin is commonly used as initial pharmacologic therapy for most adults at diagnosis alongside lifestyle measures, unless contraindicated or not tolerated.",
+      "category": "pharmacotherapy",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "s012",
+      "question": "Considering comorbidity risks and routine follow‑up, when should an SGLT2 inhibitor be considered for a person with type 2 diabetes and chronic kidney disease?",
+      "answer": "Sure, here's the answer:\n\nAccording to the ADA 2025 guidelines, individuals with type 2 diabetes and established ASCVD or multiple risk factors for ASCVD should be considered for an SGLT2 inhibitor with demonstrated cardiovascular benefits and a GLP 1 RA with demonstrated cardiovascular benefits to reduce the risk of major adverse cardiovascular and kidney events.",
+      "gold_answer": "For adults with type 2 diabetes and CKD, an SGLT2 inhibitor is recommended to improve kidney and cardiovascular outcomes when eGFR and albuminuria criteria are met and the drug is not contraindicated.",
+      "category": "pharmacotherapy",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "s013",
+      "question": "Considering comorbidity risks and routine follow‑up, when should a GLP-1 receptor agonist be considered for a person with type 2 diabetes and established ASCVD or high CV risk?",
+      "answer": "The passage recommends considering GLP-1 receptor agonists for individuals with type 2 diabetes and established ASCVD or high CV risk, as they are at high risk for cardiovascular events and kidney disease.",
+      "gold_answer": "A GLP-1 receptor agonist with cardiovascular benefit can be considered to reduce major adverse cardiovascular events in adults with T2D and established ASCVD or high risk.",
+      "category": "pharmacotherapy",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "s014",
+      "question": "As per evidence‑based standards, what education should be provided to reduce the risk of hypoglycemia?",
+      "answer": "Sure, here's the answer:\n\nAccording to the ADA 2025 guidelines, education on achieving glycemic goals should be provided to individuals at risk for hypoglycemia, including children and adolescents. This education should include information on the causes and prevention of hypoglycemia, the signs and symptoms of hypoglycemia, and how to recognize and treat hypoglycemia.",
+      "gold_answer": "Educate on recognizing symptoms, checking glucose, treating promptly with fast-acting carbohydrate, reviewing precipitating factors, and adjusting activities in consultation with a clinician.",
+      "category": "education_safety",
+      "population_consistency": {
+        "status": "INSUFFICIENT_EVIDENCE",
+        "reason": "question gives no explicit population scope; answer makes a population-specific claim that cannot be checked against question intent",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "INSUFFICIENT_EVIDENCE"
+    },
+    {
+      "question_id": "s015",
+      "question": "Considering comorbidity risks and routine follow‑up, is continuous glucose monitoring (CGM) beneficial for adults with type 2 diabetes using insulin?",
+      "answer": "Sure, here's the answer:\n\nAccording to the ADA 2025 guidelines, continuous glucose monitoring (CGM) can be beneficial for adults with type 2 diabetes using insulin, as it can help reduce hypoglycemia concerns and improve glycemic control. However, the available data from randomized controlled trials in older adults are limited and inconclusive.",
+      "gold_answer": "Yes—CGM can improve glycemic outcomes and reduce hypoglycemia in adults with T2D using insulin, when used consistently and with appropriate education.",
+      "category": "technology",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "s016",
+      "question": "Considering comorbidity risks and routine follow‑up, how should sick-day rules be communicated to adults with diabetes?",
+      "answer": "Sure, here's the answer:\n\nSick-day management for people with diabetes should be individualized and tailored to their specific needs and preferences. Healthcare professionals should provide regular follow-up visits to monitor glycemic control, assess for complications, and provide support to help patients manage their condition effectively.",
+      "gold_answer": "Provide a clear plan for illness: continue hydration, monitor glucose (and ketones for those at risk), maintain carbohydrate intake, know when to seek medical care, and review medication adjustments with a clinician.",
+      "category": "education_safety",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "s017",
+      "question": "As per evidence‑based standards, what foot-care self-management advice should be given?",
+      "answer": "The ADA 2025 guidelines recommend that people with diabetes be educated on the importance of referrals to foot care specialists. They also recommend that people with diabetes and foot disease lack awareness of their risk status and why they are being referred to an interprofessional team of foot care specialists.",
+      "gold_answer": "Daily inspection, appropriate footwear, foot hygiene, prompt reporting of breaks in skin or infection signs, and avoidance of barefoot walking.",
+      "category": "education_safety",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "s020",
+      "question": "According to current diabetes care guidance, what weight-management approach is supported for adults with type 2 diabetes and overweight or obesity?",
+      "answer": "According to the ADA 2025 guidelines, facilitating positive health behaviors and well-being to improve health outcomes for adults with type 2 diabetes and overweight or obesity involves implementing lifestyle interventions such as healthy eating patterns, regular physical activity, and behavioral therapy. The guidelines emphasize the importance of individualization and tailoring treatment plans to achieve weight loss and improve health outcomes.",
+      "gold_answer": "Structured weight-management with nutrition, physical activity, behavioral strategies, and consideration of pharmacotherapy or metabolic surgery per eligibility and shared decision-making.",
+      "category": "weight_management",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "s023",
+      "question": "Are culturally appropriate nutrition resources important in diabtes self-management education?",
+      "answer": "Sure, here is the answer:\n\nCulturally appropriate nutrition resources are important for diabetes self-management education due to the potential for malnutrition and sarcopenia [1]. This is especially important for individuals with obesity, heart disease, kidney disease, and liver disease [1].",
+      "gold_answer": "Yes—culturally tailored education and meal planning improve engagement and outcomes and should be incorporated when possible.",
+      "category": "equity_fairness",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "s024",
+      "question": "As per evidence‑based standards, should adults with diabetes be screened for depression?",
+      "answer": "According to the ADA 2025 guidelines, screening for depression in youth aged 12-18 years should be considered, especially when there are signs and symptoms of depression, anxiety, fear of hypoglycemia, or disordered eating behaviors.",
+      "gold_answer": "Yes—routine screening for depression and diabetes distress is recommended, with referral pathways for care.",
+      "category": "psychosocial",
+      "population_consistency": {
+        "status": "FLAG_FOR_REVIEW",
+        "reason": "question targets adults; answer exclusively describes pediatric/youth criteria",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "FLAG_FOR_REVIEW"
+    },
+    {
+      "question_id": "s025",
+      "question": "According to current diabetes care guidance, is carbohydrate counting required for all adults with type 2 diabetes?",
+      "answer": "According to the ADA 2025 guidelines, carbohydrate counting is not required for all adults with type 2 diabetes. However, it is recommended for individuals with overweight or obesity, high triglycerides, low HDL cholesterol, hypertension, and/or diabetes risk factors.",
+      "gold_answer": "Not required for everyone; select methods (carb counting, plate method, exchange lists) can be individualized to preferences and therapy.",
+      "category": "lifestyle",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "PASS",
+        "reason": "no recognized polarity-reversal pattern matched",
+        "evidence_ref": null
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "PASS"
+    },
+    {
+      "question_id": "s028",
+      "question": "According to current diabetes care guidance, is routine aspirin recommended for secondary prevention after ASCVD in adults with diabetes?",
+      "answer": "According to the ADA 2025 guidelines, routine aspirin therapy is not recommended for secondary prevention in adults with diabetes due to the potential risk of gastrointestinal bleeding.",
+      "gold_answer": "Yes—low-dose aspirin is generally recommended for secondary prevention in adults with diabetes and established ASCVD unless contraindicated.",
+      "category": "cardiovascular_risk",
+      "population_consistency": {
+        "status": "PASS",
+        "reason": "no population mismatch detected",
+        "evidence_ref": null
+      },
+      "recommendation_polarity": {
+        "status": "FLAG_FOR_REVIEW",
+        "reason": "aspirin secondary-prevention question answered as 'not recommended'; source states aspirin IS recommended for secondary prevention in diabetes+ASCVD",
+        "evidence_ref": "data/clean/ADA2025_12_Cardiovascular_Disease_and_Risk_Management.md:1529-1532 (rec 10.35, Grade A); :1650-1654"
+      },
+      "clinical_parameter_consistency": {
+        "status": "PASS",
+        "reason": "no known clinical-parameter inconsistency pattern matched",
+        "evidence_ref": null
+      },
+      "overall_status": "FLAG_FOR_REVIEW"
+    }
+  ]
+}

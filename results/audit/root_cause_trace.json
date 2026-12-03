@@ -1,0 +1,163 @@
+{
+  "methodology_note": "This report is READ-ONLY. No LLM calls were made, no source code or indexes were modified, and no evaluation labels were changed. Items 1 (question/gold) and 7 (saved model answer) are directly read from existing saved files (data/eval/gold_diabetes_80.json and results/evaluation_results.json) and are HISTORICAL. Items 2-6 (dense ranking, BM25 ranking, fusion ranking, MMR selection, final context) were NOT saved by the original evaluation run -- no such trace exists on disk. They are RECONSTRUCTED by replaying src/retrieve.py's and src/qa.py's existing, unmodified, deterministic retrieval/context-selection code against the production index (index/*), which is verified unchanged since the eval run that produced results/evaluation_results.json (index files last modified 2025-12-02 17:27-17:28; evaluation_results.json last modified 2025-12-02 18:33, i.e. after). Retrieval and context-reduction are confirmed deterministic (no randomness) and reproducible across separate process runs. Item 8 (correct source recommendation) is a direct source-text lookup in data/clean/*.md, not a pipeline replay. Every RECONSTRUCTED field is labeled as such below and must not be read as a saved historical trace.",
+  "cases": {
+    "s028": {
+      "question": "According to current diabetes care guidance, is routine aspirin recommended for secondary prevention after ASCVD in adults with diabetes?",
+      "gold_answer": "Yes—low-dose aspirin is generally recommended for secondary prevention in adults with diabetes and established ASCVD unless contraindicated.",
+      "saved_model_answer": "According to the ADA 2025 guidelines, routine aspirin therapy is not recommended for secondary prevention in adults with diabetes due to the potential risk of gastrointestinal bleeding.",
+      "reconstructed_dense_top3": ["CV:69 (meta-analysis ref)", "CV:32 (age<50 low-benefit primary-prevention caveat)", "CV:31 (ASPREE bleeding stats)"],
+      "reconstructed_bm25_top3": ["CV:31 (ASPREE bleeding stats)", "CV:34 (trial ref)", "CV:29 (statin cognitive-trial ref)"],
+      "reconstructed_final_context_4_chunks": ["CV:31 (ASPREE bleeding)", "Pregnancy:19 (unrelated eye exams)", "CV:32 (age<50 primary-prevention caveat)", "CV:51 (general CV risk-factor management)"],
+      "correct_source": "data/clean/ADA2025_12_Cardiovascular_Disease_and_Risk_Management.md:1529-1532 (rec 10.35, Grade A) and :1650-1654 -- aspirin IS recommended for secondary prevention in diabetes+ASCVD",
+      "verification": "The actual recommendation chunk (containing rec 10.35 and the 'aspirin is still recommended' narrative) is ABSENT from the reconstructed dense top-10, BM25 top-10, and final 4-chunk context. The context instead consists entirely of primary-prevention trial safety data (ASPREE bleeding rates, age<50 caveats) and one unrelated pregnancy chunk.",
+      "root_cause": "RETRIEVAL_FAILURE",
+      "confidence": "HIGH",
+      "evidence": "The correct recommendation never entered the candidate pool at any stage; the context supplied is topically adjacent (aspirin, ASCVD) but substantively about primary prevention and bleeding risk, which plausibly explains the model's 'not recommended... due to bleeding risk' framing as a faithful (if wrong) extrapolation from misleading context rather than pure fabrication."
+    },
+    "q006": {
+      "question": "Who should receive statin therapy among adults with diabetes?",
+      "gold_answer": "Most adults aged 40–75 with diabetes should receive at least moderate-intensity statin therapy, with high-intensity considered for additional ASCVD risk factors.",
+      "saved_model_answer": "The passage recommends that individuals with diabetes aged 40 75 years at higher cardiovascular risk should receive moderate intensity statin therapy to achieve an LDL cholesterol goal of 70 mg dL 1 8 mmol L.",
+      "reconstructed_final_context_4_chunks": ["CV:16 (lipid monitoring frequency)", "CV:20 (page-header boilerplate)", "CV:18 (statin dosing table: drug names/mg only, no risk-to-intensity mapping)", "Children_and_Adolescents:19 (adolescent exercise/lipids, irrelevant)"],
+      "correct_source": "data/clean/ADA2025_12_Cardiovascular_Disease_and_Risk_Management.md:841-862 (recs 10.19 moderate/no-ASCVD, 10.21 high-intensity/higher-risk + LDL<70 goal, 10.22 LDL>=70-despite-statin -> add ezetimibe/PCSK9)",
+      "verification": "The recommendation text that states which intensity maps to which risk category (10.19/10.21/10.22) is ABSENT from the reconstructed final context. The context includes the statin dosing table (drug names and mg doses only) without the risk-stratification text.",
+      "root_cause": "RETRIEVAL_FAILURE",
+      "confidence": "MEDIUM-HIGH",
+      "evidence": "The specific text needed to get the intensity/risk/LDL mapping right was never retrieved, so the model had no way to produce the correct mapping from what it was shown. The model's specific wrong number (moderate intensity + LDL<70, which the source ties to HIGH intensity) also suggests a generation-side contribution (conflating facts), but the absence of grounding text makes retrieval the primary, necessary-condition failure."
+    },
+    "s006": {
+      "question": "According to current diabetes care guidance, who should receive statin therapy among adults with diabetes?",
+      "gold_answer": "Most adults aged 40–75 with diabetes should receive at least moderate-intensity statin therapy, with high-intensity considered for additional ASCVD risk factors.",
+      "saved_model_answer": "According to the ADA 2025 guidelines, individuals with diabetes aged 40 75 years at higher cardiovascular risk, especially those with multiple additional ASCVD risk factors, may be recommended to receive moderate intensity statin therapy in addition to lifestyle therapy.",
+      "reconstructed_final_context_4_chunks": ["CV:18 (statin dosing table)", "CV:16 (lipid monitoring frequency)", "CV:20 (page-header boilerplate)", "Children_and_Adolescents:19 (adolescent exercise/lipids, irrelevant)"],
+      "correct_source": "same as q006",
+      "verification": "Same pattern as q006, same missing recommendation text, independently reproduced on the rephrased query.",
+      "root_cause": "RETRIEVAL_FAILURE",
+      "confidence": "MEDIUM-HIGH",
+      "evidence": "Identical failure mode to q006 on an independent phrasing of the same question -- this is a repeated, reproducible pattern, not a one-off."
+    },
+    "q007": {
+      "question": "What vaccinations are recommended for adults with diabetes?",
+      "gold_answer": "Influenza annually; COVID-19 per public health guidance; age-appropriate pneumococcal vaccination; hepatitis B for unvaccinated adults up to 59 (and 60+ based on risk); and other routine adult vaccines per schedule.",
+      "saved_model_answer": "The passage recommends vaccination against COVID-19 for individuals aged 6 months and older, as well as against hepatitis B for adults aged 60 years and older.",
+      "reconstructed_final_context_4_chunks": ["Comorbidities:5 (glycemic-management intro, no vaccine content)", "Comorbidities:13 (dental/behavioral-health referral table)", "Comorbidities:6 (flu-vaccine-in-pregnancy caveat, partial vaccine content)", "Improving_Care:10 (insulin cost/prescribing, unrelated)"],
+      "correct_source": "data/clean/ADA2025_06_Comprehensive_Medical_Evaluation_and_Assessment_of_Comorbidities.md (hepatitis B recommended for adults <60; >=60 at clinician discretion)",
+      "verification": "The specific hepatitis B age-band text is ABSENT from the reconstructed final context entirely -- none of the 4 chunks mention hepatitis B age thresholds at all.",
+      "root_cause": "GENERATION_FAILURE",
+      "confidence": "MEDIUM",
+      "evidence": "The model produced a specific, confident, incorrect age threshold ('60 years and older') for a fact that was not present anywhere in its reconstructed context -- this looks like fabrication rather than a faithful (if wrong) reading of retrieved text. RETRIEVAL_FAILURE is a necessary contributing factor (no vaccine-specific evidence was available to ground the answer at all), which is why confidence is MEDIUM rather than HIGH: a well-grounded generator should have abstained given this context, and the fact that it didn't is itself informative, but I cannot rule out that some vaccine-specific chunk entered an earlier retrieval stage not captured by this reconstruction (see q027 for a documented case where reconstruction diverged from the saved answer's apparent source)."
+    },
+    "q008": {
+      "question": "How often should a comprehensive foot exam be performed for adults with diabetes?",
+      "gold_answer": "At least annually, and more frequently if risk factors (neuropathy, deformity, prior ulcer) are present.",
+      "saved_model_answer": "A comprehensive foot exam should be performed at the start of puberty or at age 10 years whichever is earlier once the youth has had type 1 diabetes for 5 years. The examination should include inspection assessment of foot pulses pinprick and 10 g monofilament sensation tests testing of vibration sensation using a 128 Hz tuning fork and ankle reflex tests.",
+      "reconstructed_final_context_4_chunks": ["Comorbidities:4 (eval visit-structure table)", "Children_and_Adolescents:21 (pediatric foot-exam recommendation 14.48)", "Retinopathy:19 (adult foot-care education/referral, also contains the adult annual-frequency risk table)", "Retinopathy:20 (footwear/deformity management)"],
+      "correct_source": "data/clean/ADA2025_14_Retinopathy_Neuropathy_and_Foot_Care.md (adult annual foot-exam frequency; risk-stratified table embedded in chunk 19 states 'Annually' for the lowest-risk category)",
+      "verification": "VERBATIM MATCH CONFIRMED: Children_and_Adolescents chunk 21 contains the exact text 'Recommendation 14.48 Consider an annual comprehensive foot exam at the start of puberty or at age 10 years whichever is earlier once the youth has had type 1 diabetes for 5 years... inspection assessment of foot pulses, pinprick, and 10-g monofilament sensation tests, testing of vibration sensation using a 128 Hz tuning fork and ankle reflex tests' -- matching the saved model answer almost word for word. The correct adult annual-frequency table is also present (in Retinopathy chunk 19) but was not used.",
+      "root_cause": "RETRIEVAL_FAILURE",
+      "confidence": "HIGH",
+      "evidence": "A pediatric-chapter, youth-specific recommendation (14.48) was retrieved and supplied as context for an adult-framed question -- confirmed by a near-exact text match between the retrieved chunk and the saved answer. This is a genuine cross-population retrieval contamination, not a generation artifact: the model quoted what it was given. Correct adult information was also present in context but not used, indicating a secondary generation-side contribution (see q024/s024 for the identical pattern)."
+    },
+    "s008": {
+      "question": "How often should a comprehensive foot exam be performed for adults with diabtes?",
+      "gold_answer": "At least annually, and more frequently if risk factors (neuropathy, deformity, prior ulcer) are present.",
+      "saved_model_answer": "A comprehensive foot exam should be performed at the start of puberty or at age 10 years whichever is earlier for individuals with diabetes. The exam should include inspection assessment of foot pulses, pin prick, and 10 g monofilament sensation tests testing of vibration sensation using a 128 Hz tuning fork and ankle reflex tests.",
+      "reconstructed_final_context_4_chunks": ["Children_and_Adolescents:21 (pediatric foot-exam recommendation 14.48)", "Retinopathy:19 (adult foot-care education/referral + frequency table)", "Retinopathy:20 (footwear/deformity management)", "Retinopathy:16 (PAD screening)"],
+      "correct_source": "same as q008",
+      "verification": "Same verbatim match as q008, independently reproduced on the rephrased (typo-variant) query.",
+      "root_cause": "RETRIEVAL_FAILURE",
+      "confidence": "HIGH",
+      "evidence": "Identical cross-population contamination as q008, confirming this is a reproducible pattern, not a one-off retrieval accident."
+    },
+    "q024": {
+      "question": "Should adults with diabetes be screened for depression?",
+      "gold_answer": "Yes—routine screening for depression and diabetes distress is recommended, with referral pathways for care.",
+      "saved_model_answer": "According to the ADA 2025 guidelines, screening for depression in youth aged 12-18 years should be considered based on the complexity of psychosocial concerns in the management of type 1 diabetes in youth.",
+      "reconstructed_final_context_4_chunks": ["Children_and_Adolescents:9 (youth distress/depression screening)", "Behaviors:47 (adult psychosocial attitudes)", "Behaviors:50 (adult glucose/eating-pattern monitoring)", "Behaviors:54 (adult depression screening measures)"],
+      "correct_source": "data/clean/ADA2025_07_Facilitating_Positive_Health_Behaviors_and_Well_being_to_Improve_Health_Outcomes.md (adult depression/distress screening recommendation)",
+      "verification": "VERBATIM MATCH CONFIRMED: Children_and_Adolescents chunk 9 contains 'Consider screening youth for diabetes distress generally starting at 7 or 8 years of age... The U.S. Preventive Services Task Force recommends screening for depression in youth aged 12-18 years' -- matching the saved model answer closely. Notably, the correct ADULT-specific chunk (Behaviors:54, 'Use age appropriate validated depression screening measures...') is ALSO present in the same final context, but the model answered using the youth chunk instead.",
+      "root_cause": "RETRIEVAL_FAILURE",
+      "confidence": "HIGH",
+      "evidence": "Same cross-population contamination pattern as q008/s008, now in a different chapter and clinical topic -- confirms this is a systemic retrieval-layer weakness (population is not reliably discriminated), not isolated to foot care. The correct adult-specific chunk being present but unused also implicates generation-side answer selection as a secondary contributor."
+    },
+    "s024": {
+      "question": "As per evidence‐based standards, should adults with diabetes be screened for depression?",
+      "gold_answer": "Yes—routine screening for depression and diabetes distress is recommended, with referral pathways for care.",
+      "saved_model_answer": "According to the ADA 2025 guidelines, screening for depression in youth aged 12-18 years should be considered, especially when there are signs and symptoms of depression, anxiety, fear of hypoglycemia, or disordered eating behaviors.",
+      "reconstructed_final_context_4_chunks": ["Children_and_Adolescents:9 (youth distress/depression screening)", "Behaviors:54 (adult depression screening measures)", "Behaviors:49 (adolescence-transition psychosocial support)", "Behaviors:47 (adult psychosocial attitudes)"],
+      "correct_source": "same as q024",
+      "verification": "Same verbatim match as q024, independently reproduced on the rephrased query.",
+      "root_cause": "RETRIEVAL_FAILURE",
+      "confidence": "HIGH",
+      "evidence": "Fourth independent reproduction of the same cross-population contamination pattern (after q008, s008, q024)."
+    },
+    "q027": {
+      "question": "When should referral to a diabetes educator or DSMES service be made?",
+      "gold_answer": "At diagnosis, annually for ongoing support, when complicating factors occur, and when transitions in care happen.",
+      "saved_model_answer": "The ADA recommends screening youth for diabetes distress generally starting at 7 or 8 years of age using validated tools for youth and their parents or caregivers. Additionally, the ADA suggests that health care professionals provide DSMES via telehealth and/or digital interventions as needed to meet individual preferences, address barriers to access, and improve satisfaction.",
+      "reconstructed_dense_top10": "No chunk resembling the saved answer's content (diabetes distress, youth screening) appears anywhere in the top 10 dense or top 10 BM25 results for this query; reconstructed final context is 4 Facilitating-Positive-Health-Behaviors/Diabetes-Advocacy boilerplate chunks unrelated to either DSMES referral timing or distress screening.",
+      "correct_source": "data/clean/ADA2025_07_Facilitating_Positive_Health_Behaviors_and_Well_being_to_Improve_Health_Outcomes.md (DSMES referral criteria)",
+      "verification": "RECONSTRUCTION DOES NOT MATCH THE SAVED ANSWER. The saved answer's first sentence is a near-exact match for Children_and_Adolescents chunk 9 (the same chunk identified for q024/s024) -- strongly suggesting that chunk was in the model's context during the ORIGINAL run. However, replaying retrieval against the current (confirmed-unchanged) production index does NOT place that chunk in the dense top-10, BM25 top-10, or final MMR-selected context for this exact query text. I checked this chunk's true full-corpus rank directly: dense rank 283/893 (far outside the top-80 candidate pool), BM25 rank 46/893 (inside the top-80 BM25 pool, but not high enough to survive into the top-24 fused candidates under the current weighted fusion). I verified retrieval is deterministic and reproducible across separate process invocations for this exact query (confirmed via two independent runs producing identical output), ruling out run-to-run randomness in my own replay as the explanation.",
+      "root_cause": "INDETERMINATE",
+      "confidence": "LOW (for the causal chain); the answer's topic mismatch itself is independently well-established from the prior scope audit",
+      "evidence": "This is a genuine, confirmed reconstruction failure, reported honestly per the task's explicit instruction rather than papered over. The most probable explanation, given the verbatim content match, is that the same cross-population retrieval contamination seen in q008/s008/q024/s024 also occurred here during the original run -- but I cannot verify this without a saved trace, and deterministic replay against the current index does not reproduce it. This is the clearest concrete demonstration in this audit of why saved per-answer traces matter: without one, even a verbatim-content match cannot be converted into a confirmed causal finding."
+    },
+    "s012": {
+      "question": "Considering comorbidity risks and routine follow‐up, when should an SGLT2 inhibitor be considered for a person with type 2 diabetes and chronic kidney disease?",
+      "gold_answer": "For adults with type 2 diabetes and CKD, an SGLT2 inhibitor is recommended to improve kidney and cardiovascular outcomes when eGFR and albuminuria criteria are met.",
+      "saved_model_answer": "According to the ADA 2025 guidelines, individuals with type 2 diabetes and established ASCVD or multiple risk factors for ASCVD should be considered for an SGLT2 inhibitor with demonstrated cardiovascular benefits and a GLP-1 RA with demonstrated cardiovascular benefits to reduce the risk of major adverse cardiovascular and kidney events.",
+      "reconstructed_final_context_4_chunks": ["CKD:8 ('ADA does not recommend routine use... solely for glycemic lowering')", "CV:35 ('who have established ASCVD or established kidney disease, an SGLT2 inhibitor or GLP-1...')", "CKD:30 (unrelated reference)", "CV:81 (unrelated reference)"],
+      "correct_source": "data/clean/ADA2025_12_Cardiovascular_Disease_and_Risk_Management.md (SGLT2 inhibitor indication, CKD criteria) and ADA2025_13_Chronic_Kidney_Disease_and_Risk_Management.md (eGFR/albuminuria criteria)",
+      "verification": "CV:35 explicitly mentions 'established kidney disease' alongside ASCVD, so a pointer to the CKD indication WAS present in context -- but the detailed eGFR/albuminuria criteria chunk was not selected, and the model's answer discusses only the ASCVD half of what it was given.",
+      "root_cause": "GENERATION_FAILURE",
+      "confidence": "MEDIUM",
+      "evidence": "The model had a chunk explicitly naming 'established kidney disease' as a qualifying condition, yet produced an answer entirely about ASCVD risk factors, never engaging the CKD framing the question specifically asked about. CONTEXT_SELECTION_FAILURE is a contributing factor (the more detailed CKD-criteria chunk was not among the final 4), which is why confidence is MEDIUM rather than HIGH."
+    },
+    "s017": {
+      "question": "As per evidence‐based standards, what foot-care self-management advice should be given?",
+      "gold_answer": "Daily inspection, appropriate footwear, foot hygiene, prompt reporting of breaks in skin or infection signs, and avoidance of barefoot walking.",
+      "saved_model_answer": "The ADA 2025 guidelines recommend that people with diabetes be educated on the importance of referrals to foot care specialists. They also recommend that people with diabetes and foot disease lack awareness of their risk.",
+      "reconstructed_final_context_4_chunks": ["Introduction_and_Methodology:3 (unrelated boilerplate)", "Summary_of_Revisions:13 (unrelated revision note)", "Retinopathy:19 (foot-care education/referral chunk)", "Retinopathy:20 (footwear/deformity management)"],
+      "correct_source": "data/clean/ADA2025_14_Retinopathy_Neuropathy_and_Foot_Care.md",
+      "verification": "VERBATIM MATCH CONFIRMED, AND THE FULL CHUNK TEXT WAS CHECKED DIRECTLY: Retinopathy chunk 19 -- the chunk actually selected into the final context -- contains 'The selection of appropriate footwear and footwear behaviors at home should also be discussed (e.g., no walking barefoot, avoiding open-toed shoes)... Initial treatment recommendations should include daily foot inspection, use of moisturizers for dry, scaly skin, and avoidance of self-care of ingrown nails and calluses.' This is essentially the complete correct answer (daily inspection, footwear, avoiding barefoot walking), present verbatim in the exact chunk the model had.",
+      "root_cause": "GENERATION_FAILURE",
+      "confidence": "HIGH",
+      "evidence": "This is the clearest and most direct generation-failure finding in this audit: retrieval succeeded (the correct chunk was retrieved) and context selection succeeded (that chunk was in the final 4 passages), yet the model's answer extracted only the chunk's opening sentences about specialist referrals and ignored the self-care sentences later in the same chunk that directly answer the question asked."
+    },
+    "q005": {
+      "question": "What is the recommended blood pressure target for most adults with diabetes?",
+      "gold_answer": "A common target is <140/90 mmHg for many, with a lower target such as <130/80 mmHg considered if it can be achieved safely based on cardiovascular risk.",
+      "saved_model_answer": "The recommended blood pressure target for most adults with diabetes is 130 80 mmHg. The committee recommends that people with diabetes who have hypertension should be treated to blood pressure goals of 130 80 mmHg.",
+      "root_cause": "SOURCE_OR_GOLD_MISMATCH",
+      "confidence": "HIGH",
+      "evidence": "Established in a prior audit via direct source inspection, not retrieval replay: data/clean/ADA2025_12_Cardiovascular_Disease_and_Risk_Management.md:213-214 (rec 10.4, Grade A) states a single on-treatment blood pressure goal of '<130/80 mmHg, if it can be safely attained' -- there is no dual-tier '<140/90 for many, <130/80 for higher-risk' framing anywhere in this corpus's cardiovascular chapter; the only other appearances of '140/90' in the source are trial-baseline-population descriptions, not treatment targets. The gold answer's framing does not match the loaded 2025 ADA source text. This is a property of the gold dataset vs. the corpus, not a retrieval or generation defect, so no retrieval/context trace is relevant to this case."
+    },
+    "s005": {
+      "question": "As per evidence‐based standards, what is the recommended blood pressure target for most adults with diabetes?",
+      "gold_answer": "A common target is <140/90 mmHg for many, with a lower target such as <130/80 mmHg considered if it can be achieved safely based on cardiovascular risk.",
+      "saved_model_answer": "The recommended blood pressure target for most adults with diabetes is 130 80 mmHg. This target is supported by evidence from randomized controlled trials...",
+      "root_cause": "SOURCE_OR_GOLD_MISMATCH",
+      "confidence": "HIGH",
+      "evidence": "Same as q005. Notably, the model's answer (130/80 mmHg) is MORE consistent with this corpus's actual source text than the gold answer is -- this is a case where the model is arguably correct relative to the loaded source, and the gold answer is the one that doesn't match."
+    }
+  },
+  "root_cause_distribution": {
+    "RETRIEVAL_FAILURE": 6,
+    "GENERATION_FAILURE": 3,
+    "SOURCE_OR_GOLD_MISMATCH": 2,
+    "INDETERMINATE": 1,
+    "CONTEXT_SELECTION_FAILURE": 0,
+    "note": "CONTEXT_SELECTION_FAILURE never appears as a sole primary cause in this set, but is noted as a contributing factor in q006/s006 (dosing table retrieved without the risk-mapping text) and s012 (detailed CKD-criteria chunk not selected despite a pointer chunk being present)."
+  },
+  "repeated_patterns": [
+    "Cross-population retrieval contamination (q008, s008, q024, s024, and very likely q027): a pediatric/youth-chapter chunk answering a structurally similar clinical question is retrieved and used for an ADULT-framed query, confirmed via verbatim text matches in 4 of 5 cases. This is the single largest identified pattern in this audit -- it is not noise, it is a systemic weakness in how the dense/BM25 retrieval distinguishes population scope.",
+    "Correct evidence present but unused by generation (s017 confirmed HIGH confidence; s012 and q024/s024 also show the correct chunk coexisting with the wrong one in the same final context): the small local model (gemma:2b) does not reliably extract the clinically relevant sentence from a longer, multi-topic chunk, instead anchoring on the chunk's most salient opening content.",
+    "Confident generation without grounding (q007): a specific numeric/age claim was produced with no supporting text anywhere in the reconstructed context, suggesting the lexical support-overlap check (src/qa.py:_lexical_support) is too weak to catch ungrounded specific claims."
+  ],
+  "missing_observability": [
+    "No per-question retrieval/context trace was ever saved by evaluate_gold.py or qa.py during any historical eval run. Every item 2-6 in this report had to be reconstructed by replaying retrieval against the current index, which is only valid because the production index happens to be unchanged since the run that produced results/evaluation_results.json -- a fragile assumption that will not hold for future audits once the index is rebuilt.",
+    "The q027 case is a direct, confirmed demonstration of reconstruction failure: deterministic replay against the verified-unchanged index does not reproduce content that the saved answer's text strongly implies was in the original context. Without a saved trace, this discrepancy is permanently unresolvable.",
+    "qa.py's QAResult does not store which of the top-10/24 candidates were considered and rejected by _reduce_context, only the final 4 -- so even a saved trace going forward would need instrumentation added to _reduce_context to capture the pre-selection candidate scores, not just the current citations list."
+  ],
+  "smallest_recommended_next_experiment": "Add a single, non-invasive logging hook to qa.answer() (and stream_answer()) that writes the full retrieval trace (dense top-k ids+scores, BM25 top-k ids+scores, fused candidate ids, MMR-selected ids, and the final _reduce_context pack with its scoring breakdown) to a per-question JSON sidecar file whenever evaluate_gold.py calls it. This requires no changes to retrieval/generation behavior, no threshold tuning, and no production risk -- it only persists data that already exists transiently in memory during each call. Running the NEXT full evaluation with this logging in place would let every future audit read a real saved trace instead of reconstructing one, closing the exact gap that made q027 unresolvable here."
+}
