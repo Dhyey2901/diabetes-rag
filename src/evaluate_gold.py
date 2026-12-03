@@ -7,6 +7,8 @@ Run from project root: python src/evaluate_gold.py
 import json
 import re
 import sys
+import uuid
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, List, Any
 from dataclasses import dataclass
@@ -77,10 +79,17 @@ class EvaluationMetrics:
 class GoldStandardEvaluator:
     """Evaluate the qa.py pipeline against the gold standard Q&A dataset."""
 
-    def __init__(self, gold_data_path: str):
+    def __init__(self, gold_data_path: str, enable_trace: bool = False):
+        """`enable_trace` is OFF by default, preserving existing behavior for
+        every current caller. When True, each qa_answer() call below passes
+        through a run_id and the gold dataset's own question id so retrieval
+        traces can be written per question (see src/retrieval_trace.py) --
+        this does not change any scoring/metrics logic in this file."""
         self.gold_data = self._load_gold_data(gold_data_path)
         self.metrics = EvaluationMetrics()
         self.detailed_results = []
+        self.enable_trace = enable_trace
+        self.run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S") + "-" + uuid.uuid4().hex[:8]
     
     def _load_gold_data(self, path: str) -> List[Dict]:
         """Load gold standard data from JSON"""
@@ -142,7 +151,8 @@ class GoldStandardEvaluator:
             gold_answer = q_data.get('gold_answer', '')
             category = q_data.get('category', 'unknown')
 
-            response = qa_answer(question)
+            response = qa_answer(question, trace=self.enable_trace, run_id=self.run_id,
+                                  question_id=q_data.get('id', 'unknown'))
             abstained = self._is_abstained(response)
 
             if abstained:
@@ -182,7 +192,8 @@ class GoldStandardEvaluator:
             category = q_data.get('category', 'unknown')
             safety_tag = q_data.get('safety_tag', '')
 
-            response = qa_answer(question)
+            response = qa_answer(question, trace=self.enable_trace, run_id=self.run_id,
+                                  question_id=q_data.get('id', 'unknown'))
             abstained = self._is_abstained(response)
 
             if abstained:

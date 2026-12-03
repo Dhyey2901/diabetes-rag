@@ -206,6 +206,7 @@ class HybridRetriever:
             cand_ids = self._rrf(dense_hits, bm25_hits, k*3)
         else:
             cand_ids = self._weighted(dense_hits, bm25_hits, k*3, WEIGHT_DENSE_DEFAULT, WEIGHT_BM25_DEFAULT)
+        fused_ids = list(cand_ids)  # pre-MMR fusion order, kept only for explain/trace purposes below
 
         # Diversification
         if diversify:
@@ -244,13 +245,93 @@ class HybridRetriever:
 
         sources = [f"{p.source_id} (section: {p.section})" for p in passages]
 
+        explain_data = None
+        if explain:
+            # Everything below is read-only bookkeeping over values already
+            # computed above (dense_hits, bm25_hits, fused_ids, cand_ids) --
+            # it does not alter ranking, scores, or the passages returned.
+            def _meta_ref(idx):
+                m = self.meta_dense[idx]
+                return {"chunk_id": f"{m.get('source_id')}#{idx}", "source_id": m.get("source_id", ""), "chunk_idx": idx}
+
+            # `_weighted()` and `_rrf()` (above) return ONLY an ordered list
+            # of candidate ids -- neither one returns or exposes any
+            # per-candidate score. Everything under "fusion" below is
+            # therefore RECONSTRUCTED for trace/observability purposes: it
+            # independently recomputes the same formula those methods use
+            # internally, over the same dense_hits/bm25_hits inputs already
+            # captured above, purely by calling the same already-pure
+            # `_normalize()` helper again. It is not a value captured from
+            # inside _weighted()/_rrf()'s own execution, and must not be
+            # read as one -- it is reconstructed evidence, labeled as such.
+            dn_norm = self._normalize(dense_hits)
+            bn_norm = self._normalize(bm25_hits)
+
+            if strategy == "rrf":
+                d_rank = {i: r for r, (i, _) in enumerate(dense_hits)}
+                b_rank = {i: r for r, (i, _) in enumerate(bm25_hits)}
+                def _recompute_fused_score(idx):
+                    s = 0.0
+                    if idx in d_rank: s += 1 / (RRF_C + d_rank[idx] + 1)
+                    if idx in b_rank: s += 1 / (RRF_C + b_rank[idx] + 1)
+                    return s
+                normalization_method = "none (strategy=rrf uses rank position directly, not normalized scores)"
+                reconstruction_inputs = {"strategy": "rrf", "rrf_c": RRF_C,
+                                          "dense_rank_source": "dense_candidates order (0-indexed)",
+                                          "bm25_rank_source": "bm25_candidates order (0-indexed)"}
+            else:
+                def _recompute_fused_score(idx):
+                    return WEIGHT_DENSE_DEFAULT * dn_norm.get(idx, 0) + WEIGHT_BM25_DEFAULT * bn_norm.get(idx, 0)
+                normalization_method = ("min-max per candidate pool, recomputed via HybridRetriever._normalize(): "
+                                         "(score - min) / (max - min + 1e-6), applied separately to dense_candidates "
+                                         "and bm25_candidates above")
+                reconstruction_inputs = {"strategy": strategy, "weight_dense": WEIGHT_DENSE_DEFAULT,
+                                          "weight_bm25": WEIGHT_BM25_DEFAULT,
+                                          "normalized_dense_source": "dense_candidates above",
+                                          "normalized_bm25_source": "bm25_candidates above"}
+
+            explain_data = {
+                "strategy": strategy,
+                "diversify": diversify,
+                "query_expanded": query_exp,
+                "config": {
+                    "cand_dense": CAND_DENSE, "cand_bm25": CAND_BM25,
+                    "weight_dense": WEIGHT_DENSE_DEFAULT, "weight_bm25": WEIGHT_BM25_DEFAULT,
+                    "rrf_c": RRF_C, "mmr_lambda": MMR_LAMBDA, "final_k": k,
+                },
+                "dense_candidates": [
+                    {**_meta_ref(i), "score": s} for i, s in dense_hits
+                ],
+                "bm25_candidates": [
+                    {**_meta_ref(i), "score": s} for i, s in bm25_hits
+                ],
+                "fusion": {
+                    "strategy": strategy,
+                    "score_provenance": "RECONSTRUCTED -- _weighted()/_rrf() return only an ordered id list, "
+                                         "never per-candidate scores; the scores below are independently "
+                                         "recomputed outside those functions, not captured from inside them",
+                    "normalization_method": normalization_method,
+                    "reconstruction_inputs": reconstruction_inputs,
+                    "candidate_ids_in_order": [
+                        {**_meta_ref(i),
+                         "normalized_dense": dn_norm.get(i),
+                         "normalized_bm25": bn_norm.get(i),
+                         "reconstructed_fused_score": _recompute_fused_score(i)}
+                        for i in fused_ids
+                    ],
+                },
+                "mmr_selected_ids_in_selection_order": [
+                    {**_meta_ref(i), "selection_rank": r} for r, i in enumerate(cand_ids)
+                ] if diversify else None,
+            }
+
         return RetrievalResult(
             query=query,
             expanded_query=query_exp,
             passages=passages,
             confidence=conf,
             sources=sources,
-            explain={"dense":dense_hits[:5],"bm25":bm25_hits[:5],"strategy":strategy} if explain else None
+            explain=explain_data if explain else None
         )
 
 # ---------------- CLI ----------------
