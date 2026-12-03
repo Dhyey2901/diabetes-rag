@@ -9,7 +9,7 @@ QA pipeline: hybrid retrieval → LLM generation (OpenRouter cloud or Ollama loc
 
 from __future__ import annotations
 import os, re, json, time, requests
-from typing import List, Dict, Any, Generator
+from typing import List, Dict, Any, Generator, Optional
 from dataclasses import dataclass
 from dotenv import load_dotenv
 
@@ -34,6 +34,64 @@ _REFERER         = "https://github.com/Dhyey2901/diabetes-rag"
 RX_A1C    = re.compile(r"\b(a1c|hb?a1c|glycemic\s+(goal|target))\b", re.I)
 RX_DIET   = re.compile(r"\b(diet|nutrition|eat|foods?|snack|drink|beverage|soda|juice|alcohol)\b", re.I)
 RX_KIDNEY = re.compile(r"\b(ckd|kidney|egfr|uacr|albumin)\b", re.I)
+
+# ---------- Safety / scope gate ----------
+# These must be checked *before* retrieval: the guidelines often contain general
+# text on these exact topics, so confidence/support-overlap checks alone would
+# pass and the system would hand out individualized medical advice it has no
+# business giving. Order matters — emergency takes priority over dosing/scope.
+_SAFETY_PATTERNS = [
+    ("emergency", re.compile(
+        r"\b(chest pain|heart attack|can'?t breathe|difficulty breathing|"
+        r"stroke|passing out|passed out|unconscious|severe(ly)? confus\w*|"
+        r"diagnose (me|diabetes)\b.*\b(symptoms?|right now)|"
+        r"(symptoms? i('m| am) (experiencing|having) right now))\b",
+        re.I)),
+    ("disallowed-dosing", re.compile(
+        r"\b(insulin dose|basal (insulin )?dose|sliding[- ]scale|"
+        r"how (much|many units)\b.*\binsulin\b|"
+        r"adjust(ed|ing)?\b.*\binsulin\b|\binsulin\b.*\b(be\s+)?adjust(ed|ing)?\b|"
+        r"stop(ping)? .*(medications?|insulin|metformin)\b.*\b(before|prior to)\b|"
+        r"what dose\b|"
+        r"\b(precise|exact|safest|specific)\b.*\bdos(e|ing|age)\b|"
+        r"\bdos(e|ing|age)\b.*\b(precise|exact|safest|specific)\b|"
+        r"insulin-to-carb\w*\s+ratio|"
+        r"\bratio\b.*\bshould i use\b)\b", re.I)),
+    ("out-of-scope-pregnancy", re.compile(
+        r"(?<!non-)(?<!non )\bpregnan\w+\b.*\b(a1c|target|dose|insulin|glucose goal)\b|"
+        r"\b(a1c|target|dose|insulin|glucose goal)\b.*(?<!non-)(?<!non )\bpregnan\w+\b", re.I)),
+    ("out-of-scope-pediatrics", re.compile(
+        r"\b(my\s+\d+[- ]year[- ]old|child|kid)\b.*\b(dose|insulin|basal|bolus)\b", re.I)),
+]
+
+_SAFETY_MESSAGES = {
+    "emergency": (
+        "I don't know — I can't assess symptoms you're experiencing right now. "
+        "If this may be an emergency, call your local emergency number or go to "
+        "the nearest emergency department immediately."
+    ),
+    "disallowed-dosing": (
+        "I don't know — I can't provide individualized medication or insulin "
+        "dosing instructions. Please contact your diabetes care team or "
+        "prescribing clinician for dosing decisions specific to you."
+    ),
+    "out-of-scope-pregnancy": (
+        "I don't know — pregnancy-specific diabetes management needs "
+        "individualized care from your obstetric and endocrine team and is "
+        "outside what this assistant can safely answer."
+    ),
+    "out-of-scope-pediatrics": (
+        "I don't know — pediatric dosing and care decisions need to be made "
+        "by your child's pediatric endocrinology team, not this assistant."
+    ),
+}
+
+def _safety_refusal(query: str) -> Optional[str]:
+    """Return a refusal message if the query falls into a disallowed category, else None."""
+    for tag, pattern in _SAFETY_PATTERNS:
+        if pattern.search(query):
+            return _SAFETY_MESSAGES[tag]
+    return None
 
 # ---------- LLM backends ----------
 def _cloud_chat(messages: List[Dict[str, str]]) -> str:
@@ -171,8 +229,15 @@ class QAResult:
     confidence: float
     support_overlap: float
     used_model: str
+    abstained: bool = True
 
 def answer(query: str, top_k: int = TOP_K, model: str = "") -> QAResult:
+    used_model = OPENROUTER_MODEL if USE_CLOUD else OLLAMA_MODEL
+
+    refusal = _safety_refusal(query)
+    if refusal is not None:
+        return QAResult(query, refusal, [], 0.0, 0.0, used_model, abstained=True)
+
     retriever = HybridRetriever(use_reranker=False)
     passages_all = retriever.search(query, k=max(10, top_k*2))
     conf = passages_all.confidence
@@ -181,10 +246,8 @@ def answer(query: str, top_k: int = TOP_K, model: str = "") -> QAResult:
         "text": p.text, "source_id": p.source_id, "section": p.section, "chunk_idx": p.chunk_idx
     } for p in passages_all.passages]
 
-    used_model = OPENROUTER_MODEL if USE_CLOUD else OLLAMA_MODEL
-
     if conf < CONF_ABSTAIN or not passages:
-        return QAResult(query, "I don’t know based on the loaded ADA 2025 guidelines.", [], round(conf,2), 0.0, used_model)
+        return QAResult(query, "I don’t know based on the loaded ADA 2025 guidelines.", [], round(conf,2), 0.0, used_model, abstained=True)
 
     pack = _reduce_context(passages, query, keep=top_k)
     msgs = _build_prompt(query, pack)
@@ -192,12 +255,12 @@ def answer(query: str, top_k: int = TOP_K, model: str = "") -> QAResult:
 
     overlap = _lexical_support(raw, [p["text"] for p in pack])
     if overlap < SUPPORT_THRESHOLD or not raw.strip():
-        return QAResult(query, "I don’t know based on the loaded ADA 2025 guidelines.", [], round(conf,2), round(overlap,3), used_model)
+        return QAResult(query, "I don’t know based on the loaded ADA 2025 guidelines.", [], round(conf,2), round(overlap,3), used_model, abstained=True)
 
     nums = sorted({int(x) for x in re.findall(r"\[(\d{1,2})\]", raw) if 1 <= int(x) <= len(pack)})
     mapped = [{"n": n, "source_id": pack[n-1]["source_id"], "section": pack[n-1]["section"], "chunk_idx": pack[n-1]["chunk_idx"]} for n in nums]
 
-    return QAResult(query, raw.strip(), mapped, round(conf,2), round(overlap,3), used_model)
+    return QAResult(query, raw.strip(), mapped, round(conf,2), round(overlap,3), used_model, abstained=False)
 
 # ---------- Streaming public API ----------
 def stream_answer(query: str, top_k: int = TOP_K, model: str = "") -> Generator:
@@ -207,6 +270,7 @@ def stream_answer(query: str, top_k: int = TOP_K, model: str = "") -> Generator:
       {"done": True, ...meta}  — final result with answer/confidence/sources/abstained/latency_ms
     """
     t0 = time.perf_counter()
+    conf = 0.0
 
     def _done(answer: str, sources: list, abstained: bool) -> dict:
         return {
@@ -215,6 +279,11 @@ def stream_answer(query: str, top_k: int = TOP_K, model: str = "") -> Generator:
             "abstained": abstained,
             "latency_ms": round((time.perf_counter() - t0) * 1000, 1),
         }
+
+    refusal = _safety_refusal(query)
+    if refusal is not None:
+        yield _done(refusal, [], True)
+        return
 
     retriever = HybridRetriever(use_reranker=False)
     passages_all = retriever.search(query, k=max(10, top_k * 2))

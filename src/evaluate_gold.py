@@ -132,7 +132,7 @@ class GoldStandardEvaluator:
     
     @staticmethod
     def _is_abstained(result) -> bool:
-        return result.answer.strip().lower().startswith("i don't know")
+        return result.abstained
 
     def _evaluate_answerable(self, questions: List[Dict]):
         confidences = []
