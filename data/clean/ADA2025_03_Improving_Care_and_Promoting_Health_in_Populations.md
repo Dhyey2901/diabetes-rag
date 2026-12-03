@@ -7,13 +7,9 @@ Professional Practice Committee*
 The American Diabetes Association (ADA) “Standards of Care in Diabetes” includes
 the ADA’s current clinical practice recommendations and is intended to provide the
 components of diabetes care, general treatment goals and guidelines, and tools to
-evaluate quality of care. Members of the ADA Professional Practice Committee, an in-
-terprofessional expert committee, are responsible for updating the Standards of Care
-annually, or more frequently as warranted. For a detailed description of ADA stand-
-ards, statements, and reports, as well as the evidence-grading system for ADA’s clini-
-cal practice recommendations and a full list of Professional Practice Committee
-members, please refer to Introduction and Methodology. Readers who wish to com-
-ment on the Standards of Care are invited to do so at professional.diabetes.org/SOC.
+evaluate quality of care. Members of the ADA Professional Practice Committee, an interprofessional expert committee, are responsible for updating the Standards of Care
+annually, or more frequently as warranted. For a detailed description of ADA standards, statements, and reports, as well as the evidence-grading system for ADA’s clinical practice recommendations and a full list of Professional Practice Committee
+members, please refer to Introduction and Methodology. Readers who wish to comment on the Standards of Care are invited to do so at professional.diabetes.org/SOC.
 DIABETES AND POPULATION HEALTH
 Recommendations
 1.1 Ensure treatment decisions are timely, rely on evidence-based guidelines,
@@ -22,12 +18,9 @@ collaboratively with people with or at risk for diabetes and caregivers based
 on individual preferences, prognoses, comorbidities, and informed ﬁnancial
 considerations. B
 1.2 Align approaches to diabetes management with evidence-based care
-models. These models emphasize person-centered team care, integrated long-
-term treatment approaches to diabetes and comorbidities, and ongoing col-
-laborative communication and goal setting between all team members and
+models. These models emphasize person-centered team care, integrated long-term treatment approaches to diabetes and comorbidities, and ongoing collaborative communication and goal setting between all team members and
 with people with diabetes. A
-1.3 Care systems should facilitate in-person and virtual team-based care, in-
-clude those knowledgeable and experienced in diabetes management as part
+1.3 Care systems should facilitate in-person and virtual team-based care, include those knowledgeable and experienced in diabetes management as part
 of the team, and utilize patient registries, decision support tools, proactive
 care planning, and community involvement to meet needs of individuals with
 diabetes. B
@@ -36,8 +29,7 @@ using reliable and relevant data metrics to improve processes of care and
 health outcomes, with attention to care costs, individual preferences and
 goals for care, and treatment burden. B
 1.5 Health systems should adopt a culture of quality improvement, implement
-benchmarking programs, and engage interprofessional teams to support sus-
-tainable and scalable process changes to improve quality of care and health
+benchmarking programs, and engage interprofessional teams to support sustainable and scalable process changes to improve quality of care and health
 outcomes. A
 *A complete list of members of the American
 Diabetes Association Professional PracticeCommittee
@@ -61,80 +53,54 @@ Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
 Population health is deﬁned as “the
-health outcomes of a group of individu-
-als, including the distribution of health
+health outcomes of a group of individuals, including the distribution of health
 outcomes within the group” (1). These
 outcomes can be measured in terms of
 health indicators (mortality, morbidity,
-and functional status), disease epidemiol-
-ogy (incidence and prevalence), and be-
-havioral and metabolic factors (physical
+and functional status), disease epidemiology (incidence and prevalence), and behavioral and metabolic factors (physical
 activity, nutrition, A1C, time in range, etc.)
 (1). Clinical practice recommendations are
 tools for health care professionals who
-seek to improve health across popula-
-tions; however, for optimal outcomes, dia-
-betes care must also be individualized for
+seek to improve health across populations; however, for optimal outcomes, dia-betes care must also be individualized for
 each person with diabetes and for each
 person’s context, as well as across the life
 span. Thus, efforts to improve population
-health will require a combination of pol-
-icy-level, system-level, and person-level
-approaches. With such an integrated ap-
-proach in mind, the American Diabetes
-Association (ADA) highlights the impor-
-tance of person-centered care, deﬁned
-as care that considers an individual’s co-
-morbidities and prognoses; is respectful
-of and responsive to individual preferen-
-ces, needs, and values; and ensures that
+health will require a combination of policy-level, system-level, and person-level
+approaches. With such an integrated approach in mind, the American Diabetes
+Association (ADA) highlights the importance of person-centered care, deﬁned
+as care that considers an individual’s comorbidities and prognoses; is respectful
+of and responsive to individual preferences, needs, and values; and ensures that
 the individual’s values guide all clinical
 decisions (2). Social determinants of
 health (SDOH)—factors often beyond
-an individual’s direct control and poten-
-tially representing lifelong risks—play a
-signiﬁcant role in both clinical and psycho-
-social outcomes. To improve health, sup-
-port overall well-being, and eliminate
+an individual’s direct control and potentially representing lifelong risks—play a
+signiﬁcant role in both clinical and psychosocial outcomes. To improve health, support overall well-being, and eliminate
 disparities, it is crucial to address these
 determinants, particularly for individuals
-from racial and ethnic minority communi-
-ties, underserved geographic areas (rural
+from racial and ethnic minority communities, underserved geographic areas (rural
 or urban), and those facing socioeconomic
-barriers to care and health (3). This sec-
-tion discusses the current state of diabe-
-tes and diabetes care in the U.S. and
-provides guidance for health care profes-
-sionals as well as health systems, commu-
-nity partners, payors, and policymakers on
+barriers to care and health (3). This section discusses the current state of diabetes and diabetes care in the U.S. and
+provides guidance for health care professionals as well as health systems, community partners, payors, and policymakers on
 improving the delivery of diabetes care to
 improve the health of all people at risk
 for or living with diabetes.
-To provide actionable guidance for im-
-proving the care for and health outcomes
+To provide actionable guidance for improving the care for and health outcomes
 of people with and at risk for diabetes,
 this section examines care delivery and
-payment models demonstrated to sup-
-port high-quality, evidence-based care;
+payment models demonstrated to support high-quality, evidence-based care;
 offers guidance on practical strategies for
 system-level improvement; and discusses
 opportunities to expand access to health
 care and diabetes self-management
 education and support (DSMES) through
-telehealth, mobile platforms, interprofes-
-sional team care, and engagement of com-
-munity-based care partners and resources.
+telehealth, mobile platforms, interprofessional team care, and engagement of community-based care partners and resources.
 As SDOH have a central role in diabetes
 burden, management, and outcomes, the
-subsection TAILORING TREATMENT FOR SOCIAL CON-
-TEXT discusses the importance of screening
+subsection TAILORING TREATMENT FOR SOCIAL CONTEXT discusses the importance of screening
 individuals for SDOH, advises on strategies
-to identify disparities in diabetes manage-
-ment and outcomes experienced by at-risk
-populations, and offers actionable guid-
-ance for addressing SDOH and health
-disparities at the individual and popula-
-tion levels.
+to identify disparities in diabetes management and outcomes experienced by at-risk
+populations, and offers actionable guidance for addressing SDOH and health
+disparities at the individual and population levels.
 State of Diabetes Care
 The proportion of people with diabetes
 who achieve recommended A1C, blood
@@ -143,8 +109,7 @@ pressure, and LDL cholesterol levels has
 improvement over time (4,5). In 2015–
 2018 (the most recent time period with
 population-level data available), just 50.5%
-of U.S. community-dwelling adults with di-
-abetes achieved A1C <7% and 75.4%
+of U.S. community-dwelling adults with diabetes achieved A1C <7% and 75.4%
 achieved A1C <8% (5). The goal blood
 pressure of <130/80 mmHg was achieved
 by just 47.7% of adults with diabetes,
@@ -152,27 +117,17 @@ while 70.4% achieved blood pressure
 <140/90 mmHg (5). Lipid goals, deﬁned
 in these studies as non-HDL cholesterol
 <130 mg/dL, was achieved by 55.7% of
-adults with diabetes, and all three risk fac-
-tors were treated to goal in just 22.2% (5).
-Importantly, many people who did not at-
-tain A1C, blood pressure, and lipid goals
-were not receiving any or adequate phar-
-macotherapy for glycemic, hypertension,
-and dyslipidemia management, respec-
-tively, which underscores the urgent need
-for care delivery systems and structural fa-
-cilitators (i.e., health and public health pol-
-icies and payment models) that enable
-timely and equitable delivery of evidence-
-based care and address diabetes preven-
-tion and treatment in communities (5).
+adults with diabetes, and all three risk factors were treated to goal in just 22.2% (5).
+Importantly, many people who did not attain A1C, blood pressure, and lipid goals
+were not receiving any or adequate pharmacotherapy for glycemic, hypertension,
+and dyslipidemia management, respectively, which underscores the urgent need
+for care delivery systems and structural facilitators (i.e., health and public health policies and payment models) that enable
+timely and equitable delivery of evidence-based care and address diabetes prevention and treatment in communities (5).
 Many segments of the population, such as
 children, young adults, and individuals
 with complex health needs, ﬁnancial or
-other social hardships, and/or limited En-
-glish proﬁciency, as well as individuals in
-groups that have been historically marginal-
-ized, face particular challenges to diabetes
+other social hardships, and/or limited English proﬁciency, as well as individuals in
+groups that have been historically marginalized, face particular challenges to diabetes
 management (6–8). A U.S. population–
 based study based on National Health and
 Nutrition Examination Survey (NHANES) data
@@ -180,33 +135,23 @@ showed that younger people with diabetes,
 Mexican American people, non-Hispanic
 Black people, those with a lower level of
 educational attainment, and those who
-are underinsured are most likely to be un-
-dertreated, particularly for glycemic man-
-agement (5).
-Gaps and disparities in diabetes man-
-agement and outcomes are also preva-
-lent among youth with diabetes in the
+are underinsured are most likely to be undertreated, particularly for glycemic management (5).
+Gaps and disparities in diabetes management and outcomes are also prevalent among youth with diabetes in the
 U.S. Data from SEARCH for Diabetes in
-Youth (SEARCH), a population-based reg-
-istry network of ﬁve centers across ﬁve
+Youth (SEARCH), a population-based registry network of ﬁve centers across ﬁve
 U.S. states, showed that in 2014–2019,
 mean A1C was 9.1% (SD 2.0) among
-youth and young adults with type 1 dia-
-betes and 8.9% (SD 2.9) in youth and
+youth and young adults with type 1 dia-betes and 8.9% (SD 2.9) in youth and
 young adults with type 2 diabetes; these
 values increased from 8.5% (SD 1.5) and
 8.4% (SD 2.8), respectively, in 2002–2007
 (9). In youth and young adults with type 1
 diabetes, identifying as a non-Hispanic
-Black person or a Native American per-
-son (compared with identifying as a non-
-Hispanic White person), being younger,
+Black person or a Native American person (compared with identifying as a non-Hispanic White person), being younger,
 not being treated with insulin pump
-therapy, and having low annual house-
-hold income were associated with a
+therapy, and having low annual household income were associated with a
 higher A1C level (9). Data from the T1D
-Exchange Quality Improvement Collabora-
-tive (T1DX-QI), a learning health network
+Exchange Quality Improvement Collaborative (T1DX-QI), a learning health network
 of pediatric and adult centers across the
 U.S., revealed that between 2016 and
 2018, mean A1C was 8.1% (65 mmol/mol)
@@ -217,25 +162,19 @@ among children 15–18 years of age. Only
 type 1 diabetes achieved the recommended
 A1C goal of <7.5% (<58 mmol/mol),
 and A1C levels for non-Hispanic Black
-youth were higher than those for non-
-Hispanic or Hispanic White youth—a dis-
-parity that persisted after adjustment for
+youth were higher than those for non-Hispanic or Hispanic White youth—a disparity that persisted after adjustment for
 socioeconomic status (10).
 Diabetes and its associated health
-complications pose a signiﬁcant ﬁnan-
-cial hardship to individuals and society.
+complications pose a signiﬁcant ﬁnancial hardship to individuals and society.
 It is estimated that the annual cost of
 diagnosed diabetes in the U.S. in 2022
 was $413 billion, including $307 billion
 in direct health care costs and $106 billion
-in reduced productivity (11). After adjust-
-ing for inﬂation, the economic costs of di-
-abetes increased by 7% between 2017
+in reduced productivity (11). After adjusting for inﬂation, the economic costs of diabetes increased by 7% between 2017
 and 2022 and by 35% between 2012 and
 2022 (11). This is attributed to both the
 increased prevalence of diabetes and
-the higher cost per person with diabe-
-tes. People living with diabetes also face
+the higher cost per person with diabetes. People living with diabetes also face
 ﬁnancial hardship, which is correlated
 diabetesjournals.org/care
 Improving Care and Promoting Health in Populations
@@ -248,86 +187,58 @@ The growing gaps in diabetes care
 quality and outcomes, the high and rising
 costs of diabetes care across the U.S., and
 the disparities experienced by individuals
-from racial and ethnic minoritized back-
-grounds and those facing socioeconomic
-barriers to care call for urgent, substan-
-tial, and multisectoral system-level im-
-provements to care delivery (13).
+from racial and ethnic minoritized backgrounds and those facing socioeconomic
+barriers to care call for urgent, substantial, and multisectoral system-level improvements to care delivery (13).
 Evidence-Based Care Models to Improve
 Population Health
-A major barrier to optimal and compre-
-hensive diabetes care is a delivery system
-that is often fragmented, lacks clinical in-
-formation capabilities, is not appropri-
-ately incentivized and funded, does not
+A major barrier to optimal and comprehensive diabetes care is a delivery system
+that is often fragmented, lacks clinical information capabilities, is not appropriately incentivized and funded, does not
 adequately engage people with diabetes
 and the communities where they live, and
 is poorly designed for the coordinated and
 longitudinal delivery of chronic care (14).
 Several models have been demonstrated
-to improve aspects of diabetes care deliv-
-ery and health outcomes.
+to improve aspects of diabetes care delivery and health outcomes.
 The Chronic Care Model (CCM) is a
-commonly used framework for describ-
-ing diabetes care programs (15). It in-
-cludes six core elements to optimize the
+commonly used framework for describing diabetes care programs (15). It includes six core elements to optimize the
 care of people with chronic disease:
 1. Delivery system design (moving from a
-reactive to a proactive care delivery sys-
-tem where planned visits are coordi-
-nated through a team-based approach)
+reactive to a proactive care delivery system where planned visits are coordinated through a team-based approach)
 2. Self-management support
 3. Decision support, particularly at the
-point of care during a clinical encoun-
-ter (basing care on evidence-based,
+point of care during a clinical encounter (basing care on evidence-based,
 effective care guidelines)
 4. Clinical information systems (using
-registries that can provide person-
-speciﬁc and population-based sup-
-port to the care team)
+registries that can provide person-speciﬁc and population-based support to the care team)
 5. Community resources and policies
 (identifying or developing resources
 to support healthy lifestyles)
-6. Health systems (to create a quality-
-oriented culture)
+6. Health systems (to create a qualityoriented culture)
 Randomized controlled trials of CCM
-interventions have shown that while in-
-terventions vary, programs that include
+interventions have shown that while interventions vary, programs that include
 core components of the CCM decrease
 A1C (mean difference –0.21% [95% CI
 –0.30 to –0.13], P <0.001 compared
-with usual care), with greater improve-
-ments seen among adults with higher
+with usual care), with greater improvements seen among adults with higher
 baseline A1C and with interventions that
 include four or more CCM elements (16).
 CCM-aligned programs also improved
-blood pressure levels and processes of di-
-abetes care (e.g., screening for complica-
-tions of diabetes), though there was no
+blood pressure levels and processes of diabetes care (e.g., screening for complications of diabetes), though there was no
 impact on cholesterol levels, tobacco use,
-or weight (17). Multiple studies have ex-
-amined individual components of the
-CCM with respect to diabetes manage-
-ment and have found inconsistent levels
-of beneﬁt with case management, team-
-based care, use of electronic patient regis-
-tries, clinician education, clinician and pa-
-tient reminders, and patient education
-and promotion of individual self-manage-
-ment (18). The inconsistencies in ﬁndings
-may be driven by heterogeneity of interven-
-tions, settings, and evaluation strategies.
+or weight (17). Multiple studies have examined individual components of the
+CCM with respect to diabetes management and have found inconsistent levels
+of beneﬁt with case management, team-based care, use of electronic patient registries, clinician education, clinician and patient reminders, and patient education
+and promotion of individual self-management (18). The inconsistencies in ﬁndings
+may be driven by heterogeneity of interventions, settings, and evaluation strategies.
 Collaborative, interprofessional teams,
-which can bring together multiple disci-
-plines within the health care system,
+which can bring together multiple disciplines within the health care system,
 payors, and community partners, are
 best suited to provide care for people with
 chronic conditions such as diabetes and
 to facilitate individuals’ self-management
 (Table 1.1) (19–25). The care team, which
 centers around the person with diabetes,
-should avoid therapeutic inertia and pri-
-oritize timely and appropriate intensiﬁ-
+should avoid therapeutic inertia and prioritize timely and appropriate intensiﬁ-
 cation of behavior change (nutrition and
 physical activity), pharmacologic therapy,
 and/or social and ﬁnancial support systems
@@ -336,28 +247,19 @@ recommended metabolic goals or are
 experiencing high burden of treatment.
 Initiatives such as the Patient-Centered
 Medical Home (PCMH) model can improve
-health outcomes by fostering comprehen-
-sive primary care and offering new oppor-
-tunities for team-based chronic disease
+health outcomes by fostering comprehensive primary care and offering new opportunities for team-based chronic disease
 management (26–28). Accountable Care
 Organizations (ACOs), a primary care–
 centered delivery and payment model,
 can support the implementation of the
-CCM and ultimately improve diabetes-
-related metrics in participating organizations
+CCM and ultimately improve diabetes-related metrics in participating organizations
 (29). The Accountable Health Communities
-Model was introduced to support identi-
-fying and addressing health-related social
+Model was introduced to support identifying and addressing health-related social
 needs to improve disease management
 and health outcomes (30); early evidence
-showed reduction in emergency depart-
-ment use among Medicare and Medicaid
-beneﬁciaries, but diabetes-speciﬁc met-
-rics were not examined, and program ef-
-fectiveness has been limited by scarcity
-of resources to meet identiﬁed health-
-related social needs (31). Alternative Pay-
-ment Models (APMs) have had mixed
+showed reduction in emergency department use among Medicare and Medicaid
+beneﬁciaries, but diabetes-speciﬁc metrics were not examined, and program effectiveness has been limited by scarcity
+of resources to meet identiﬁed health-related social needs (31). Alternative Payment Models (APMs) have had mixed
 effects on diabetes care delivery and
 outcomes, with higher-risk APMs (i.e.,
 models with greater ﬁnancial risk assumed
@@ -369,9 +271,7 @@ payment models are hypothesized to
 better support the implementation and
 sustainability of innovative care delivery
 models seeking to improve population
-health (26,33), though evidence for cur-
-rently available value-based insurance de-
-signs is limited (32).
+health (26,33), though evidence for currently available value-based insurance designs is limited (32).
 Telehealth
 Telehealth uses digital tools like video
 conferencing, mobile apps, and remote
@@ -380,24 +280,16 @@ services remotely, including clinical care,
 education, and administrative support.
 Telemedicine, a subset of telehealth,
 focuses speciﬁcally on remote clinical care,
-such as diagnosis, treatment, and consulta-
-tions through real-timecommunication. In-
-creased access to and effective use of
+such as diagnosis, treatment, and consultations through real-timecommunication. Increased access to and effective use of
 telehealth services, alongside in-person
-care, can enhance timely access to diabe-
-tes care and DSMES services for individu-
-als with diabetes (34–38).
-Telehealth should be used to comple-
-ment but not replace in-person visits for
-optimal glycemic management (39,40). In-
-creasingly, evidence suggests that various
-telehealth modalities may facilitate reduc-
-ing A1C in people with type 2 diabetes
+care, can enhance timely access to diabetes care and DSMES services for individuals with diabetes (34–38).
+Telehealth should be used to complement but not replace in-person visits for
+optimal glycemic management (39,40). Increasingly, evidence suggests that various
+telehealth modalities may facilitate reducing A1C in people with type 2 diabetes
 compared with usual care or in addition to
 usual care (41), and ﬁndings suggest that
 telemedicine is a safe method of delivering
-care for people with type 1 diabetes in ru-
-ral areas (42). For rural populations or
+care for people with type 1 diabetes in rural areas (42). For rural populations or
 those with limited physical access to health
 care, telehealth has a growing body of
 evidence for its effectiveness, particularly
@@ -407,18 +299,15 @@ evidence
 supports
 the
 effectiveness
-of telehealth in hypertension and dyslipi-
-demia interventions (47). Interactive
+of telehealth in hypertension and dyslipidemia interventions (47). Interactive
 strategies that facilitate communication
 between health care professionals and
 people with diabetes, including the use
 of web-based portals or text messaging
 and those that incorporate medication
-adjustment, appear to be effective in im-
-proving outcomes (44,48). Telehealth and
+adjustment, appear to be effective in improving outcomes (44,48). Telehealth and
 other virtual environments can be used to
-offer diabetes self-management educa-
-tion and clinical support and remove
+offer diabetes self-management education and clinical support and remove
 geographic and transportation barriers
 for individuals living in underresourced
 S16
@@ -543,45 +432,33 @@ S17
 
 areas or with disabilities (49). Telehealth
 resources can also have a role in improving
-diabetes management in children and ado-
-lescents with type 1 diabetes (50) and
-addressing SDOH in young adults with dia-
-betes (51). Optimally leveraging telehealth
+diabetes management in children and adolescents with type 1 diabetes (50) and
+addressing SDOH in young adults with dia-betes (51). Optimally leveraging telehealth
 to improve diabetes management requires
 anticipating and addressing barriers posed
 by cost, capacity, and resources (including
 broadband internet access) of people with
-diabetes and the existing clinical infrastruc-
-ture into which telehealth approaches are
+diabetes and the existing clinical infrastructure into which telehealth approaches are
 being integrated (52).
 Strategies for System-Level Improvement
 Optimal diabetes management requires
 a systematic approach and coordinated
-team of health care professionals work-
-ing in an environment where person-
-centered, high-quality care is a priority
+team of health care professionals working in an environment where person-centered, high-quality care is a priority
 (8,17,53,54). While many diabetes care
 processes and access to technologies
-have improved nationally in the past de-
-cade, the overall quality of care for peo-
-ple with diabetes remains suboptimal
-(5). Efforts to increase the quality of dia-
-betes care include providing care that is
-concordant with evidence-based guide-
-lines (54), expanding the role of teams
+have improved nationally in the past decade, the overall quality of care for people with diabetes remains suboptimal
+(5). Efforts to increase the quality of dia-betes care include providing care that is
+concordant with evidence-based guidelines (54), expanding the role of teams
 to implement more intensive disease
 management strategies (19), tracking
-medication-taking behavior (55), redesign-
-ing care processes (56), implementing
+medication-taking behavior (55), redesigning care processes (56), implementing
 electronic health record (EHR) population
-health tools (57), empowering and edu-
-cating people with diabetes (58), reducing
+health tools (57), empowering and educating people with diabetes (58), reducing
 ﬁnancial barriers (59), leveraging telehealth
 to improve access to care (43), assessing
 and addressing psychosocial issues (60,61),
 and engaging community resources and
-public policies that support healthy life-
-styles (62).The National Diabetes Education
+public policies that support healthy lifestyles (62).The National Diabetes Education
 Program maintains an online resource
 (cdc.gov/diabetes/php/toolkits/index.
 html) to help health care professionals
@@ -589,56 +466,44 @@ design and implement more effective
 health care delivery systems for people
 with diabetes. Given the pluralistic needs
 of people with diabetes and that the
-challenges they experience (complex in-
-sulin treatment plans, new technologies,
+challenges they experience (complex insulin treatment plans, new technologies,
 changes in capacity for self-management,
 etc.) vary over the course of disease
 management and life span, engagement
-of an interprofessional team with com-
-plementary expertise is essential (20).
+of an interprofessional team with complementary expertise is essential (20).
 Behaviors and Well-being
 Successful diabetes care also requires a
 systematic approach to supporting the
-behavior-change efforts of people with dia-
-betes. High-quality DSMES has been shown
+behavior-change efforts of people with dia-betes. High-quality DSMES has been shown
 to improve a person’s self-management,
 satisfaction, and glycemic outcomes (see
 Section 5, “Facilitating Positive Health
 Behaviors and Well-being to Improve
 Health Outcomes,” for a detailed review
-of the evidence supporting DSMES). Na-
-tional DSMES standards call for an inte-
-grated approach that includes clinical
+of the evidence supporting DSMES). National DSMES standards call for an integrated approach that includes clinical
 content and skills, behavioral strategies
 (goal setting, problem-solving, etc.), and
 engagement with psychosocial concerns
-(61). Increasingly, such support is avail-
-able through online or mobile platforms
-that can support user access and effective-
-ness. These curricula should be tailored to
+(61). Increasingly, such support is available through online or mobile platforms
+that can support user access and effectiveness. These curricula should be tailored to
 the needs of their intended populations,
 including addressing the “digital divide,”
 i.e., access to the technology required for
 implementation (46,63).
 Cost Considerations for Medication-Taking
 Behaviors
-The cost of diabetes medications and de-
-vices is an ongoing barrier to achieving
-glycemic goals. Based on a national sur-
-vey conducted in 2021, 18.6% of U.S.
+The cost of diabetes medications and devices is an ongoing barrier to achieving
+glycemic goals. Based on a national survey conducted in 2021, 18.6% of U.S.
 adults with type 1 diabetes and 15.8% of
 adults with insulin-treated type 2 diabetes
 reported rationing (i.e., skipping, taking
 less, and/or delaying) their insulin to save
 money (64). Insulin underuse due to cost
-has been termed “cost-related medica-
-tion nonadherence” (here referred to as
+has been termed “cost-related medication nonadherence” (here referred to as
 cost-related barriers to medication use).
-The ADA Insulin Access and Affordabil-
-ity Working Group has recommended
+The ADA Insulin Access and Affordability Working Group has recommended
 system-level approaches to address this
-issue, including concepts such as cost-
-sharing for insured people with diabetes
+issue, including concepts such as cost-sharing for insured people with diabetes
 based on the lowest price available, a list
 price for insulins that closely reﬂects the
 net price, and health plans that ensure
@@ -661,50 +526,36 @@ beneﬁciaries. A patchwork of solutions
 has also been introduced for individuals
 with commercial insurance and those
 without health insurance. Over the past
-5 years, 25 states and the District of Colum-
-bia have capped out-of-pocket expenditures
-for insulin in select state-regulated commer-
-cial health plans (68). Between 2023 and
+5 years, 25 states and the District of Columbia have capped out-of-pocket expenditures
+for insulin in select state-regulated commercial health plans (68). Between 2023 and
 2024, three major insulin manufacturers
 similarly lowered the price of insulin to
 $35 per month in select circumstances
 (69). These programs may help reduce
-the ﬁnancial hardship of diabetes man-
-agement, though many are challenging
+the ﬁnancial hardship of diabetes management, though many are challenging
 to navigate, not all people with diabetes
 can beneﬁt, and costs for insulin delivery
 and glucose monitoring remain high.
 Thus, all people with diabetes should be
-screened for ﬁnancial hardship of treat-
-ment, cost-related barriers to medication
-use, and rationing of other essential serv-
-ices due to medical costs (70).
-The cost of medications (not only insu-
-lin) inﬂuences prescribing patterns and
+screened for ﬁnancial hardship of treatment, cost-related barriers to medication
+use, and rationing of other essential services due to medical costs (70).
+The cost of medications (not only insulin) inﬂuences prescribing patterns and
 medication use because of the ﬁnancial
 strain on the person with diabetes and
 the lack of secondary payor support
-(public and private insurance) for effec-
-tive approved glucose-lowering, cardio-
-vascular and kidney disease risk–reducing,
+(public and private insurance) for effective approved glucose-lowering, cardiovascular and kidney disease risk–reducing,
 and weight management therapies. There
 is robust evidence of disparities in the
 use of evidence-based therapies among
-individuals from racial and ethnic minori-
-tized backgrounds, those with lower in-
-come levels, those living in rural areas,
-and those with limited insurance cover-
-age (4,71–80). Financial barriers remain a
+individuals from racial and ethnic minoritized backgrounds, those with lower income levels, those living in rural areas,
+and those with limited insurance coverage (4,71–80). Financial barriers remain a
 major source of health disparities, and
 costs should be a focus of treatment
 goals and clinical decisions (81). (See
-TAILORING TREATMENT FOR SOCIAL CONTEXT.) Reduc-
-tion in cost-related barriers to medication
-use is associated with better health out-
-comes and quality of life (82).
+TAILORING TREATMENT FOR SOCIAL CONTEXT.) Reduction in cost-related barriers to medication
+use is associated with better health outcomes and quality of life (82).
 Access to Care
-The Affordable Care Act and Medicaid ex-
-pansion have increased access to care for
+The Affordable Care Act and Medicaid expansion have increased access to care for
 many individuals with diabetes, emphasizing
 the protection of people with preexisting
 conditions, health promotion, and disease
@@ -723,13 +574,10 @@ Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
 private or public insurance coverage are
-more likely to meet quality indicators for di-
-abetes care (86). However, even individuals
+more likely to meet quality indicators for diabetes care (86). However, even individuals
 with insurance coverage can experience
-ﬁnancial barriers to care, particularly if en-
-rolled in high-deductible health plans. In
-2021, 28% of individuals with employer-
-sponsored health plans were enrolled in
+ﬁnancial barriers to care, particularly if enrolled in high-deductible health plans. In
+2021, 28% of individuals with employersponsored health plans were enrolled in
 high-deductible health plans (87). Such
 plans are increasing in popularity; by 2023,
 51% of private industry employees had
@@ -740,12 +588,10 @@ some of the out-of-pocket costs incurred
 with high-deductible plans (88). Switching
 to a high-deductible health plan has been
 shown to increase ﬁnancial hardship
-among people with diabetes (89), de-
-crease and delay screening for retinopathy
+among people with diabetes (89), decrease and delay screening for retinopathy
 (90), decrease blood pressure and A1C
 monitoring (90), and increase the risks
-of experiencing both acute (severe hypo-
-glycemia, hyperglycemic crises) (91) and
+of experiencing both acute (severe hypoglycemia, hyperglycemic crises) (91) and
 chronic (myocardial infarction, stroke,
 hospitalization for heart failure, kidney
 failure, lower-extremity complications,
@@ -756,34 +602,28 @@ treatment decisions; it is essential that
 payors cover evidence-based diabetes care
 with minimal cost sharing by the person
 with diabetes. Health care teams should
-also discuss insurance coverage and ﬁnan-
-cial barriers to care with all individuals with
+also discuss insurance coverage and ﬁnancial barriers to care with all individuals with
 diabetes and pursue therapeutic strategies
 that minimize ﬁnancial hardship.
 Access to primary and specialty care
-is also essential for people with diabe-
-tes. While most adults with diabetes
+is also essential for people with diabetes. While most adults with diabetes
 have access to a primary care clinician
-(a 2016 nationally representative popu-
-lation-based study found that 88% of
+(a 2016 nationally representative population-based study found that 88% of
 adults with diabetes saw a primary care
 clinician in the prior year) (93), fewer
 have access to specialty endocrinology/
 diabetes care (94). A study of Medicare
 beneﬁciaries found that just 33% of
 older adults with type 1 diabetes, 14%
-of adults with type 2 diabetes and his-
-tory of severe hypoglycemia, and 9% of
+of adults with type 2 diabetes and history of severe hypoglycemia, and 9% of
 other adults with type 2 diabetes saw
 an endocrinologist in 2019 (94). Racial
 and ethnic minoritized individuals, those
 with low income, those living in rural
-areas, and those residing in a long-
-term care facility were less likely to
+areas, and those residing in a long-term care facility were less likely to
 receive endocrinology care. Improving
 health outcomes for people with diabetes
-will therefore require improving availabil-
-ity of and access to primary and specialty
+will therefore require improving availability of and access to primary and specialty
 services necessary to meet the full range
 of their health care needs (Table 1.1).
 Quality Improvement
@@ -792,46 +632,33 @@ concluded that quality improvement (QI)
 can signiﬁcantly improve outcomes for
 people with diabetes (18). As mandated
 by the Affordable Care Act, the Agency
-for Healthcare Research and Quality de-
-veloped a National Quality Strategy based
+for Healthcare Research and Quality developed a National Quality Strategy based
 on three aims: improving the health of
 populations, improving overall quality
 and the personal experience of care, and
 reducing per capita cost (95). QI methods
-have been documented to improve dia-
-betes device uptake, increase screening
-for psychosocial care, and reduce inequi-
-ties in access to diabetes technologies
+have been documented to improve dia-betes device uptake, increase screening
+for psychosocial care, and reduce inequities in access to diabetes technologies
 (96–99). Information and guidance speciﬁc
-to quality improvement and practice trans-
-formation for diabetes care are available
+to quality improvement and practice transformation for diabetes care are available
 from the National Institute of Diabetes
-and Digestive and Kidney Diseases guid-
-ance on diabetes care and quality (100).
+and Digestive and Kidney Diseases guidance on diabetes care and quality (100).
 A successful QI team should include a
 clinical champion, administrative leader,
-QI/data specialist, and an individual liv-
-ing with or impacted by diabetes. Using
-patient registries and EHRs, health sys-
-tems can evaluate the quality of diabetes
-care being delivered, benchmark met-
-rics, and perform intervention cycles as
+QI/data specialist, and an individual living with or impacted by diabetes. Using
+patient registries and EHRs, health systems can evaluate the quality of diabetes
+care being delivered, benchmark metrics, and perform intervention cycles as
 part of QI strategies (13,57,101). QI
-can also be used as an effective strat-
-egy to support application of clinical
+can also be used as an effective strategy to support application of clinical
 practice recommendations by health care
 professionals.
 In addition to QI approaches, other
 strategies that simultaneously improve
-the quality of care and potentially re-
-duce costs are gaining momentum and
+the quality of care and potentially reduce costs are gaining momentum and
 include reimbursement structures that,
 in contrast to visit-based billing, reward
-the provision of appropriate and high-
-quality care to achieve metabolic goals
-(102); value-based payments; and in-
-centives that accommodate personal-
-ized care goals (8,103). See EVIDENCE-BASED
+the provision of appropriate and high-quality care to achieve metabolic goals
+(102); value-based payments; and incentives that accommodate personalized care goals (8,103). See EVIDENCE-BASED
 CARE
 MODELS
 TO
@@ -844,32 +671,22 @@ SOCIAL CONTEXT
 Recommendations
 1.6 Health systems should assess and
 address disparities in diabetes care
-and health outcomes (e.g., by stratify-
-ing clinical quality data by factors
-such as insurance status, race, ethnic-
-ity, preferred language for health care
+and health outcomes (e.g., by stratifying clinical quality data by factors
+such as insurance status, race, ethnicity, preferred language for health care
 discussions, disability, and other social
 determinants of health). C (104)
 1.7 During clinical encounters, assess
-for social determinants of health, in-
-cluding food insecurity, A housing
-insecurity, ﬁnancial barriers, health in-
-surance and health care access, envi-
-ronmental and neighborhood factors,
+for social determinants of health, including food insecurity, A housing
+insecurity, ﬁnancial barriers, health insurance and health care access, environmental and neighborhood factors,
 and social capital/social community
-support, B to inform treatment deci-
-sions, with referral to appropriate lo-
-cal community resources.
+support, B to inform treatment decisions, with referral to appropriate local community resources.
 1.8 Provide people with diabetes
 additional self-management support
 from lay health coaches, navigators,
 or community health workers when
 available. A
-1.9 Consider the involvement of com-
-munity health workers to support
-management of diabetes and cardio-
-vascular risk factors, especially in un-
-derserved communities and health
+1.9 Consider the involvement of community health workers to support
+management of diabetes and cardiovascular risk factors, especially in underserved communities and health
 care systems. B
 Health inequities related to diabetes and
 its complications are well documented,
@@ -878,9 +695,7 @@ have been associated with greater risk
 for developing diabetes, higher disease
 prevalence, and worse diabetes-related
 outcomes (104–106). SDOH are deﬁned
-as the economic, environmental, politi-
-cal, and social conditions in which peo-
-ple live and are responsible for a major
+as the economic, environmental, political, and social conditions in which people live and are responsible for a major
 part of health inequality worldwide
 (107). Greater exposure to adverse SDOH
 over the life course results in poor health
@@ -889,17 +704,12 @@ can improve diabetes-related outcomes
 (104,109). Using clinical quality data to
 identify inequities and opportunities for
 improvement is valuable for health care
-professionals, health systems, payors, poli-
-cymakers, and people with diabetes (110).
-The Joint Commission requires that all ac-
-credited organizations in its ambulatory
-health care, behavioral health care and hu-
-man services, critical access hospital, and
+professionals, health systems, payors, policymakers, and people with diabetes (110).
+The Joint Commission requires that all accredited organizations in its ambulatory
+health care, behavioral health care and human services, critical access hospital, and
 hospital accreditation programs collect race
 and ethnicity information and implement
-speciﬁc steps to reduce health care dispar-
-ities. The Joint Commission speciﬁcally re-
-quires that organizations designate an
+speciﬁc steps to reduce health care disparities. The Joint Commission speciﬁcally requires that organizations designate an
 individual or individuals) to lead efforts to
 reduce
 health
@@ -911,102 +721,70 @@ Improving Care and Promoting Health in Populations
 S19
 ©AmericanDiabetesAssociation
 
-health-related social needs and provide in-
-formation on community resources to
-meet these needs, identify health care dis-
-parities by stratifying quality and safety
-data using sociodemographic characteris-
-tics, develop an action plan to address
-health care disparities, work to actively re-
-duce health care disparities, and inform key
+health-related social needs and provide information on community resources to
+meet these needs, identify health care disparities by stratifying quality and safety
+data using sociodemographic characteristics, develop an action plan to address
+health care disparities, work to actively reduce health care disparities, and inform key
 stakeholders about progress to reduce
 health care disparities (111). The CMS
-Framework for Health Equity similarly pri-
-oritizes collection, reporting, and analysis of
+Framework for Health Equity similarly prioritizes collection, reporting, and analysis of
 standardized
 individual-level
-demo-
-graphic (including race, ethnicity, language,
+demographic (including race, ethnicity, language,
 gender identity, sex, sexual orientation, and
 disability status) and SDOH data as well as
 assessing for and addressing disparities
-through improved access to culturally tai-
-lored services, team-based care, and com-
-munity resources (112). Quality measures
+through improved access to culturally tailored services, team-based care, and community resources (112). Quality measures
 assessing SDOH screening and intervention
-have been introduced by the National Com-
-mittee for Quality Assurance (focused on
-food, housing, and transportation insecu-
-rity) (113) and CMS (focused on food, hous-
-ing, and transportation insecurity, utility
+have been introduced by the National Committee for Quality Assurance (focused on
+food, housing, and transportation insecurity) (113) and CMS (focused on food, housing, and transportation insecurity, utility
 difﬁculties, and interpersonal safety) (114).
 Outside of SDOH, there are several
 contributors to inequities, including bias,
-institutional practices, and systemic fac-
-tors (115–117). The ADA recognizes the
+institutional practices, and systemic factors (115–117). The ADA recognizes the
 association between interpersonal, social,
-and environmental factors and the pre-
-vention and treatment of diabetes and
+and environmental factors and the prevention and treatment of diabetes and
 has issued a call for research that seeks
-to better understand how social determi-
-nants inﬂuence behaviors and how the
+to better understand how social determinants inﬂuence behaviors and how the
 relationships between these variables
 might be modiﬁed for enhancing the
-prevention and management of diabe-
-tes (104). While a comprehensive strat-
-egy to reduce diabetes-related health
+prevention and management of diabetes (104). While a comprehensive strategy to reduce diabetes-related health
 disparities in populations is yet to be
-formally studied, general recommenda-
-tions from other chronic disease man-
-agement and prevention models can be
-drawn upon to inform system-level strat-
-egies in diabetes (118). For example, the
-National Academy of Medicine has pub-
-lished a framework for educating health
+formally studied, general recommendations from other chronic disease management and prevention models can be
+drawn upon to inform system-level strategies in diabetes (118). For example, the
+National Academy of Medicine has published a framework for educating health
 care professionals on the importance of
-SDOH (119). Furthermore, there are re-
-sources available for the inclusion of
+SDOH (119). Furthermore, there are resources available for the inclusion of
 standardized sociodemographic variables
 in EHRs to facilitate the measurement of
-health disparities and the impact of in-
-terventions designed to reduce those dis-
-parities (95,119,120).
+health disparities and the impact of interventions designed to reduce those disparities (95,119,120).
 SDOH are not consistently recognized
 and often go undiscussed—and are
 ultimately not addressed—during the
 clinical encounter (106). Among people
 with chronic illnesses, two-thirds of
-those who reported not taking medica-
-tions as prescribed due to cost-related
+those who reported not taking medications as prescribed due to cost-related
 barriers never shared this information
 with their physician (121). A study using
 data from the National Health Interview
 Survey (NHIS) (106) found that half of
 adults with diabetes reported ﬁnancial
-stress and about 20% reported food in-
-security. Studies of both type 1 diabetes
-and type 2 diabetes have noted an as-
-sociation of one or more adverse SDOH
-with health care utilization and poor di-
-abetes
+stress and about 20% reported food insecurity. Studies of both type 1 diabetes
+and type 2 diabetes have noted an association of one or more adverse SDOH
+with health care utilization and poor diabetes
 outcomes
 among
 individuals
 with diabetes (121,122). It is therefore
 important for people with diabetes to
-be screened for SDOH during clinical en-
-counters and be referred to appropriate
-clinical and community resources to ad-
-dress these needs (Table 1.1). Further-
-more, health systems may beneﬁt from
-compiling an inventory of such resour-
-ces to facilitate referrals at the point of
+be screened for SDOH during clinical encounters and be referred to appropriate
+clinical and community resources to address these needs (Table 1.1). Furthermore, health systems may beneﬁt from
+compiling an inventory of such resources to facilitate referrals at the point of
 care. Policies and payment models that
 support addressing SDOH, both within
 and outside the health care setting, are
 needed to ensure that these efforts are
-both feasible and sustainable. One exam-
-ple of a statewide payment model that
+both feasible and sustainable. One example of a statewide payment model that
 incentivizes value-based care, addressing
 SDOH
 and
@@ -1015,55 +793,42 @@ community-based
 health care professionals, is the Maryland
 Total Cost of Care Model, although it is
 currently limited by a narrow focus on
-preventing diabetes and does not con-
-sider diabetes care quality or health out-
-comes in people with diabetes (110,123).
-Another population in which such is-
-sues must be considered is older adults,
+preventing diabetes and does not consider diabetes care quality or health outcomes in people with diabetes (110,123).
+Another population in which such issues must be considered is older adults,
 for whom social difﬁculties may further
 impair quality of life and increase the
 risk of functional dependency (124) (see
-Section 13, “Older Adults,” for a de-
-tailed discussion of social considerations
+Section 13, “Older Adults,” for a detailed discussion of social considerations
 in older adults).
 Creating system-level mechanisms to
 screen for SDOH may help overcome
 structural barriers and communication
 gaps between people with diabetes and
 health care professionals (106,125). A
-number of studies have proven the ef-
-fectiveness of identifying SDOH by using
-validated screening tools (126). In addi-
-tion, brief, validated screening tools for
+number of studies have proven the effectiveness of identifying SDOH by using
+validated screening tools (126). In addition, brief, validated screening tools for
 some SDOH exist and could facilitate
 discussion around factors that signiﬁ-
-cantly impact treatment during the clini-
-cal encounter.
+cantly impact treatment during the clinical encounter.
 Food Insecurity
-Food insecurity is a household-level eco-
-nomic and social condition of limited or
+Food insecurity is a household-level economic and social condition of limited or
 uncertain access to adequate food (127).
 In 2022, almost 13% of Americans were
 food insecure (127), and food insecurity is
 associated with increased risk of type 2
 diabetes and higher-than-recommended
-glycemia (128,129). The rate is dispro-
-portionately higher among some groups
+glycemia (128,129). The rate is disproportionately higher among some groups
 that have been historically marginalized,
 low-income households, and households
 headed by single mothers. Additionally,
 those facing food insecurity have lower
 engagement in self-care behaviors and
-medication use, have higher rates of de-
-pression and diabetes distress, and have
+medication use, have higher rates of depression and diabetes distress, and have
 worse glycemic management compared
 with individuals who are food secure
-(128,129). Older adults with food inse-
-curity are more likely to have emer-
-gency department visits and hospitalizations
+(128,129). Older adults with food insecurity are more likely to have emergency department visits and hospitalizations
 compared with older adults who do not
-report food insecurity (130). Risk for food in-
-security can be assessed with a validated
+report food insecurity (130). Risk for food insecurity can be assessed with a validated
 two-item screening tool (131) that includes
 the following statements: 1) “Within the
 past 12 months, we worried whether our
@@ -1071,32 +836,24 @@ food would run out before we got money
 to buy more” and 2) “Within the past 12
 months the food we bought just didn’t
 last, and we didn’t have money to get
-more.” Interventions such as food prescrip-
-tion programs are considered promising to
+more.” Interventions such as food prescription programs are considered promising to
 address food insecurity by integrating
 community resources into primary care
 settings and directly dealing with food
 deserts in underserved
 communities
 (132).
-In those with diabetes and food inse-
-curity, the priority is mitigating the in-
-creased risk for severe hyperglycemia
+In those with diabetes and food insecurity, the priority is mitigating the increased risk for severe hyperglycemia
 and hypoglycemia (133,134). The reasons
 for the increased risk of hyperglycemia
-can include the consumption of inexpen-
-sive carbohydrate-rich processed foods,
+can include the consumption of inexpensive carbohydrate-rich processed foods,
 binge eating, ﬁnancial constraints to ﬁlling
-diabetes medication prescriptions, anxi-
-ety and depression, and poor sleep, all
+diabetes medication prescriptions, anxiety and depression, and poor sleep, all
 contributing to hyperglycemia and poor
-diabetes self-care behaviors. Hypoglyce-
-mia can occur due to inadequate or
+diabetes self-care behaviors. Hypoglycemia can occur due to inadequate or
 inconsistent carbohydrate consumption
-following the administration of sulfonyl-
-urea or insulin. Health care professionals
-should consider these factors when mak-
-ing treatment decisions for people with
+following the administration of sulfonylurea or insulin. Health care professionals
+should consider these factors when making treatment decisions for people with
 food insecurity and seek local resources
 to help people with diabetes and their
 S20
@@ -1110,40 +867,29 @@ Housing Insecurity
 Housing insecurity has been shown to be
 directly associated with a person’s ability to
 maintain their diabetes self-management
-(136). Housing insecurity often accompa-
-nies other barriers that challenge diabetes
+(136). Housing insecurity often accompanies other barriers that challenge diabetes
 self-management. Food insecurity, lack of
-insurance, cognitive impairment, behav-
-ioral health concerns, and low literacy
+insurance, cognitive impairment, behavioral health concerns, and low literacy
 and numeracy skills are also factors (135).
 The prevalence of diabetes among people
-experiencing housing insecurity is esti-
-mated to be around 8% (137). Addition-
-ally, people with diabetes and housing
+experiencing housing insecurity is estimated to be around 8% (137). Additionally, people with diabetes and housing
 insecurity need secure places to keep
 their diabetes medications and supplies
 as well as refrigerator access to safely
 store insulin.The risk for housing insecurity
-can be ascertained using a brief risk as-
-sessment tool developed and validated
+can be ascertained using a brief risk assessment tool developed and validated
 for use among veterans (138). Given the
-potential challenges, health care professio-
-nals who care for housing-insecure individ-
-uals should be familiar with resources to
+potential challenges, health care professionals who care for housing-insecure individuals should be familiar with resources to
 support these individuals or have access to
 social workers who can facilitate stable
 housing as a way to improve diabetes care
 (139).
 Refugee, Migrant, and Seasonal
 Agricultural Workers
-Refugee status, like having a diabetes di-
-agnosis, is an independent risk factor for
-cardiovascular disease (140). In areas un-
-dergoing humanitarian crises, refugees
-are at greater risk for obstacles to achiev-
-ing optimal chronic disease management,
-but unfortunately there are few quality in-
-vestigations into the particular situations
+Refugee status, like having a diabetes diagnosis, is an independent risk factor for
+cardiovascular disease (140). In areas undergoing humanitarian crises, refugees
+are at greater risk for obstacles to achieving optimal chronic disease management,
+but unfortunately there are few quality investigations into the particular situations
 of refugees with diabetes. There have
 been efforts to develop models of care
 speciﬁcally aimed at improving the health
@@ -1158,90 +904,60 @@ are lacking, most agricultural workers in
 the U.S. are Latino, a population with a
 high rate of type 2 diabetes. In addition,
 living in severe poverty brings with it food
-insecurity, high chronic stress, and an in-
-creased risk of diabetes; there is also an
+insecurity, high chronic stress, and an increased risk of diabetes; there is also an
 association between the exposure to
-certain pesticides and the incidence of di-
-abetes (142).
+certain pesticides and the incidence of diabetes (142).
 Data from the Department of Labor
 indicate that there are approximately
 2.18 million agricultural workers in the
-U.S. (143). These agricultural workers of-
-ten travel throughout the country season-
-ally (144), although less so than in past
+U.S. (143). These agricultural workers often travel throughout the country seasonally (144), although less so than in past
 decades. According to 2022 health center
 data, 175 health centers across the U.S.
 reported providing care to 843,071 adult
-migrant farmworkers, and 91,839 had en-
-counters for diabetes (142). In a 2023 re-
-port on the National Agricultural Workers
-Survey, age-adjusted self-reported diabe-
-tes prevalence was 13.51% (95% CI 10.0–
+migrant farmworkers, and 91,839 had encounters for diabetes (142). In a 2023 report on the National Agricultural Workers
+Survey, age-adjusted self-reported diabetes prevalence was 13.51% (95% CI 10.0–
 17.1) among migrant farmworkers and
-10.8% (95% CI 9.0–12.6) among nonmi-
-grant farmworkers (142).
-Migrant farmworkers and other agricul-
-tural workers encounter numerous and
-overlapping barriers to receiving care. Mi-
-gration, which might occur as frequently
+10.8% (95% CI 9.0–12.6) among nonmigrant farmworkers (142).
+Migrant farmworkers and other agricultural workers encounter numerous and
+overlapping barriers to receiving care. Migration, which might occur as frequently
 as every few weeks for some, disrupts
-care. Common barriers to adequate dia-
-betes care include those related to cost,
+care. Common barriers to adequate dia-betes care include those related to cost,
 culture, language, literacy, transportation,
 geographic distance, food access, long
-work hours, unfamiliarity with new com-
-munities, the complexity of the U.S.
+work hours, unfamiliarity with new communities, the complexity of the U.S.
 health care system, and limited access to
 various other resources like medications
 and DSMES (144). Without regular care,
 farmworkers with diabetes can experience
 severe and often expensive complications
-that incur morbidity and mortality and af-
-fect quality of life. Nontraditional care de-
-livery models, including mobile integrated
+that incur morbidity and mortality and affect quality of life. Nontraditional care delivery models, including mobile integrated
 health and telehealth, should be leveraged
 to improve access to high-quality care.
-Health care professionals need to be at-
-tuned to the working and living conditions
+Health care professionals need to be attuned to the working and living conditions
 of people with diabetes. For example, if
 a farmworker with diabetes presents for
-care, appropriate referrals should be initi-
-ated to social workers and community
-resources, as available, to assist with re-
-moving barriers to care.
+care, appropriate referrals should be initiated to social workers and community
+resources, as available, to assist with removing barriers to care.
 Language Barriers
-Health systems and health care profes-
-sionals caring for those with limited
-English proﬁciency should develop or of-
-fer educational programs and materials
-in culturally appropriate languages. Profes-
-sional language assistance (i.e., interpreters)
-should be provided to individuals with lim-
-ited
+Health systems and health care professionals caring for those with limited
+English proﬁciency should develop or offer educational programs and materials
+in culturally appropriate languages. Professional language assistance (i.e., interpreters)
+should be provided to individuals with limited
 English
 proﬁciency
 and/or
 other
 communication needs at no cost to them
-(145). Use of untrained interpreters, includ-
-ing family members, should be avoided
-when possible, as this can result in confus-
-ing or inaccurate conveyance of informa-
-tion. Accompanying written materials
+(145). Use of untrained interpreters, including family members, should be avoided
+when possible, as this can result in confusing or inaccurate conveyance of information. Accompanying written materials
 should be in the language appropriate for
 the individual being supported and at a
-reading level that is not overly compli-
-cated—typically this is deﬁned as a sixth-
-grade reading level.The National Standards
+reading level that is not overly complicated—typically this is deﬁned as a sixthgrade reading level.The National Standards
 for Culturally and Linguistically Appropriate
-Services in Health and Health Care (Na-
-tional CLAS Standards) provide guidance
-on how health care professionals can re-
-duce language barriers by improving
+Services in Health and Health Care (National CLAS Standards) provide guidance
+on how health care professionals can reduce language barriers by improving
 their cultural competency, addressing
-health literacy, and ensuring communi-
-cation with professional language assis-
-tance (145). In addition, the National
+health literacy, and ensuring communication with professional language assistance (145). In addition, the National
 CLAS Standards website offers several
 resources and materials that can be used
 to improve the quality of care delivery to
@@ -1249,36 +965,25 @@ individuals with limited English proﬁ-
 ciency (145).
 Health Literacy and Numeracy
 Health literacy is the degree to which
-individuals can obtain, process, and un-
-derstand basic health information and
+individuals can obtain, process, and understand basic health information and
 services needed to make appropriate
 decisions (146,147). Health literacy is
-strongly associated with individuals en-
-gaging in complex disease management
+strongly associated with individuals engaging in complex disease management
 and self-care (148). Approximately 9 out
 of 10 American adults are estimated
 to have limited or low health literacy
 (146,149). Clinicians and diabetes care
 and education specialists should provide
-easy-to-understand information and re-
-duce unnecessary complexity when devel-
-oping care plans. Interventions addressing
-low health literacy in populations with dia-
-betes seem effective in improving diabe-
-tes outcomes, including ones focusing
+easy-to-understand information and reduce unnecessary complexity when developing care plans. Interventions addressing
+low health literacy in populations with dia-betes seem effective in improving diabetes outcomes, including ones focusing
 primarily on education, self-care training,
 or disease management. Combining easily
-adapted materials with formal diabetes ed-
-ucation demonstrates effectiveness on clini-
-cal and behavioral outcomes in populations
-with low literacy (150). However, more re-
-search is needed to establish the most ef-
-fective strategies for enhancing retention
+adapted materials with formal diabetes education demonstrates effectiveness on clinical and behavioral outcomes in populations
+with low literacy (150). However, more research is needed to establish the most effective strategies for enhancing retention
 and application of diabetes knowledge
 among various populations of people
 with diabetes (148,151).
-Health numeracy is also essential in dia-
-betes prevention and management. Health
+Health numeracy is also essential in dia-betes prevention and management. Health
 numeracy requires primary numeric skills,
 diabetesjournals.org/care
 Improving Care and Promoting Health in Populations
@@ -1286,33 +991,26 @@ S21
 ©AmericanDiabetesAssociation
 
 applied health numeracy, and interpretive
-health numeracy, which is especially impor-
-tant for people using diabetes technologies
+health numeracy, which is especially important for people using diabetes technologies
 like insulin pumps (152). An emotional
 component also affects a person’s ability to
 understand concepts of risk, probability,
 and communication of scientiﬁc evidence
 (153). People with prediabetes or diabetes
 often need to perform numeric tasks such
-as interpreting food labels and blood glu-
-cose levels to make treatment decisions.
+as interpreting food labels and blood glucose levels to make treatment decisions.
 Thus, both health literacy and numeracy
-are necessary for enabling effective com-
-munication between people with diabe-
-tes and health professionals, arriving at
+are necessary for enabling effective communication between people with diabetes and health professionals, arriving at
 a treatment plan, and making diabetes
 self-management task decisions. If people
 with diabetes appear not to understand
-concepts associated with treatment deci-
-sions, both can be assessed using standard-
-ized screening measures (154). Adjunctive
+concepts associated with treatment decisions, both can be assessed using standardized screening measures (154). Adjunctive
 education and support may be indicated if
 limited health literacy and numeracy are
 barriers to optimal care decisions (60).
 Social Capital and Community
 Support
-Social capital, which comprises commu-
-nity and personal network instrumental
+Social capital, which comprises community and personal network instrumental
 support, promotes better health, whereas
 lack of social support is associated with
 poorer health outcomes in individuals
@@ -1324,38 +1022,29 @@ clinical practice but may be underlying
 reasons for adverse health outcomes and
 lower engagement in beneﬁcial self-care
 behaviors and medication use. Optimally
-identifying and leveraging community re-
-sources are core components of chronic
+identifying and leveraging community resources are core components of chronic
 care management (15).
 Health care community linkages are
 receiving increasing attention from the
 American Medical Association, the Agency
 for Healthcare Research and Quality, and
 others to promote the translation of clinical
-recommendations for nutrition and physi-
-cal activity in real-world settings (156).
+recommendations for nutrition and physical activity in real-world settings (156).
 Community health workers (CHWs) (157),
-community paramedics (158), peer sup-
-porters (159,160), and lay leaders (161)
-may assist in the delivery of DSMES serv-
-ices (119,162), particularly in underserved
+community paramedics (158), peer supporters (159,160), and lay leaders (161)
+may assist in the delivery of DSMES services (119,162), particularly in underserved
 communities. The American Public Health
 Association deﬁnes a CHW as a “frontline
 public health worker who is a trusted
 member of and/or has an unusually close
 understanding of the community served”
-(163). CHWs can be part of an evidence-
-based strategy to improve the manage-
-ment of diabetes and cardiovascular risk
+(163). CHWs can be part of an evidence-based strategy to improve the management of diabetes and cardiovascular risk
 factors in underserved communities and
 health care systems (164). The CHW scope
 of practice in areas such as outreach and
 communication, advocacy, social support,
-basic health education, referrals to commu-
-nity clinics, and other services has success-
-fully provided social and primary preventive
-services to underserved populations in ru-
-ral and hard-to-reach communities. Even
+basic health education, referrals to community clinics, and other services has successfully provided social and primary preventive
+services to underserved populations in rural and hard-to-reach communities. Even
 though CHWs’ core competencies are not
 clinical in nature, in some circumstances,
 clinicians may delegate limited clinical
@@ -1365,34 +1054,24 @@ the direct supervision of the delegating
 health professional and following state
 health care laws and statutes (165,166).
 Community paramedics are advanced
-paramedics with training in chronic dis-
-ease monitoring and education, medica-
-tion management, care coordination, and
-SDOH in addition to their emergency med-
-ical services expertise.While their scope of
+paramedics with training in chronic disease monitoring and education, medication management, care coordination, and
+SDOH in addition to their emergency medical services expertise.While their scope of
 practice varies across states, community
-paramedics can engage and support peo-
-ple living with diabetes under the direction
-of a medical director by delivering diabe-
-tes education, assisting with medication
-management, performing health assess-
-ments and wound care, and connecting
+paramedics can engage and support people living with diabetes under the direction
+of a medical director by delivering diabetes education, assisting with medication
+management, performing health assessments and wound care, and connecting
 people with diabetes and care partners
 with clinical and community resources
 (158).
 SUMMARY
 Improving individual and population health
-for people with and at risk for diabetes re-
-quires engagement of and collaboration
+for people with and at risk for diabetes requires engagement of and collaboration
 between people with diabetes and their
 caregivers, interprofessional health care
-teams, health systems, community part-
-ners, payors, policymakers, and public
+teams, health systems, community partners, payors, policymakers, and public
 health agencies. This section provides
 guidance to facilitate implementation of
-evidence-based diabetes care recommen-
-dations that are discussed in the Stand-
-ards of Care with the goal of improving
+evidence-based diabetes care recommendations that are discussed in the Standards of Care with the goal of improving
 health, eliminating health disparities, and
 reducing the impact of diabetes and its
 complications on individuals and society.
@@ -1423,8 +1102,7 @@ severity inﬂuence diabetes patients’ treatment
 priorities and self-management? J Gen Intern Med
 2007;22:1635–1640
 7. Fernandez A, Schillinger D, Warton EM, et al.
-Language barriers, physician-patient language con-
-cordance, and glycemic control among insured
+Language barriers, physician-patient language concordance, and glycemic control among insured
 Latinos with diabetes: the Diabetes Study of
 Northern California (DISTANCE). J Gen Intern Med
 2011;26:170–176
@@ -1491,13 +1169,11 @@ an enhanced primary care team model to
 improve diabetes care. Ann Fam Med 2022;20:
 505–511
 20. Levengood TW, Peng Y, Xiong KZ, et al.;
-Community Preventive Services Task Force.Team-
-based care to improve diabetes management: a
+Community Preventive Services Task Force.Team-based care to improve diabetes management: a
 community guide meta-analysis. Am J Prev Med
 2019;57:e17–e26
 21. Fortmann AL, Walker C, Barger K, et al. Care
-team integration in primary care improves one-
-year clinical and ﬁnancial outcomes in diabetes: a
+team integration in primary care improves one-year clinical and ﬁnancial outcomes in diabetes: a
 case for value-based care. Popul Health Manag
 2020;23:467–475
 22. Zupa MF, Arena VC, Johnson PA,Thearle MB,
@@ -1547,8 +1223,7 @@ Health
 Communities
 Model.
 Accessed 15 August 2024. Available from https://
-www.cms.gov/priorities/innovation/innovation-
-models/ahcm
+www.cms.gov/priorities/innovation/innovation-models/ahcm
 31. Centers for Medicare & Medicaid Services.
 Accountable Health Communities (AHC) Model
 Evaluation: Second Evaluation Report. Accessed
@@ -1595,16 +1270,13 @@ in diabetes care. Am Fam Physician 2022;105:
 281–288
 41. Crowley MJ, Tarkington PE, Bosworth HB,
 et al. Effect of a comprehensive telehealth
-intervention vs telemonitoring and care co-
-ordination in patients with persistently poor type 2
+intervention vs telemonitoring and care coordination in patients with persistently poor type 2
 diabetes control: a randomized clinical trial. JAMA
 Intern Med 2022;182:943–952
-42. Xu T, Pujara S, Sutton S, Rhee M. Tele-
-medicine in the management of type 1 diabetes.
+42. Xu T, Pujara S, Sutton S, Rhee M. Telemedicine in the management of type 1 diabetes.
 Prev Chronic Dis 2018;15:E13
 43. Kobe EA, Lewinski AA, Jeffreys AS, et al.
-Implementation of an intensive telehealth inter-
-vention for rural patients with clinic-refractory
+Implementation of an intensive telehealth intervention for rural patients with clinic-refractory
 diabetes. J Gen Intern Med 2022;37:3080–3088
 44. Heitkemper EM, Mamykina L, Travers J,
 Smaldone A. Do health information technology
@@ -1636,8 +1308,7 @@ of randomized trials. CMAJ 2017;189:E341–E364
 49. Reagan L, Pereira K, Jefferson V, et al.
 Diabetes self-management training in a virtual
 environment. Diabetes Educ 2017;43:413–421
-50. Zhang K, Huang Q, Wang Q, et al. Tele-
-medicine in improving glycemic control among
+50. Zhang K, Huang Q, Wang Q, et al. Telemedicine in improving glycemic control among
 children and adolescents with type 1 diabetes
 mellitus: systematic review and meta-analysis. J
 Med Internet Res 2024;26:e51538
@@ -1647,32 +1318,24 @@ addressing social determinants of health. Diabetes
 Spectr 2021;34:357–362
 52. Khalid A, Dong Q, Chuluunbaatar E, Haldane
 V, Durrani H, Wei X. Implementation science
-perspectives on implementing telemedicine inter-
-ventions for hypertension or diabetes manage-
-ment: scoping review. J Med Internet Res 2023;
+perspectives on implementing telemedicine interventions for hypertension or diabetes management: scoping review. J Med Internet Res 2023;
 25:e42134
 53. Schmittdiel JA, Gopalan A, Lin MW, Banerjee
 S, Chau CV, Adams AS. Population health
-management for diabetes: health care system-
-level approaches for improving quality and
+management for diabetes: health care system-level approaches for improving quality and
 addressing disparities. Curr Diab Rep 2017;17:31
-54. Peterson KA, Carlin CS, Solberg LI, Nor-
-mington J, Lock EF. Care management processes
-important for high-quality diabetes care. Dia-
-betes Care 2023;46:1762–1769
+54. Peterson KA, Carlin CS, Solberg LI, Normington J, Lock EF. Care management processes
+important for high-quality diabetes care. Dia-betes Care 2023;46:1762–1769
 55. Raebel MA, Schmittdiel J, Karter AJ, Konieczny
 JL, Steiner JF. Standardizing terminology and
-deﬁnitions of medication adherence and per-
-sistence in research employing electronic data-
-bases. Med Care 2013;51:S11–S21
+deﬁnitions of medication adherence and persistence in research employing electronic databases. Med Care 2013;51:S11–S21
 56. Feifer C, Nemeth L, Nietert PJ, et al. Different
 paths to high-quality care: three archetypes of
 top-performing practice sites. Ann Fam Med
 2007;5:233–241
 57. Mungmode A, Noor N, Weinstock RS, et al.
 Making diabetes electronic medical record data
-actionable: promoting benchmarking and po-
-pulation health improvement using the T1D
+actionable: promoting benchmarking and population health improvement using the T1D
 Exchange Quality Improvement Portal. Clin
 Diabetes 2022;41:45–55
 58. Powell RE, Zaccardi F, Beebe C, et al. Strategies
@@ -1699,8 +1362,7 @@ Pract 2008;14(Suppl):S73–S81
 63. Tanhapour M, Peimani M, Rostam Niakan
 Kalhori S, et al. The effect of personalized
 intelligent digital systems for self-care training on
-type II diabetes: a systematic review and meta-
-analysis of clinical trials. Acta Diabetol 2023;60:
+type II diabetes: a systematic review and meta-analysis of clinical trials. Acta Diabetol 2023;60:
 1599–1631
 diabetesjournals.org/care
 Improving Care and Promoting Health in Populations
@@ -1722,16 +1384,13 @@ Part D Senior Savings Model. Accessed 26 July
 Available
 from
 https://www.cms.gov/
-priorities/innovation/innovation-models/part-d-
-savings-model
-67. Baig K, Dusetzina SB. Premiums and out-of-
-pocket spending for long-acting insulins under
+priorities/innovation/innovation-models/part-d-savings-model
+67. Baig K, Dusetzina SB. Premiums and out-ofpocket spending for long-acting insulins under
 the Medicare Part D Senior Savings Model. JAMA
 2022;328:2161–2162
 68. American Diabetes Association. State Insulin
 Copay Caps. Accessed 26 July 2024. Available from
-https://diabetes.org/tools-resources/affordable-
-insulin/state-insulin-copay-caps
+https://diabetes.org/tools-resources/affordable-insulin/state-insulin-copay-caps
 69. Suran M. All 3 major insulin manufacturers
 are cutting their prices–here’s what the news
 means for patients with diabetes. JAMA 2023;329:
@@ -1739,8 +1398,7 @@ means for patients with diabetes. JAMA 2023;329:
 70. American Diabetes Association. Insulin Cost
 and Affordability. Leading the Fight for Insulin
 Affordability. Accessed 26 July 2024. Available
-from https://diabetes.org/tools-support/insulin-
-affordability
+from https://diabetes.org/tools-support/insulinaffordability
 71. McCoy RG, Van Houten HK, Karaca-Mandic
 P, Ross JS, Montori VM, Shah ND. Second-line
 therapy for type 2 diabetes management: the
@@ -1755,8 +1413,7 @@ Advantage, 2016 to 2019. JAMA Netw Open
 73. Benning TJ, Heien HC, Herges JR, Creo AL, Al
 Nofal A, McCoy RG. Glucagon ﬁll rates and cost
 among children and adolescents with type 1
-diabetes in the United States, 2011-2021. Dia-
-betes Res Clin Pract 2023;206:111026
+diabetes in the United States, 2011-2021. Dia-betes Res Clin Pract 2023;206:111026
 74. Herges JR, Haag JD, Kosloski-Tarpenning KA,
 Mara KC, McCoy RG. Gaps in glucagon ﬁlls
 among commercially insured patients receiving a
@@ -1774,14 +1431,11 @@ insulin pump utilization in the United States: key
 themes and evidentiary gaps. Diabetes Obes
 Metab 2024;26:4293–4301
 77. Eberly LA, Yang L, Eneanya ND, et al.
-Association of race/ethnicity, gender, and socio-
-economic status with sodium-glucose cotrans-
-porter 2 inhibitor use among patients with
+Association of race/ethnicity, gender, and socioeconomic status with sodium-glucose cotransporter 2 inhibitor use among patients with
 diabetes in the US. JAMA Netw Open 2021;4:
 e216139
 78. Eberly LA, Yang L, Essien UR, et al. Racial,
-ethnic, and socioeconomic inequities in glucagon-
-like
+ethnic, and socioeconomic inequities in glucagon-like
 peptide-1
 receptor agonist
 use
@@ -1815,8 +1469,7 @@ exploring the potential impacts. Curr Diab Rep
 and Evaluation. Health Coverage Changes Under
 the Affordable Care Act: End of 2021 Update.
 2022. Accessed 26 July 2024. Available from
-https://aspe.hhs.gov/reports/health-coverage-
-changes-2021-update
+https://aspe.hhs.gov/reports/health-coveragechanges-2021-update
 85. Casagrande SS, McEwen LN, Herman WH.
 Changes in health insurance coverage under the
 Affordable Care Act: a national sample of U.S.
@@ -1833,8 +1486,7 @@ ehbs-2021-summary-of-ﬁndings/
 88. U.S. Bureau of Labor Statistics. Employee
 Beneﬁts. High Deductible Health Plans and Health
 Savings Accounts. Accessed 26 July 2024. Available
-from https://www.bls.gov/ebs/factsheets/high-
-deductible-health-plans-and-health-savings-accounts
+from https://www.bls.gov/ebs/factsheets/high-deductible-health-plans-and-health-savings-accounts
 .htm
 89. Garabedian LF, Zhang F, LeCates R, Wallace
 J, Ross-Degnan D, Wharam JF. Trends in high
@@ -1874,8 +1526,7 @@ Strategy:
 Fact
 Sheet.
 Accessed 26 July 2024. Available from https://
-www.ahrq.gov/workingforquality/about/nqs-fact-
-sheets/nqs-fact-sheet-0214.html
+www.ahrq.gov/workingforquality/about/nqs-fact-sheets/nqs-fact-sheet-0214.html
 96. Odugbesan O, Mungmode A, Rioles N, et al.;
 T1D Exchange Quality Improvement Collaborative.
 Increasing continuous glucose monitoring use for
@@ -1915,8 +1566,7 @@ future directions. Diabet Med 2016;33:734–741
 rules–striking the balance between participation
 and transformative potential. N Engl J Med
 2011;365:e6
-103. Washington AE, Lipstein SH. The Patient-
-Centered Outcomes Research Institute–promoting
+103. Washington AE, Lipstein SH. The Patient-Centered Outcomes Research Institute–promoting
 better information, decisions, and health. N Engl J
 Med 2011;365:e31
 104. Hill-Briggs F, Adler NE, Berkowitz SA, et al.
@@ -1930,10 +1580,8 @@ B,
 Albrecht SS. Racial and ethnic disparities in
 glycemic control among insured US adults. JAMA
 Netw Open 2023;6:e2336307
-106. Patel MR, Piette JD, Resnicow K, Kowalski-
-Dobson T, Heisler M. Social determinants of
-health, cost-related nonadherence, and cost-
-reducing behaviors among adults with diabetes:
+106. Patel MR, Piette JD, Resnicow K, KowalskiDobson T, Heisler M. Social determinants of
+health, cost-related nonadherence, and cost-reducing behaviors among adults with diabetes:
 ﬁndings from the National Health Interview
 Survey. Med Care 2016;54:796–803
 S24
@@ -1946,8 +1594,7 @@ Health, World Health Organization. Closing the
 Gap in a Generation: Health Equity Through
 Action on the Social Determinants of Health.
 2008. Accessed 26 July 2024. Available from
-https://www.who.int/publications/i/item/WHO-
-IER-CSDH-08.1
+https://www.who.int/publications/i/item/WHOIER-CSDH-08.1
 108. Dixon B, Pe~na M-M,Taveras EM. Lifecourse
 approach to racial/ethnic disparities in childhood
 obesity. Adv Nutr 2012;3:73–82
@@ -1968,16 +1615,13 @@ disparities_july2022-6-20-2022.pdf
 112. Centers for Medicare & Medicaid Services.
 CMS Framework for Health Equity 2022–2032.
 Accessed 15 August 2024. Available from https://
-www.cms.gov/ﬁles/document/cms-framework-
-health-equity-2022.pdf
+www.cms.gov/ﬁles/document/cms-frameworkhealth-equity-2022.pdf
 113. National Committee for Quality Assurance.
 Healthcare Effectiveness Data and Information
 Set (HEDIS-MY) 2024. Accessed 15 August 2024.
 Available
 from
-https://www.ncqa.org/wp-
-content/uploads/HEDIS-MY-2024-Measure-
-Description.pdf
+https://www.ncqa.org/wp-content/uploads/HEDIS-MY-2024-MeasureDescription.pdf
 114. Centers for Medicare & Medicaid Services.
 Quality Payment Program. Explore Measures &
 Activities. Accessed 15 August 2024. Available
@@ -2013,8 +1657,7 @@ on
 National Health Promotion and Disease Prevention
 Objectives for 2030. Accessed 26 July 2024.
 Available from https://health.gov/our-work/
-national-health-initiatives/healthy-people/healthy-
-people-2030/secretarys-advisory-committee-2030
+national-health-initiatives/healthy-people/healthy-people-2030/secretarys-advisory-committee-2030
 119. National Academy of Sciences. A Framework
 for Educating Health Professionals to Address the
 Social Determinants of Health. 2016. Accessed 26
@@ -2048,8 +1691,7 @@ of social needs screening and interventions in
 clinical settings on utilization, cost, and clinical
 outcomes: a systematic review. Health Equity
 2022;6:454–475
-127. Rabbitt MP, Hales LJ, Burke MP, Coleman-
-Jensen A. Household Food Security in the United
+127. Rabbitt MP, Hales LJ, Burke MP, ColemanJensen A. Household Food Security in the United
 States in 2022 (Report No. ERR-325). U.S.
 Department of Agriculture, Economic Research
 Service. Accessed 22 August 2024. Available from
@@ -2128,8 +1770,7 @@ veterans. Public Health Rep 2014;129:428–436
 139. Baxter AJ, Tweed EJ, Katikireddi SV, Thomson
 H. Effects of Housing First approaches on health
 and well-being of adults who are homeless or at
-risk of homelessness: systematic review and meta-
-analysis of randomised controlled trials. J Epidemiol
+risk of homelessness: systematic review and meta-analysis of randomised controlled trials. J Epidemiol
 Community Health 2019;73:379–387
 140. Al-Rousan T, AlHeresh R, Saadi A, et al.
 Epidemiology of cardiovascular disease and its
@@ -2153,8 +1794,7 @@ Publications/AgCensus/2022/index.php#full_report
 144. Soto S, Yoder AM, Aceves B, Nu~no T,
 Sepulveda R, Rosales CB. Determining regional
 differences in barriers to accessing health care
-among farmworkers using the National Agri-
-cultural Workers Survey. J Immigr Minor Health
+among farmworkers using the National Agricultural Workers Survey. J Immigr Minor Health
 2023;25:324–330
 145. U.S. Department of Health & Human
 Services. National Standards for Culturally and
@@ -2196,8 +1836,7 @@ Interventions for improving health literacy in
 migrants. Cochrane Database Syst Rev 2023;11:
 CD013303
 152. Turrin KB, Trujillo JM. Effects of diabetes
-numeracy on glycemic control and diabetes self-
-management behaviors in patients on insulin
+numeracy on glycemic control and diabetes self-management behaviors in patients on insulin
 pump therapy. Diabetes Ther 2019;10:1337–1346
 153. Schapira MM, Fletcher KE, Gilligan MA,
 et al. A framework for health numeracy: how
@@ -2245,8 +1884,7 @@ prevention and disease management with special
 reference to diabetes: systematic reviews. Clin
 Diabetes Endocrinol 2017;3:4
 161. Foster G, Taylor SJC, Eldridge SE, Ramsay J,
-Grifﬁths CJ. Self-management education pro-
-grammes by lay leaders for people with chronic
+Grifﬁths CJ. Self-management education programmes by lay leaders for people with chronic
 conditions. Cochrane Database Syst Rev 2007:
 Cd005108
 162. Piatt GA, Rodgers EA, Xue L, Zgibor JC.
@@ -2277,8 +1915,7 @@ help
 patients
 manage diabetes. Updated 25 October 2022.
 Accessed 26 July 2024. Available from https://
-www.thecommunityguide.org/content/community-
-health-workers-help-patients-manage-diabetes
+www.thecommunityguide.org/content/community-health-workers-help-patients-manage-diabetes
 165. Cuellar AE, Calonge BN. The Community
 Preventive Services Task Force: 25 years of
 effectiveness, economics, and equity. Am J Prev
@@ -2287,8 +1924,7 @@ Med 2022;62:e371–e373
 Considerations for Community Health Workers
 and Their Employers. Accessed 22 August 2024.
 Available from https://www.networkforphl.org/
-resources/legal-considerations-for-community-
-health-workers-and-their-employers/
+resources/legal-considerations-for-community-health-workers-and-their-employers/
 S26
 Improving Care and Promoting Health in Populations
 Diabetes Care Volume 48, Supplement 1, January 2025

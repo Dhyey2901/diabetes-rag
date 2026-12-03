@@ -11,8 +11,7 @@ interprofessional expert committee, are responsible for updating the Standards o
 Care annually, or more frequently as warranted. For a detailed description of ADA
 standards, statements, and reports, as well as the evidence-grading system for ADA’s
 clinical practice recommendations and a full list of Professional Practice Committee
-members, please refer to Introduction and Methodology. Readers who wish to com-
-ment on the Standards of Care are invited to do so at professional.diabetes.org/SOC.
+members, please refer to Introduction and Methodology. Readers who wish to comment on the Standards of Care are invited to do so at professional.diabetes.org/SOC.
 Recommendations
 13.1 Assess the medical, psychological, functional (self-management abilities),
 and social domains in older adults with diabetes to provide a framework to
@@ -26,21 +25,13 @@ of people over the age of 65 years have diabetes (1,2). The number of older adul
 living with these conditions is expected to increase rapidly in the coming decades.
 Diabetes in older adults is a highly heterogeneous condition. While type 2 diabetes
 predominates in the older population as in the younger population, improvements
-in insulin delivery, technology, and care over the last few decades have led to in-
-creasing numbers of people with childhood and adult-onset type 1 diabetes surviv-
-ing and thriving into their later decades.
+in insulin delivery, technology, and care over the last few decades have led to increasing numbers of people with childhood and adult-onset type 1 diabetes surviving and thriving into their later decades.
 Diabetes management in older adults requires regular assessment of medical,
-psychological, functional, and social domains. When assessing older adults with dia-
-betes, it is important to accurately categorize the type of diabetes as well as other
-factors, including diabetes duration, the presence of complications, and treatment-
-related concerns, such as fear of hypoglycemia. Screening for diabetes complica-
-tions in older adults should be individualized and periodically revisited, as the
+psychological, functional, and social domains. When assessing older adults with dia-betes, it is important to accurately categorize the type of diabetes as well as other
+factors, including diabetes duration, the presence of complications, and treatment-related concerns, such as fear of hypoglycemia. Screening for diabetes complications in older adults should be individualized and periodically revisited, as the
 results of screening tests may impact treatment goals and therapeutic approaches
-(3–5). Older adults with diabetes have higher rates of functional disability, acceler-
-ated muscle loss, mobility impairment, frailty, and coexisting illnesses, such as hyper-
-tension, chronic kidney disease, coronary heart disease, stroke, and premature death
-than those without diabetes. At the same time, older adults with diabetes also re-
-quire greater caregiver support and are at greater risk than other older adults for
+(3–5). Older adults with diabetes have higher rates of functional disability, accelerated muscle loss, mobility impairment, frailty, and coexisting illnesses, such as hypertension, chronic kidney disease, coronary heart disease, stroke, and premature death
+than those without diabetes. At the same time, older adults with diabetes also require greater caregiver support and are at greater risk than other older adults for
 *A complete list of members of the American
 Diabetes Association Professional Practice Committee
 can be found at https://doi.org/10.2337/dc25-SINT.
@@ -64,16 +55,13 @@ Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
 several common geriatric syndromes such
-as cognitive impairment, depression, uri-
-nary incontinence, injurious falls, persistent
+as cognitive impairment, depression, urinary incontinence, injurious falls, persistent
 pain, and frailty as well as polypharmacy
 (1). These conditions may impact older
-adults’ diabetes self-management abili-
-ties and quality of life if left unaddressed
+adults’ diabetes self-management abilities and quality of life if left unaddressed
 (2,6,7). See Section 4, “Comprehensive
 Medical Evaluation and Assessment of
-Comorbidities,” for the full range of is-
-sues to consider when caring for older
+Comorbidities,” for the full range of issues to consider when caring for older
 adults with diabetes. The Institute for
 Healthcare Improvement has developed
 an evidence-based “4Ms” framework for
@@ -84,22 +72,14 @@ approach to the care of older adults are
 Mentation, Medications, Mobility, and
 What Matters Most (person centered),
 with the understanding that any one of
-the components may affect another do-
-main (8). This approach has been con-
-ceptualized to address person-speciﬁc
-issues that may be interrelated and af-
-fect diabetes management in older indi-
-viduals in Fig. 13.1.
-The comprehensive assessment de-
-scribed above provides a framework to
-determine goals and therapeutic ap-
-proaches (9–11), including whether refer-
-ral for diabetes self-management education
+the components may affect another domain (8). This approach has been conceptualized to address person-speciﬁc
+issues that may be interrelated and affect diabetes management in older individuals in Fig. 13.1.
+The comprehensive assessment described above provides a framework to
+determine goals and therapeutic approaches (9–11), including whether referral for diabetes self-management education
 is appropriate (when complicating factors
 arise or when transitions in care occur) or
 whether the current plan is too complex
-for the individual’s self-management abil-
-ity or for the care partners providing care
+for the individual’s self-management ability or for the care partners providing care
 (12). Particular attention should be paid to
 complications that can develop over short
 periods of time and/or would signiﬁcantly
@@ -111,16 +91,13 @@ for details (3).
 NEUROCOGNITIVE FUNCTION
 Recommendation
 13.3 Screening for early detection of
-mild cognitive impairment or demen-
-tia should be performed for adults
+mild cognitive impairment or dementia should be performed for adults
 65 years of age or older at the initial
 visit, annually, and as appropriate. B
 Older adults with diabetes are at higher
-risk of cognitive decline and institution-
-alization (13,14). Presentation of cognitive
+risk of cognitive decline and institutionalization (13,14). Presentation of cognitive
 impairment ranges from subtle executive
-dysfunction to memory loss to overt de-
-mentia. People with diabetes have higher
+dysfunction to memory loss to overt dementia. People with diabetes have higher
 incidences of all-cause dementia, Alzheimer
 disease, and vascular dementia than people
 without diabetes (15). Both hyperglycemia
@@ -128,30 +105,22 @@ and hypoglycemia are associated with a
 decline in cognitive function (16–18), and
 longer duration of diabetes is associated
 with worsening cognitive function. A
-newly recognized clinical entity, diabetes-
-related dementia, is emerging as distinct
+newly recognized clinical entity, diabetes-related dementia, is emerging as distinct
 from Alzheimer disease and vascular
 dementia. Diabetes-related dementia is
 characterized by a slower progression of
-dementia, absence of typical neuroimag-
-ing ﬁndings, advanced age, elevated A1C
-levels, long duration of diabetes, high fre-
-quency of insulin use, frailty, sarcopenia,
+dementia, absence of typical neuroimaging ﬁndings, advanced age, elevated A1C
+levels, long duration of diabetes, high frequency of insulin use, frailty, sarcopenia,
 and dynapenia (loss of muscle strength
-not caused by neurologic or muscular dis-
-eases) (18). Ongoing studies are evaluat-
-ing whether lifestyle interventions may
+not caused by neurologic or muscular diseases) (18). Ongoing studies are evaluating whether lifestyle interventions may
 help to maintain cognitive function in
-older adults (19). However, studies on dia-
-betes prevention or intensive glycemic
+older adults (19). However, studies on dia-betes prevention or intensive glycemic
 and blood pressure management have
 not demonstrated a reduction in cognitive
 decline (20,21). A recent systematic review
-and meta-analysis showed that glucose-
-lowering drugs, such as thiazolidinediones,
+and meta-analysis showed that glucose-lowering drugs, such as thiazolidinediones,
 glucagon-like peptide 1 receptor agonists
-(GLP-1 RAs) and sodium–glucose cotrans-
-porter 2 (SGLT2) inhibitors, have shown
+(GLP-1 RAs) and sodium–glucose cotransporter 2 (SGLT2) inhibitors, have shown
 small beneﬁts on slowing progression of
 cognitive decline (22). Cardiovascular
 risk factors are also associated with an
@@ -212,8 +181,7 @@ Leg weakness
 Neuropathy
 •
 Vision and hearing impairment
-Using the 4Ms Framework of Age-Friendly Health Systems to Address Person-
-Specific Issues That Can Affect Diabetes Management
+Using the 4Ms Framework of Age-Friendly Health Systems to Address Person-Specific Issues That Can Affect Diabetes Management
 Figure 13.1—Using the 4Ms framework of age-friendly health systems to address person-speciﬁc issues that can affect diabetes management.
 diabetesjournals.org/care
 Older Adults
@@ -222,38 +190,28 @@ S267
 
 dementia. Management of blood pressure
 and cholesterol lowering with statins have
-been associated with a reduced risk of inci-
-dent dementia and are, thus, particularly
+been associated with a reduced risk of incident dementia and are, thus, particularly
 important in older adults with diabetes.
-Recently, the U.S. Food and Drug Ad-
-ministration (FDA) approved two new
+Recently, the U.S. Food and Drug Administration (FDA) approved two new
 anti-amyloid monoclonal antibodies for
 the treatment of early Alzheimer disease
-(23,24).While these drugs lower the amy-
-loid burden in the brain and appear to
+(23,24).While these drugs lower the amyloid burden in the brain and appear to
 slow cognitive decline, the slowing is
 modest and of unclear signiﬁcance and
-duration. In addition, a substantial minor-
-ity of individuals developed imaging ab-
-normalities consistent with brain edema
+duration. In addition, a substantial minority of individuals developed imaging abnormalities consistent with brain edema
 or hemorrhage. Whether these drugs will
 provide net beneﬁt for older adults with
 diabetes remains to be determined.
 Identifying cognitive impairment early
 has important implications for diabetes
-care. The presence of cognitive impair-
-ment can make it challenging for health
+care. The presence of cognitive impairment can make it challenging for health
 care professionals to help people with
 diabetes reach individualized glycemic,
 blood pressure, and lipid goals. Cognitive
-dysfunction may make it difﬁcult for indi-
-viduals to perform complex self-care tasks
-(25), such as monitoring glucose and ad-
-ministering and adjusting insulin doses.
-Also, it can hinder their ability to appropri-
-ately maintain the timing and nutritional
-content of their meals. These factors in-
-crease risk for hypoglycemia, which, in
+dysfunction may make it difﬁcult for individuals to perform complex self-care tasks
+(25), such as monitoring glucose and administering and adjusting insulin doses.
+Also, it can hinder their ability to appropriately maintain the timing and nutritional
+content of their meals. These factors increase risk for hypoglycemia, which, in
 turn, can worsen cognitive function and
 have multiple other adverse effects in
 older individuals with diabetes. When
@@ -261,16 +219,11 @@ clinicians are providing care for people
 with cognitive dysfunction, it is critical
 to simplify care plans and to ascertain
 and engage the appropriate support
-structure to assist individuals in all as-
-pects of care.
+structure to assist individuals in all aspects of care.
 Older adults with diabetes should be
-carefully screened and monitored for cog-
-nitive impairment (2). Several simple as-
-sessment tools are available to screen for
+carefully screened and monitored for cognitive impairment (2). Several simple assessment tools are available to screen for
 cognitive impairment (25,26), such as the
-Mini-Mental State Examination (27), Mini-
-Cog (28), and the Montreal Cognitive As-
-sessment (29), which may help to identify
+Mini-Mental State Examination (27), Mini-Cog (28), and the Montreal Cognitive Assessment (29), which may help to identify
 individuals requiring neuropsychological
 evaluation, particularly when dementia
 is suspected (i.e., in those experiencing
@@ -278,66 +231,48 @@ memory loss, a decrease in executive
 function, and declines in their basic and
 instrumental activities of daily living).
 Annual screening is indicated for adults
-65 years of age or older for early detec-
-tion of mild cognitive impairment or
+65 years of age or older for early detection of mild cognitive impairment or
 dementia (4,30). Screening for cognitive
 impairment should also be considered
-when an individual presents with a sig-
-niﬁcant decline in clinical status due to
-increased problems with self-care activi-
-ties and medication management, such
+when an individual presents with a signiﬁcant decline in clinical status due to
+increased problems with self-care activities and medication management, such
 as errors in calculating insulin dose, difﬁ-
 culty counting carbohydrates, skipped
 meals, skipped insulin doses, and difﬁculty
-recognizing, preventing, or treating hypo-
-glycemia. People who screen positive for
-cognitive impairment should receive diag-
-nostic assessment as appropriate, including
+recognizing, preventing, or treating hypoglycemia. People who screen positive for
+cognitive impairment should receive diagnostic assessment as appropriate, including
 referral to a behavioral health professional
 for formal cognitive and neuropsychological
 evaluation if indicated and feasible (31).
 HYPOGLYCEMIA
 Recommendations
 13.4 Ascertain and address episodes
-of hypoglycemia at routine visits be-
-cause older adults with diabetes have
-a greater risk of hypoglycemia, espe-
-cially when treated with hypoglycemic
-agents (e.g., sulfonylureas, megliti-
-nides, and insulin). B
+of hypoglycemia at routine visits because older adults with diabetes have
+a greater risk of hypoglycemia, especially when treated with hypoglycemic
+agents (e.g., sulfonylureas, meglitinides, and insulin). B
 13.5 Recommend continuous glucose
 monitoring (CGM) for older adults
-with type 1 diabetes to improve gly-
-cemic outcomes, reduce hypoglyce-
-mia, and reduce treatment burden. A
+with type 1 diabetes to improve glycemic outcomes, reduce hypoglycemia, and reduce treatment burden. A
 13.6 Offer CGM for older adults with
 type 2 diabetes on insulin therapy to
-improve glycemic outcomes and re-
-duce hypoglycemia. B
+improve glycemic outcomes and reduce hypoglycemia. B
 13.7 Consider the use of automated
 insulin delivery systems, A mechanical
 insulin delivery systems, E and other
 advanced insulin delivery devices such
 as connected pens E to reduce risk
 of hypoglycemia for older adults,
-based on individual ability and sup-
-port system.
-Older adults may be at higher risk of hy-
-poglycemia for many reasons, including
+based on individual ability and support system.
+Older adults may be at higher risk of hypoglycemia for many reasons, including
 irregular meal intake, insulin deﬁciency
-necessitating insulin therapy, and wors-
-ening kidney function (32). As described
+necessitating insulin therapy, and worsening kidney function (32). As described
 above, older adults have higher rates of
 unidentiﬁed cognitive impairment and
-dementia, leading to difﬁculties in per-
-forming complex self-care activities (e.g.,
-glucose monitoring and insulin dose adjust-
-ment). Cognitive decline has been associ-
-ated with increased risk of hypoglycemia,
+dementia, leading to difﬁculties in performing complex self-care activities (e.g.,
+glucose monitoring and insulin dose adjustment). Cognitive decline has been associated with increased risk of hypoglycemia,
 and conversely, severe hypoglycemia has
 been linked to increased risk of dementia
-(33–35). Therefore, as discussed in Rec-
-ommendation 13.3, it is important to
+(33–35). Therefore, as discussed in Recommendation 13.3, it is important to
 routinely screen older adults for cognitive
 impairment and dementia and discuss
 ﬁndings with the individuals and their
@@ -345,9 +280,7 @@ care partners.
 People with diabetes and their care
 partners should be routinely queried
 about their history of hypoglycemic
-events, impaired hypoglycemia aware-
-ness, and fear of hypoglycemia as dis-
-cussed in Section 6, “Glycemic Goals and
+events, impaired hypoglycemia awareness, and fear of hypoglycemia as discussed in Section 6, “Glycemic Goals and
 Hypoglycemia.” Older adults can also be
 stratiﬁed for future risk for hypoglycemia
 with validated risk calculators (e.g., Kaiser
@@ -356,24 +289,14 @@ diabetes) (36) and with consideration of
 hypoglycemia risk factors (Table 6.5). An
 important step to mitigate hypoglycemia
 risk is to determine whether the person
-with diabetes is skipping meals or inadver-
-tently repeating doses of their medica-
-tions. Glycemic goals and pharmacologic
+with diabetes is skipping meals or inadvertently repeating doses of their medications. Glycemic goals and pharmacologic
 treatments may need to be adjusted to
-minimize the occurrence of hypoglyce-
-mic events (2). This recommendation is
-supported by results from multiple ran-
-domized controlled trials, such as the Ac-
-tion to Control Cardiovascular Risk in
-Diabetes (ACCORD) study and the Veter-
-ans Affairs Diabetes Trial (VADT), which
-showed that intensive treatment proto-
-cols aimed to achieve an A1C <6.0%
-with complex drug plans signiﬁcantly in-
-creased the risk for hypoglycemia requir-
-ing assistance compared with standard
-treatment (37,38). However, these inten-
-sive treatment plans included extensive
+minimize the occurrence of hypoglycemic events (2). This recommendation is
+supported by results from multiple randomized controlled trials, such as the Action to Control Cardiovascular Risk in
+Diabetes (ACCORD) study and the Veterans Affairs Diabetes Trial (VADT), which
+showed that intensive treatment protocols aimed to achieve an A1C <6.0%
+with complex drug plans signiﬁcantly increased the risk for hypoglycemia requiring assistance compared with standard
+treatment (37,38). However, these intensive treatment plans included extensive
 use of insulin and minimal use of GLP-1
 RAs, and they preceded the availability of
 SGLT2 inhibitors.
@@ -382,10 +305,8 @@ Monitoring and Advanced Insulin
 Delivery Devices
 For older adults with type 1 diabetes,
 continuous glucose monitoring (CGM) is a
-useful approach to predicting and reduc-
-ing the risk of hypoglycemia (39). In the
-Wireless Innovation in Seniors with Dia-
-betes Mellitus (WISDM) trial, adults over
+useful approach to predicting and reducing the risk of hypoglycemia (39). In the
+Wireless Innovation in Seniors with Dia-betes Mellitus (WISDM) trial, adults over
 60 years of age with type 1 diabetes were
 randomized to CGM or standard blood
 glucose monitoring. Over 6 months, use
@@ -409,36 +330,25 @@ the 6-month trial extension, these beneﬁts
 were sustained for up to a year (42).These
 and other short-term trials are supported
 by observational data from the Diabetes
-Control and Complications Trial/Epidemiol-
-ogy of Diabetes Interventions and Compli-
-cations (DCCT/EDIC) study indicating that
+Control and Complications Trial/Epidemiology of Diabetes Interventions and Complications (DCCT/EDIC) study indicating that
 among older adults (mean age 58 years)
 with long-standing type 1 diabetes, routine
 CGM and insulin pump use was associated
-with fewer hypoglycemic events and hy-
-perglycemic excursions and lower A1C lev-
-els (43). While the current evidence base
-for older adults is primarily in type 1 diabe-
-tes, the evidence demonstrating the clini-
-cal beneﬁts of CGM for people with type 2
+with fewer hypoglycemic events and hyperglycemic excursions and lower A1C levels (43). While the current evidence base
+for older adults is primarily in type 1 diabetes, the evidence demonstrating the clinical beneﬁts of CGM for people with type 2
 diabetes using insulin is growing (44) (see
 Section 7, “Diabetes Technology”). The
 DIAMOND (Multiple Daily Injections and
-Continuous Glucose Monitoring in Diabe-
-tes) study demonstrated that in adults
+Continuous Glucose Monitoring in Diabetes) study demonstrated that in adults
 $60 years of age with either type 1 or
-type 2 diabetes using multiple daily in-
-jections of insulin, CGM use was associ-
-ated with improved A1C and reduced
+type 2 diabetes using multiple daily injections of insulin, CGM use was associated with improved A1C and reduced
 glycemic variability (45). An analysis of the
 results of the MOBILE study, which focused
 on adults aged $65 years and compared
-CGM with blood glucose meter monitor-
-ing, showed that the mean A1C change at
+CGM with blood glucose meter monitoring, showed that the mean A1C change at
 8 months was greater in older adults than
 in younger adults (0.65% vs. –0.35%)
-with type 2 diabetes treated with basal in-
-sulin and oral glucose-lowering agents.
+with type 2 diabetes treated with basal insulin and oral glucose-lowering agents.
 Similarly, the increase in time in range
 (TIR) at 8 months was greater in the older
 adult group than in the younger adult
@@ -446,24 +356,18 @@ group (19% vs. 12%, P = 0.01) and the
 decrease in time above range was greater
 in the older adult group as well, which
 shows that CGM beneﬁts extend to older
-adults with type 2 diabetes who are non-
-intensively treated (46). Older adults with
-physical or cognitive limitations who re-
-quire monitoring of blood glucose by a
-surrogate or reside in group homes or as-
-sisted living facilities are other populations
+adults with type 2 diabetes who are nonintensively treated (46). Older adults with
+physical or cognitive limitations who require monitoring of blood glucose by a
+surrogate or reside in group homes or assisted living facilities are other populations
 for which CGM may play a useful role.
 The availability of accurate CGM devices
 that can communicate with insulin pumps
-through Bluetooth has enabled the devel-
-opment of advanced insulin delivery algo-
-rithms for pumps. These algorithms fall
+through Bluetooth has enabled the development of advanced insulin delivery algorithms for pumps. These algorithms fall
 into two categories: predictive low-glucose
 suspend algorithms that automatically
 shut off insulin delivery if a hypoglycemic
 event is imminent and hybrid closed-loop
-algorithms that automatically adjust insu-
-lin infusion rates based on feedback from
+algorithms that automatically adjust insulin infusion rates based on feedback from
 a CGM to keep glucose levels in a goal
 range. Advanced insulin delivery devices
 have been shown to improve glycemic
@@ -471,60 +375,43 @@ outcomes in both children and adults
 with type 1 diabetes. Most trials of these
 devices have included people with type 1
 diabetes but relatively few older adults;
-however, data from two small random-
-ized controlled trials in older adults are
+however, data from two small randomized controlled trials in older adults are
 available. The Older Adult Closed Loop
 (ORACL) trial in 30 older adults (mean age
 67 years) with type 1 diabetes found that
 an automated insulin delivery (AID) strategy
-was associated with signiﬁcant impro-
-vements in TIR compared with sensor-
-augmented pump therapy (47). More-
-over, they found small but signiﬁcant
+was associated with signiﬁcant improvements in TIR compared with sensor-augmented pump therapy (47). Moreover, they found small but signiﬁcant
 decreases in hypoglycemia with the AID
-strategy. Boughton et al. (48) reported re-
-sults of an open-label, crossover design
+strategy. Boughton et al. (48) reported results of an open-label, crossover design
 clinical trial in 37 older adults ($60 years)
 in which 16 weeks of treatment with
 a hybrid closed-loop advanced insulin
 delivery system was compared with
 sensor-augmented pump therapy. They
-found that hybrid closed-loop insulin de-
-livery improved the proportion of time
-glucose was in range largely due to de-
-creases in hyperglycemia. In contrast to
-the ORACL study, no signiﬁcant differ-
-ences in hypoglycemia were observed.
+found that hybrid closed-loop insulin delivery improved the proportion of time
+glucose was in range largely due to decreases in hyperglycemia. In contrast to
+the ORACL study, no signiﬁcant differences in hypoglycemia were observed.
 Both studies enrolled older individuals
 whose blood glucose was relatively well
 managed (mean A1C 7.4%), and both
 used a crossover design comparing hybrid
-closed-loop insulin delivery to sensor-
-augmented pump therapy. A recent ran-
-domized controlled trial of older adults
+closed-loop insulin delivery to sensor-augmented pump therapy. A recent randomized controlled trial of older adults
 with type 2 diabetes using multiple daily
-injections who were unable to manage in-
-sulin therapy on their own revealed an in-
-crease of TIR of 27% over 12 weeks of AID
+injections who were unable to manage insulin therapy on their own revealed an increase of TIR of 27% over 12 weeks of AID
 use in addition to tailored home health
 care services (49).
 These trials provide the ﬁrst evidence
 that older individuals with long-standing
-type 1 and type 2 diabetes can success-
-fully use advanced insulin delivery tech-
-nologies to improve glycemic outcomes,
+type 1 and type 2 diabetes can successfully use advanced insulin delivery technologies to improve glycemic outcomes,
 as has been seen in younger populations.
 A recent real world evidence analysis of a
 Medicare population (n = 4,243, 89%
 with type 1 diabetes, mean age 67.4 years)
-also indicated that initiating hybrid closed-
-loop insulin delivery was associated with
+also indicated that initiating hybrid closed-loop insulin delivery was associated with
 improvements in mean glucose and a 10%
-increase in TIR (50). Use of such technolo-
-gies should be periodically reassessed, as
+increase in TIR (50). Use of such technologies should be periodically reassessed, as
 the burden may outweigh the beneﬁts in
-those with declining cognitive or func-
-tional status.
+those with declining cognitive or functional status.
 TREATMENT GOALS
 Recommendations
 13.8a Older adults with diabetes who
@@ -542,16 +429,13 @@ intermediate or complex health are
 clinically heterogeneous with variable
 life expectancy. Selection of glycemic
 goals should be individualized and
-should prioritize avoidance of hypogly-
-cemia, with less stringent goals (such as
+should prioritize avoidance of hypoglycemia, with less stringent goals (such as
 A1C <8.0% [<64 mmol/mol] and/or
 TIR 70–180 mg/dL [3.9–10.0 mmol]
 of 50% and time below range
 <70 mg/dL [3.9 mmol/L] of <1%) for
 those with signiﬁcant cognitive and/or
-functional limitations, frailty, severe co-
-morbidities, and a less favorable risk-to-
-beneﬁt ratio of diabetes medications. C
+functional limitations, frailty, severe comorbidities, and a less favorable risk-tobeneﬁt ratio of diabetes medications. C
 13.8c Older adults with very complex
 or poor health receive minimal beneﬁt
 from stringent glycemic goals. Clinicians
@@ -559,25 +443,18 @@ should focus on avoiding hypoglycemia
 and symptomatic hyperglycemia rather
 than achieving stringent glycemic
 goals. C
-13.9 Screening for diabetes compli-
-cations should be individualized in
+13.9 Screening for diabetes complications should be individualized in
 older adults with diabetes. Particular
-attention should be paid to compli-
-cations that would lead to impair-
-ment of functional status or quality
+attention should be paid to complications that would lead to impairment of functional status or quality
 of life. C
 13.10 Treatment of hypertension to
 individualized goal levels is indicated
 in most older adults with diabetes. B
-13.11 Treatment of other cardiovas-
-cular risk factors should be individu-
-alized in older adults with diabetes,
+13.11 Treatment of other cardiovascular risk factors should be individualized in older adults with diabetes,
 considering the time frame of bene-
-ﬁt. Lipid-lowering therapy and anti-
-platelet agents may beneﬁt those
+ﬁt. Lipid-lowering therapy and antiplatelet agents may beneﬁt those
 with life expectancies at least equal
-to the time frame of primary preven-
-tion or secondary intervention trials. E
+to the time frame of primary prevention or secondary intervention trials. E
 diabetesjournals.org/care
 Older Adults
 S269
@@ -591,13 +468,10 @@ management. Some older individuals may
 have developed diabetes years earlier
 and have signiﬁcant complications, others
 are newly diagnosed and may have had
-years of undiagnosed diabetes with resul-
-tant complications, and still, other older
+years of undiagnosed diabetes with resultant complications, and still, other older
 adults may have truly recent-onset disease
 with few or no complications (51). Some
-older adults with diabetes have other un-
-derlying chronic conditions, substantial dia-
-betes-related comorbidity, limited cognitive
+older adults with diabetes have other underlying chronic conditions, substantial dia-betes-related comorbidity, limited cognitive
 or physical functioning, or frailty (52,53).
 Other older individuals with diabetes have
 little comorbidity and are active.
@@ -605,12 +479,9 @@ Life expectancy is affected by the age
 of the individual, disease burden, and
 degree of disability. Multiple prognostic
 tools for life expectancy for older adults
-are available (54,55). Notably, the Life Ex-
-pectancy Estimator for Older Adults with
+are available (54,55). Notably, the Life Expectancy Estimator for Older Adults with
 Diabetes (LEAD) tool was developed and
-validated among older adults with diabe-
-tes, and a high risk score was strongly as-
-sociated with having a life expectancy of
+validated among older adults with diabetes, and a high risk score was strongly associated with having a life expectancy of
 <5 years (56).These data may be a useful
 starting point to inform decisions about
 selecting less stringent glycemic goals
@@ -619,11 +490,9 @@ preferences for the intensity and mode of
 glucose management (58). Health care
 professionals caring for older adults with
 diabetes must take this heterogeneity into
-consideration when setting and prioritiz-
-ing treatment goals (10,11) (Table 13.1).
+consideration when setting and prioritizing treatment goals (10,11) (Table 13.1).
 In addition, older adults with diabetes
-should be assessed for disease treat-
-ment and self-management knowledge,
+should be assessed for disease treatment and self-management knowledge,
 health literacy, and mathematical literacy
 (numeracy) at the onset and throughout
 treatment. See Fig. 6.2 for individual/
@@ -631,21 +500,18 @@ disease-related factors to consider when
 determining individualized glycemic goals.
 A1C results may be inaccurate in those
 who have received blood transfusions
-and who have medical conditions that im-
-pact red blood cell turnover (see Section 2,
+and who have medical conditions that impact red blood cell turnover (see Section 2,
 “Diagnosis and Classiﬁcation of Diabetes,”
 for additional details on the limitations of
 A1C) (59). Conditions affecting red blood
 cell turnover that are common in older
 adults include end-stage kidney disease,
-recent signiﬁcant blood loss, and eryth-
-ropoietin therapy. In these instances,
+recent signiﬁcant blood loss, and erythropoietin therapy. In these instances,
 blood glucose monitoring and/or CGM
 should be used for glycemic goal setting
 (Table 13.1). Serum glycated protein
 assays such as fructosamine may also be
-useful for glycemic monitoring in conjunc-
-tion with other measures (see Section 6,
+useful for glycemic monitoring in conjunction with other measures (see Section 6,
 “Glycemic
 Goals
 and
@@ -654,90 +520,62 @@ Hypoglycemia”)
 Older Adults With Good Functional
 Status and Without Complications
 There are few long-term studies in older
-adults demonstrating the beneﬁts of in-
-tensive glycemic, blood pressure, and
+adults demonstrating the beneﬁts of intensive glycemic, blood pressure, and
 lipid management. Older adults who
 can be expected to live long enough to
-realize the beneﬁts of long-term inten-
-sive diabetes management, who have
+realize the beneﬁts of long-term intensive diabetes management, who have
 good cognitive and physical function,
-and who choose to do so via shared deci-
-sion-making may be treated using thera-
-peutic interventions and goals similar to
+and who choose to do so via shared decision-making may be treated using therapeutic interventions and goals similar to
 those for younger adults with diabetes
 (Table 13.1).
-As for all people with diabetes, diabe-
-tes self-management education and on-
-going diabetes self-management support
+As for all people with diabetes, diabetes self-management education and ongoing diabetes self-management support
 are vital components of diabetes care for
-older adults and their caregivers. Self-
-management knowledge and skills should
-be reassessed following a signiﬁcant clini-
-cal change or hospitalization, when treat-
-ment plan changes are made, or when an
+older adults and their caregivers. Self-management knowledge and skills should
+be reassessed following a signiﬁcant clinical change or hospitalization, when treatment plan changes are made, or when an
 individual’s functional abilities diminish.
 In addition, declining or impaired ability to
 perform diabetes self-care behaviors may
 be an indication that an older person with
 diabetes needs a referral for cognitive and
-physical functional assessment, using age-
-normalized evaluation tools, as well as
-help establishing a support structure for di-
-abetes care (3,31).
+physical functional assessment, using agenormalized evaluation tools, as well as
+help establishing a support structure for diabetes care (3,31).
 Older Adults With Complications and
 Reduced Functionality
 Older adults with diabetes categorized as
 having complex or intermediate health
-(Table 13.1) are heterogeneous with re-
-spect to their function and life expectancy
+(Table 13.1) are heterogeneous with respect to their function and life expectancy
 (63–65). Based on concepts of competing
-mortality and time to beneﬁt, some peo-
-ple in this category with shorter life expec-
-tancy will have less beneﬁt from glucose
+mortality and time to beneﬁt, some people in this category with shorter life expectancy will have less beneﬁt from glucose
 lowering and should have less stringent
 glycemic goals (66). This is especially true
 for individuals with advanced diabetes
-complications, life-limiting comorbid ill-
-nesses, frailty, or substantial cognitive or
+complications, life-limiting comorbid illnesses, frailty, or substantial cognitive or
 functional impairments.These individuals
 are also more likely to experience serious
 adverse effects of therapeutics, such as
 hypoglycemia (67). However, those with
 poorly managed diabetes may be subject
-to acute complications of diabetes, in-
-cluding dehydration, poor wound healing,
+to acute complications of diabetes, including dehydration, poor wound healing,
 and hyperglycemic crises. Glycemic goals
-should, at a minimum, avoid these conse-
-quences. Factors to consider for individual-
-izing glycemic goals are outlined in Fig. 6.2
+should, at a minimum, avoid these consequences. Factors to consider for individualizing glycemic goals are outlined in Fig. 6.2
 and Fig. 13.1 (4Ms framework). Clinicians
 should also consider the balance of risks
 and beneﬁts of an individual’s diabetes
 medications, including disease-speciﬁc
-beneﬁts (such as reducing symptom-
-atic heart failure or stabilizing chronic
-kidney disease) and burdens such as hy-
-poglycemia risk, tolerability, difﬁculties of
-administration, inadequate support sys-
-tem, and ﬁnancial cost. In addition, atten-
-tion to oral health, vision and hearing loss,
-foot care, fall prevention, and early detec-
-tion of depression will improve quality of
+beneﬁts (such as reducing symptomatic heart failure or stabilizing chronic
+kidney disease) and burdens such as hypoglycemia risk, tolerability, difﬁculties of
+administration, inadequate support system, and ﬁnancial cost. In addition, attention to oral health, vision and hearing loss,
+foot care, fall prevention, and early detection of depression will improve quality of
 life.
-While Table 13.1 provides overall guid-
-ance for identifying complex and very
+While Table 13.1 provides overall guidance for identifying complex and very
 complex individuals, there is not yet global
-consensus on geriatric people classiﬁca-
-tion. Ongoing empiric research on the clas-
-siﬁcation of older adults with diabetes
+consensus on geriatric people classiﬁcation. Ongoing empiric research on the classiﬁcation of older adults with diabetes
 based on comorbid illness has repeatedly
 found three major classes of individuals: a
 healthy, a geriatric, and a cardiovascular
 class (10,63,68). The geriatric class has the
-highest prevalence of obesity, hyperten-
-sion, arthritis, and incontinence, and the
-cardiovascular class has the highest prev-
-alence of myocardial infarctions, heart
+highest prevalence of obesity, hypertension, arthritis, and incontinence, and the
+cardiovascular class has the highest prevalence of myocardial infarctions, heart
 failure, and stroke. Compared with the
 healthy class, the cardiovascular class has
 the highest risk of frailty and subsequent
@@ -749,18 +587,13 @@ to glucose management and speciﬁc
 glucose-lowering agents (69).
 Vulnerable Older Adults at the End of
 Life
-For people with diabetes receiving pallia-
-tive care and end-of-life care, the focus
+For people with diabetes receiving palliative care and end-of-life care, the focus
 should be to avoid hypoglycemia and
-symptomatic hyperglycemia while reduc-
-ing the burdens of glycemic management.
-Thus, as organ failure develops, the treat-
-ment plan will have to be deintensiﬁed
+symptomatic hyperglycemia while reducing the burdens of glycemic management.
+Thus, as organ failure develops, the treatment plan will have to be deintensiﬁed
 and one or more agents will need to be
 discontinued. At the end of life, most
-agents for type 2 diabetes may be re-
-moved (70). There is, however, no consen-
-sus for the management of type 1 diabetes
+agents for type 2 diabetes may be removed (70). There is, however, no consensus for the management of type 1 diabetes
 in this scenario (71). Consultation with a
 geriatric specialist might be warranted to
 S270
@@ -868,14 +701,11 @@ mmol/L)
 Consider likelihood
 of beneﬁt with
 statin
-This table represents a consensus framework for considering treatment goals for glycemia, blood pressure, and dyslipidemia in older adults with diabetes. The characteristic categories are general con-
-cepts. Not every individual will clearly fall into a particular category. Consideration of individual and care partner preferences, care partner engagement, abilities, and resources is an important aspect
+This table represents a consensus framework for considering treatment goals for glycemia, blood pressure, and dyslipidemia in older adults with diabetes. The characteristic categories are general concepts. Not every individual will clearly fall into a particular category. Consideration of individual and care partner preferences, care partner engagement, abilities, and resources is an important aspect
 of treatment individualization. Additionally, an individual’s health status and preferences may change over time. ADL, activities of daily living; CGM, continuous glucose monitoring; LTC, long-term care;
-TBR, time below range; TIR, time in range. *A lower A1C goal may be set for an individual if achievable without recurrent or severe hypoglycemia or undue treatment burden. †Coexisting chronic ill-
-nesses are conditions serious enough to require medications or lifestyle management and may include arthritis, cancer, heart failure, depression, emphysema, falls, hypertension, incontinence, stage 3
+TBR, time below range; TIR, time in range. *A lower A1C goal may be set for an individual if achievable without recurrent or severe hypoglycemia or undue treatment burden. †Coexisting chronic illnesses are conditions serious enough to require medications or lifestyle management and may include arthritis, cancer, heart failure, depression, emphysema, falls, hypertension, incontinence, stage 3
 or worse chronic kidney disease, myocardial infarction, and stroke. “Multiple” means at least three, but many individuals may have ﬁve or more (77). ‡The presence of a single end-stage chronic illness,
-such as stage 3–4 heart failure or oxygen-dependent lung disease, chronic kidney disease requiring dialysis, or uncontrolled metastatic cancer, may cause signiﬁcant symptoms or impairment of func-
-tional status and signiﬁcantly reduce life expectancy. Adapted from Kirkman et al. (3).
+such as stage 3–4 heart failure or oxygen-dependent lung disease, chronic kidney disease requiring dialysis, or uncontrolled metastatic cancer, may cause signiﬁcant symptoms or impairment of functional status and signiﬁcantly reduce life expectancy. Adapted from Kirkman et al. (3).
 diabetesjournals.org/care
 Older Adults
 S271
@@ -883,24 +713,18 @@ S271
 
 assist with complex medical and functional
 issues as well as advance care planning.
-See the section END-OF-LIFE CARE below for ad-
-ditional information.
+See the section END-OF-LIFE CARE below for additional information.
 Beyond Glycemic Management
 Although minimizing hyperglycemia may
 be important in older individuals with
 diabetes, greater reductions in morbidity
 and mortality are likely to result from a
-clinical focus on comprehensive cardiovas-
-cular risk factor modiﬁcation. There is
+clinical focus on comprehensive cardiovascular risk factor modiﬁcation. There is
 strong evidence from clinical trials of the
 value of treating hypertension in older
-adults (72,73), with treatment of hyper-
-tension to individualized target levels indi-
-cated in most. There is less evidence for
+adults (72,73), with treatment of hypertension to individualized target levels indicated in most. There is less evidence for
 lipid-lowering therapy and aspirin therapy,
-although the beneﬁts of these interven-
-tions for primary and secondary preven-
-tion are likely to apply to older adults
+although the beneﬁts of these interventions for primary and secondary prevention are likely to apply to older adults
 whose life expectancies equal or exceed
 the time frames of the clinical trials (74).
 In the case of statins, the follow-up time of
@@ -908,39 +732,28 @@ clinical trials ranged from 2 to 6 years.
 While the time frame of trials can be used
 to inform treatment decisions, a more
 speciﬁc concept is the time to beneﬁt
-for a therapy. For statins, a meta-analy-
-sis of the previously mentioned trials
+for a therapy. For statins, a meta-analysis of the previously mentioned trials
 showed that the time to beneﬁt is
 2.5 years (75).
 LIFESTYLE MANAGEMENT
 Recommendations
 13.12 Recommend healthful eating
 with adequate protein intake for older
-adults with diabetes. Recommend reg-
-ular exercise, including aerobic activity,
-weight-bearing exercise, and/or resis-
-tance training as tolerated in those
-who can safely engage in such activi-
-ties. B
+adults with diabetes. Recommend regular exercise, including aerobic activity,
+weight-bearing exercise, and/or resistance training as tolerated in those
+who can safely engage in such activities. B
 13.13 For older adults with type 2
 diabetes, overweight or obesity, and
-capacity to exercise safely, an inten-
-sive lifestyle intervention focused on
+capacity to exercise safely, an intensive lifestyle intervention focused on
 dietary changes, physical activity, and
 modest weight loss (e.g., 5–7%) should
-be considered for its beneﬁts on qual-
-ity of life, mobility and physical func-
-tioning, and cardiometabolic risk. A
+be considered for its beneﬁts on quality of life, mobility and physical functioning, and cardiometabolic risk. A
 Lifestyle management in older adults
-should be tailored to frailty status. Diabe-
-tes in the aging population is associated
-with reduced muscle strength, poor mus-
-cle quality, and accelerated loss of muscle
+should be tailored to frailty status. Diabetes in the aging population is associated
+with reduced muscle strength, poor muscle quality, and accelerated loss of muscle
 mass, which may result in sarcopenia or
 dynapenia (76) and/or osteopenia (77,78).
-Diabetes is also recognized as an indepen-
-dent risk factor for frailty. Frailty is charac-
-terized by decline in physical performance
+Diabetes is also recognized as an independent risk factor for frailty. Frailty is characterized by decline in physical performance
 and an increased risk of negative health
 outcomes due to physiologic vulnerability
 and functional or psychosocial stressors.
@@ -949,51 +762,37 @@ inadequate protein intake, can increase
 the risk of sarcopenia and frailty in older
 adults. Special attention should be paid
 to malnutrition or the risk of malnutrition
-in older adults with diabetes given its as-
-sociation with sarcopenia (79,80). Malnu-
-trition is also associated with decreases in
+in older adults with diabetes given its association with sarcopenia (79,80). Malnutrition is also associated with decreases in
 activities of daily living, grip strength,
 physical performance of lower limbs,
 cognition, and quality of life (81–83). See
 Section 5, “Facilitating Positive Health
 Behaviors and Well-being to Improve
 Health Outcomes,” for a description of
-malnutrition and screening recommen-
-dations. Management of malnutrition,
-sarcopenia, and frailty in diabetes in-
-cludes optimal nutrition with adequate
+malnutrition and screening recommendations. Management of malnutrition,
+sarcopenia, and frailty in diabetes includes optimal nutrition with adequate
 protein intake combined with an exercise
-program that includes aerobic, weight-
-bearing, and resistance training. The ben-
-eﬁts of a structured exercise program (as
-in the Lifestyle Interventions and Inde-
-pendence for Elders [LIFE] study) in frail
+program that includes aerobic, weight-bearing, and resistance training. The beneﬁts of a structured exercise program (as
+in the Lifestyle Interventions and Independence for Elders [LIFE] study) in frail
 older adults include reducing sedentary
 time, preventing mobility disability, and
 reducing frailty (84). The goal of these
-programs is not weight loss but en-
-hanced functional status. For nonfrail
+programs is not weight loss but enhanced functional status. For nonfrail
 older adults with type 2 diabetes and
-overweight or obesity, an intensive life-
-style intervention designed to reduce
-weight is beneﬁcial across multiple out-
-comes. The Look AHEAD (Action for Health
+overweight or obesity, an intensive life-style intervention designed to reduce
+weight is beneﬁcial across multiple outcomes. The Look AHEAD (Action for Health
 in Diabetes) trial is described in Section 8,
 “Obesity and Weight Management for
 the Prevention and Treatment of Type 2
-Diabetes.” Look AHEAD speciﬁcally ex-
-cluded individuals with a low functional
+Diabetes.” Look AHEAD speciﬁcally excluded individuals with a low functional
 status. It enrolled people between 45
 and 74 years of age and required that
-they be able to perform a maximal exer-
-cise test (85,86). While the Look AHEAD
+they be able to perform a maximal exercise test (85,86). While the Look AHEAD
 trial did not achieve its primary outcome
-of reducing cardiovascular events, the in-
-tensive lifestyle intervention had multiple
+of reducing cardiovascular events, the intensive lifestyle intervention had multiple
 clinical beneﬁts that are important to
 the quality of life of older adults. Bene-
-ﬁts included weight loss, improved physi-
-cal ﬁtness, increased HDL cholesterol,
+ﬁts included weight loss, improved physical ﬁtness, increased HDL cholesterol,
 lowered systolic blood pressure, reduced
 A1C levels, reduced waist circumference,
 and reduced need for medications (87).
@@ -1009,9 +808,7 @@ trial (60 to early 70s) had similar beneﬁts
 compared with younger people (90,91). In
 addition, lifestyle intervention produced
 beneﬁts on aging relevant outcomes, such
-as reductions in multimorbidity and im-
-provements in physical function and qual-
-ity of life (92–95).
+as reductions in multimorbidity and improvements in physical function and quality of life (92–95).
 PHARMACOLOGIC THERAPY
 Recommendations
 13.14 Select medications with low
@@ -1021,37 +818,29 @@ those with hypoglycemia risk factors. B
 13.15 Overtreatment of diabetes is
 common in older adults and should
 be avoided. B
-13.16a Deintensify hypoglycemia-
-causing medications (e.g., insulin, sul-
-fonylureas, or meglitinides) or switch
-to a medication class with low hypo-
-glycemia risk for individuals who are
-at high risk for hypoglycemia, using in-
-dividualized glycemic goals. B
+13.16a Deintensify hypoglycemia-causing medications (e.g., insulin, sulfonylureas, or meglitinides) or switch
+to a medication class with low hypoglycemia risk for individuals who are
+at high risk for hypoglycemia, using individualized glycemic goals. B
 13.16b In older adults with diabetes,
-deintensify diabetes medications for in-
-dividuals for whom the harms and/or
+deintensify diabetes medications for individuals for whom the harms and/or
 burdens of treatment may be greater
 than the beneﬁts, within individualized
 glycemic goals. E
 13.16c Simplify complex treatment
 plans (especially insulin) to reduce
-the risk of hypoglycemia and poly-
-pharmacy and decrease the treatment
+the risk of hypoglycemia and polypharmacy and decrease the treatment
 burden if it can be achieved within
 the individualized glycemic goals. B
 13.16d In older adults with type 2
 diabetes and established or high risk
-of atherosclerotic cardiovascular dis-
-ease, heart failure, and/or chronic
+of atherosclerotic cardiovascular disease, heart failure, and/or chronic
 kidney disease, the treatment plan
 should include agents that reduce
 cardiovascular and kidney disease
 risk, irrespective of glycemia. A
 13.17 Consider costs of care and
 coverage when developing treatment
-plans in order to reduce risk of cost-
-related barriers to medication taking
+plans in order to reduce risk of cost-related barriers to medication taking
 and self-management behaviors. B
 S272
 Older Adults
@@ -1061,34 +850,24 @@ Diabetes Care Volume 48, Supplement 1, January 2025
 Special care is required in prescribing and
 monitoring pharmacologic therapies in
 older adults (96), who are at high risk of
-polypharmacy, have difﬁculties in main-
-taining prescribed medication plans, and
-may have cognitive impairment and func-
-tional impairment. Therapeutic choices
+polypharmacy, have difﬁculties in maintaining prescribed medication plans, and
+may have cognitive impairment and functional impairment. Therapeutic choices
 should take into consideration whether
-older adults with diabetes live indepen-
-dently, have an engaged care partner, or
-live in a skilled nursing facility, assisted liv-
-ing facility, or group home. See Fig. 9.3
+older adults with diabetes live independently, have an engaged care partner, or
+live in a skilled nursing facility, assisted living facility, or group home. See Fig. 9.3
 for general recommendations regarding
 glucose-lowering treatment for adults
 with type 2 diabetes and Table 9.2 for
 person- and drug-speciﬁc factors to
-consider when selecting glucose-lower-
-ing agents. Cost may be an especially im-
-portant consideration, as older adults
+consider when selecting glucose-lowering agents. Cost may be an especially important consideration, as older adults
 tend to be on many medications and live
 on ﬁxed incomes (97). Accordingly, the
 costs of care and insurance coverage
-rules should be considered when devel-
-oping treatment plans to reduce the risk
+rules should be considered when developing treatment plans to reduce the risk
 of cost-related barriers to use (98,99). See
 Table 9.3 and Table 9.4 for median
-monthly cost in the U.S. of noninsulin glu-
-cose-lowering agents and insulin, respec-
-tively. It is important to match complexity
-of the treatment plan to the self-manage-
-ment ability of older adults with diabetes
+monthly cost in the U.S. of noninsulin glucose-lowering agents and insulin, respectively. It is important to match complexity
+of the treatment plan to the self-management ability of older adults with diabetes
 and their available social and medical
 support. Many older adults with diabetes
 struggle to maintain the frequent blood
@@ -1096,34 +875,25 @@ glucose monitoring and insulin injection
 plans they previously followed, perhaps for
 many decades, as they develop medical
 conditions that may impair their ability to
-follow their treatment plan safely. Individu-
-alized glycemic goals should be established
+follow their treatment plan safely. Individualized glycemic goals should be established
 (Fig. 6.2 and Table 13.1) and periodically
-adjusted based on coexisting chronic ill-
-nesses, cognitive function, functional status,
+adjusted based on coexisting chronic illnesses, cognitive function, functional status,
 life expectancy, and risk of complications
 (2). Intensive glycemic management with
-medication plans including insulin and sul-
-fonylureas in older adults with complex
+medication plans including insulin and sulfonylureas in older adults with complex
 medical conditions has been identiﬁed as
-overtreatment and found to be very com-
-mon in clinical practice (100–104) and
-may increase the risk of mortality (37). Ul-
-timately, the determination of whether a
+overtreatment and found to be very common in clinical practice (100–104) and
+may increase the risk of mortality (37). Ultimately, the determination of whether a
 person is considered overtreated requires
 an elicitation of the person’s perceptions
 of the current medication burden and
 preferences for treatments. For those
-seeking to simplify their diabetes medica-
-tion plan, deintensiﬁcation of plans in indi-
-viduals taking noninsulin glucose-lowering
+seeking to simplify their diabetes medication plan, deintensiﬁcation of plans in individuals taking noninsulin glucose-lowering
 medications can be achieved by either
 lowering the dose or discontinuing some
-medications, as long as individualized gly-
-cemic goals are maintained (105). When
+medications, as long as individualized glycemic goals are maintained (105). When
 older adults are found to have an insulin
-plan with complexity beyond their self-
-management abilities, lowering the dose
+plan with complexity beyond their self-management abilities, lowering the dose
 of insulin may not be adequate (106).
 Simpliﬁcation of the insulin plan to
 match an individual’s self-management
@@ -1134,9 +904,7 @@ disease-related distress without worsening
 glycemic outcomes (107–110). Figure 13.2
 depicts an algorithm that can be used to
 simplify the insulin administration plan
-(109). There are now multiple studies eval-
-uating deintensiﬁcation protocols in diabe-
-tes as well as hypertension, demonstrating
+(109). There are now multiple studies evaluating deintensiﬁcation protocols in diabetes as well as hypertension, demonstrating
 that deintensiﬁcation is safe and possibly
 beneﬁcial for older adults (105). Table
 13.2 provides examples of and rationale
@@ -1146,30 +914,22 @@ appropriate in older adults.
 Metformin
 Metformin is a treatment option for older
 adults with type 2 diabetes if prescription
-guidelines are followed carefully. Metfor-
-min may be used safely in individuals with
+guidelines are followed carefully. Metformin may be used safely in individuals with
 an estimated glomerular ﬁltration rate
 (eGFR) $30 mL/min/1.73 m2 (111), while
 lower doses may be used in those with
 an eGFR 30–45 mL/min/1.73 m2. eGFR
 should be monitored every 3 to 6 months
-in those at risk for decline in kidney func-
-tion. However, it is contraindicated in
+in those at risk for decline in kidney function. However, it is contraindicated in
 those with advanced renal insufﬁciency
 and should be used with caution in those
 with hypoperfusion, hypoxemia, impaired
 hepatic function, or heart failure because
-of the increased risk of lactic acidosis. Met-
-formin may be temporarily discontinued
-before procedures including imaging stud-
-ies using iodinated contrast, during hospi-
-talizations, and when acute illness may
-compromise renal or liver function. Addi-
-tionally, metformin can cause gastrointesti-
-nal side effects and a reduction in appetite
+of the increased risk of lactic acidosis. Metformin may be temporarily discontinued
+before procedures including imaging studies using iodinated contrast, during hospitalizations, and when acute illness may
+compromise renal or liver function. Additionally, metformin can cause gastrointestinal side effects and a reduction in appetite
 that can be problematic for some older
-adults. The daily dose should be slowly in-
-creased to minimize gastrointestinal side
+adults. The daily dose should be slowly increased to minimize gastrointestinal side
 effects, and reduction or elimination of
 metformin may be necessary for those
 experiencing persistent gastrointestinal
@@ -1177,8 +937,7 @@ side effects. For those taking metformin
 long term, monitoring for vitamin B12
 deﬁciency should be considered (112).
 Extended-release formulation may be used
-as an alternative to immediate-release for-
-mulation in older adults experiencing difﬁ-
+as an alternative to immediate-release formulation in older adults experiencing difﬁ-
 culties in maintaining medication plans or
 gastrointestinal effects.
 Pioglitazone
@@ -1191,27 +950,18 @@ and/or macular edema (113,114). Lower
 doses of pioglitazone in combination
 therapy may mitigate these side effects.
 Insulin Secretagogues
-Sulfonylureas and other insulin secreta-
-gogues such as the meglitinides (repagli-
-nide and nateglinide) are associated with
+Sulfonylureas and other insulin secretagogues such as the meglitinides (repaglinide and nateglinide) are associated with
 hypoglycemia, bone loss (115), and fracture
 risk (116) and should be used with caution.
-If used, sulfonylureas with a shorter dura-
-tion of action, such as glipizide, are pre-
-ferred, and frequency of hypoglycemia
+If used, sulfonylureas with a shorter duration of action, such as glipizide, are preferred, and frequency of hypoglycemia
 monitored at each visit. Glyburide is a
 longer-acting sulfonylurea and should be
-avoided in older adults (117). Many anti-
-microbials (most commonly ﬂuroquino-
-lones and sulfamethoxazole-trimethoprim)
+avoided in older adults (117). Many antimicrobials (most commonly ﬂuroquinolones and sulfamethoxazole-trimethoprim)
 interact with sulfonylureas to increase the
 effective sulfonylurea dose, which may
-precipitate hypoglycemia (118–120). Sul-
-fonylureas should be reduced or tempo-
-rarily discontinued in these circumstances.
+precipitate hypoglycemia (118–120). Sulfonylureas should be reduced or temporarily discontinued in these circumstances.
 Incretin-Based Therapies
-Oral dipeptidyl peptidase 4 (DPP-4) inhibi-
-tors have few side effects and minimal
+Oral dipeptidyl peptidase 4 (DPP-4) inhibitors have few side effects and minimal
 risk of hypoglycemia, but their cost may
 be a barrier to some older adults. DPP-4
 inhibitors are relatively weak agents and
@@ -1220,8 +970,7 @@ cardiovascular outcomes generally, and
 there is no interaction by age-group
 (121). A challenge of interpreting the
 age-stratiﬁed analyses of this drug class
-and other cardiovascular outcomes tri-
-als is that while most of these analyses
+and other cardiovascular outcomes trials is that while most of these analyses
 were prespeciﬁed, they were not powered
 to detect differences. In general, these
 medications may be useful in older adults
@@ -1230,8 +979,7 @@ of hypoglycemia, or when metformin is
 contraindicated. Among DPP-4 inhibitors,
 linagliptin may be used as alternative to
 metformin in older adults with low GFR.
-GLP-1 RAs have demonstrated cardio-
-vascular beneﬁts among people with
+GLP-1 RAs have demonstrated cardiovascular beneﬁts among people with
 diabetesjournals.org/care
 Older Adults
 S273
@@ -1244,60 +992,45 @@ expanding our understanding of their
 beneﬁts in other populations (122). See
 Section 9, “Pharmacologic Approaches to
 Glycemic Treatment,” and Section 10,
-“Cardiovascular Disease and Risk Man-
-agement,” for a more extensive discus-
-sion regarding the speciﬁc indications for
+“Cardiovascular Disease and Risk Management,” for a more extensive discussion regarding the speciﬁc indications for
 this class of agents. In a systematic review
 and meta-analysis of GLP-1 RA trials,
 these agents have been found to reduce
-major adverse cardiovascular events, car-
-diovascular deaths, stroke, and myocar-
-dial infarction to the same degree for
+major adverse cardiovascular events, car-diovascular deaths, stroke, and myocardial infarction to the same degree for
 people over and under 65 years of age
 (123). While the evidence for this class of
 agents for older adults continues to grow,
 there are a number of practical issues
 that should be considered speciﬁcally for
 older people. These drugs are injectable
-agents (with the exception of oral sema-
-glutide) (124), which require visual, mo-
-tor, and cognitive skills for appropriate
+agents (with the exception of oral semaglutide) (124), which require visual, motor, and cognitive skills for appropriate
 administration, although most of them
 have a weekly dosing schedule. GLP-1
 RAs may also be associated with nausea,
 vomiting, diarrhea, or constipation and
-should be titrated slowly. Given the gas-
-trointestinal side effects of this class,
+should be titrated slowly. Given the gastrointestinal side effects of this class,
 GLP-1 RAs are not preferred in older
 adults experiencing unexplained weight
 loss or undernutrition or in those who
 have recurrent gastrointestinal problems.
 GLP-1 RAs should be avoided especially in
-people with problematic constipation, signif-
-icant gastroparesis, recurrent ileus, or bowel
-obstruction. Individuals should be moni-
-tored regularly for excessive weight loss.
+people with problematic constipation, significant gastroparesis, recurrent ileus, or bowel
+obstruction. Individuals should be monitored regularly for excessive weight loss.
 Tirzepatide is a novel dual-acting
 glucose-dependent insulinotropic polypeptide
-and GLP-1 RA administered as a once-
-weekly subcutaneous injection. In phase 3
+and GLP-1 RA administered as a once-weekly subcutaneous injection. In phase 3
 trials, tirzepatide decreased A1C and
 weight—generally to a greater extent
-than other glucose-lowering drugs includ-
-ing semaglutide and insulin—with no sig-
-niﬁcant differences in the safety or efﬁcacy
-in older compared with younger individu-
-als (125). As the adverse effect proﬁle of
+than other glucose-lowering drugs including semaglutide and insulin—with no signiﬁcant differences in the safety or efﬁcacy
+in older compared with younger individuals (125). As the adverse effect proﬁle of
 tirzepatide is similar to that for GLP-1 RAs,
-the same precautions for older adults ap-
-ply (125).
+the same precautions for older adults apply (125).
 Sodium–Glucose Cotransporter 2
 Inhibitors
 SGLT2 inhibitors are administered orally,
 which may be convenient for older adults
 with diabetes. In those with established
-ASCVD, these agents have shown cardio-
-vascular beneﬁts (122).This class of agents
+ASCVD, these agents have shown cardiovascular beneﬁts (122).This class of agents
 has also been found to be beneﬁcial for
 Simplification of Complex Insulin Therapy
 Change timing from bedtime to morning
@@ -1365,11 +1098,8 @@ be used, for example:
 4 units of short- or rapid-acting insulin 
 • 
 Stop sliding scale when not needed daily
-Figure 13.2—Algorithm to simplify insulin administration plans in older individuals. ASCVD, atherosclerotic cardiovascular disease; CKD, chronic kid-
-ney disease; eGFR, estimated glomerular ﬁltration rate. *Basal insulins: glargine U-100 and U-300, detemir, degludec, and human NPH. †Prandial insulins:
-short-acting (regular human insulin) or rapid-acting (lispro, aspart, and glulisine). ‡Premixed insulins: 70/30, 75/25, and 50/50 products. §Examples of non-
-insulin agents include metformin, sodium–glucose cotransporter 2 inhibitors, dipeptidyl peptidase 4 inhibitors, and glucagon-like peptide 1 receptor ago-
-nists. jjSee Table 13.1. Figure was adapted with permission from Munshi et al. (109).
+Figure 13.2—Algorithm to simplify insulin administration plans in older individuals. ASCVD, atherosclerotic cardiovascular disease; CKD, chronic kidney disease; eGFR, estimated glomerular ﬁltration rate. *Basal insulins: glargine U-100 and U-300, detemir, degludec, and human NPH. †Prandial insulins:
+short-acting (regular human insulin) or rapid-acting (lispro, aspart, and glulisine). ‡Premixed insulins: 70/30, 75/25, and 50/50 products. §Examples of non-insulin agents include metformin, sodium–glucose cotransporter 2 inhibitors, dipeptidyl peptidase 4 inhibitors, and glucagon-like peptide 1 receptor agonists. jjSee Table 13.1. Figure was adapted with permission from Munshi et al. (109).
 S274
 Older Adults
 Diabetes Care Volume 48, Supplement 1, January 2025
@@ -1379,8 +1109,7 @@ people with heart failure and to slow the
 progression of chronic kidney disease. See
 Section 9, “Pharmacologic Approaches to
 Glycemic Treatment,” and Section 10,
-“Cardiovascular Disease and Risk Man-
-agement,” for a more extensive discussion
+“Cardiovascular Disease and Risk Management,” for a more extensive discussion
 regarding the indications for this class of
 agents. Stratiﬁed analyses of the trials of
 this drug class indicate that older adults
@@ -1455,8 +1184,7 @@ partner, change in
 living situation, or
 ﬁnancial difﬁculties
 • Severe or recurrent
-hypoglycemia on insu-
-lin, sulfonylureas, or
+hypoglycemia on insulin, sulfonylureas, or
 meglitinides regardless
 of A1C
 • Wide glucose
@@ -1554,101 +1282,72 @@ clear beneﬁts in
 improving symptoms
 and/or comfort
 Treatment plan simpliﬁcation refers to changing strategy to decrease the complexity of a medication plan (e.g., fewer administration times and
-fewer blood glucose checks) and decreasing the need for calculations (such as sliding-scale insulin calculations or insulin-carbohydrate ratio calcu-
-lations). Deintensiﬁcation/deprescribing refers to decreasing the dose or frequency of administration of a treatment or discontinuing a treatment
+fewer blood glucose checks) and decreasing the need for calculations (such as sliding-scale insulin calculations or insulin-carbohydrate ratio calculations). Deintensiﬁcation/deprescribing refers to decreasing the dose or frequency of administration of a treatment or discontinuing a treatment
 altogether. ADL, activities of daily living; LTC, long-term care. Created using information from Munshi et al. 2016 (109) and 2017 (161).
 diabetesjournals.org/care
 Older Adults
 S275
 ©AmericanDiabetesAssociation
 
-have similar or greater beneﬁts than youn-
-ger people (126–128). SGLT2 inhibitors are
+have similar or greater beneﬁts than younger people (126–128). SGLT2 inhibitors are
 generally well tolerated among older
 adults, although thoughtful selection is
-needed to avoid adverse effects in individ-
-uals at elevated risk (129). SGLT2 inhibitors
-may cause clinically signiﬁcant volume de-
-pletion, for which older adults are at
+needed to avoid adverse effects in individuals at elevated risk (129). SGLT2 inhibitors
+may cause clinically signiﬁcant volume depletion, for which older adults are at
 greater risk, and should be used cautiously
-in older adults who are frail or prone to or-
-thostasis (130). SGLT2 inhibitors cause a
+in older adults who are frail or prone to orthostasis (130). SGLT2 inhibitors cause a
 higher rate of genital mycotic infections,
 especially in women, and may need to be
-discontinued if this effect becomes bur-
-densome (131).Their use is also associated
-with a small increase in urinary tract infec-
-tions; caution should be used in people
-with recurrent or severe urinary tract in-
-fections (131). Because SGLT2 inhibitors
+discontinued if this effect becomes burdensome (131).Their use is also associated
+with a small increase in urinary tract infections; caution should be used in people
+with recurrent or severe urinary tract infections (131). Because SGLT2 inhibitors
 typically increase urine volume, symptoms
 of urinary incontinence should be queried
 before and after SGLT2 inhibitor initiation
 (132). Euglycemic diabetic ketoacidosis is a
 rare but potentially serious phenomenon
-associated with treatment with SGLT2 in-
-hibitors, especially in those with multimor-
-bidity who reside in post-acute and
-long-term care (PALTC) settings, with infec-
-tion being the most common trigger
+associated with treatment with SGLT2 inhibitors, especially in those with multimorbidity who reside in post-acute and
+long-term care (PALTC) settings, with infection being the most common trigger
 (132,133). There is emerging data that
 SGLT2 inhibitor use may cause an increase
-in osteoporotic bone fractures, and al-
-though more data are needed, clinicians
-should consider minimizing SGLT2 inhibi-
-tor use in older adults at high fracture risk.
+in osteoporotic bone fractures, and although more data are needed, clinicians
+should consider minimizing SGLT2 inhibitor use in older adults at high fracture risk.
 Insulin Therapy
-The use of insulin therapy requires that in-
-dividuals or their caregivers have good vi-
-sual and motor skills and cognitive ability
-to manage the appropriate insulin dose us-
-ing insulin pens or syringes. Insulin therapy
+The use of insulin therapy requires that individuals or their caregivers have good visual and motor skills and cognitive ability
+to manage the appropriate insulin dose using insulin pens or syringes. Insulin therapy
 relies on the ability of the older person
 with diabetes to administer insulin on their
-own or with the assistance of a care part-
-ner, to monitor glucose levels, and, eventu-
-ally, to recognize and treat hypoglycamia.
-Insulin doses should be titrated to meet in-
-dividualized glycemic goals and to avoid
+own or with the assistance of a care partner, to monitor glucose levels, and, eventually, to recognize and treat hypoglycamia.
+Insulin doses should be titrated to meet individualized glycemic goals and to avoid
 hypoglycemia.
-Once-daily basal insulin injection ther-
-apy is associated with minimal side ef-
-fects and may be a reasonable option in
+Once-daily basal insulin injection therapy is associated with minimal side effects and may be a reasonable option in
 many older adults (134). When choosing
 a basal insulin, long-acting insulin analogs
 have been found to be associated with a
 lower risk of hypoglycemia compared with
 NPH insulin in the Medicare population.
 Multiple daily injections of insulin may be
-too complex for an older person with ad-
-vanced diabetes complications, life-limiting
+too complex for an older person with advanced diabetes complications, life-limiting
 coexisting chronic illnesses, or limited
-functional status or social support. More-
-over, if affordable, use of insulin pens
+functional status or social support. Moreover, if affordable, use of insulin pens
 should be prefered to syringes, mostly in
 older adults with functional impairment.
 Figure 13.2 provides a potential approach
 to simpliﬁcation of insulin plans.
 Other Factors to Consider
 The needs of older adults with diabetes
-and their care partners should be evalu-
-ated to construct a tailored care plan. In-
-adequate social support and reduced
+and their care partners should be evaluated to construct a tailored care plan. Inadequate social support and reduced
 access to long-term services and support
 may reduce these individuals’ quality of
-life and increase the risk of functional de-
-pendency (7). The living situation must
+life and increase the risk of functional dependency (7). The living situation must
 be considered as it may affect diabetes
 management and support needs. Social
 and instrumental support networks (e.g.,
-adult children and care partners) that pro-
-vide instrumental or emotional support
+adult children and care partners) that provide instrumental or emotional support
 for older adults with diabetes should be
-included in diabetes management discus-
-sions and shared decision-making.
+included in diabetes management discussions and shared decision-making.
 The need for ongoing support of older
-adults becomes even greater when transi-
-tions to acute care and long-term care
+adults becomes even greater when transitions to acute care and long-term care
 (LTC) become necessary. Unfortunately,
 these transitions can lead to discontinuity
 in goals of care, errors in dosing, and
@@ -1659,30 +1358,21 @@ medications, whereas those living in a
 nursing home for short-term rehabilitation
 or LTC may rely on ﬁrst-line care partners
 including nursing and care professionals
-with variable clinical expertise. Those re-
-ceiving palliative care (with or without
+with variable clinical expertise. Those receiving palliative care (with or without
 hospice) may require an approach that
-emphasizes comfort and symptom man-
-agement while deemphasizing strict met-
-abolic and blood pressure management.
+emphasizes comfort and symptom management while deemphasizing strict metabolic and blood pressure management.
 SPECIAL CONSIDERATIONS FOR
 OLDER ADULTS WITH TYPE 1
 DIABETES
-Due in part to the success of modern dia-
-betes management, people with type 1
-diabetes are living longer, and the popula-
-tion of these people over 65 years of age
-is growing (136–138). Many of the recom-
-mendations in this section regarding a
+Due in part to the success of modern dia-betes management, people with type 1
+diabetes are living longer, and the population of these people over 65 years of age
+is growing (136–138). Many of the recommendations in this section regarding a
 comprehensive geriatric assessment and
 personalization of goals and treatments
 are directly applicable to older adults
-with type 1 diabetes; however, this popu-
-lation has unique challenges and requires
+with type 1 diabetes; however, this population has unique challenges and requires
 distinct treatment considerations (139).
-Insulin is an essential life-preserving ther-
-apy for people with type 1 diabetes, un-
-like for those with type 2 diabetes. To
+Insulin is an essential life-preserving therapy for people with type 1 diabetes, unlike for those with type 2 diabetes. To
 avoid diabetic ketoacidosis, older adults
 with type 1 diabetes need some form of
 basal insulin even when they are unable
@@ -1696,22 +1386,14 @@ Section 7, “Diabetes Technology,” and
 Section 9, “Pharmacologic Approaches to
 Glycemic Treatment”). In older people
 with type 1 diabetes, administration of
-insulin may become more difﬁcult as com-
-plications, cognitive impairment, and func-
-tional impairment arise. This increases the
+insulin may become more difﬁcult as complications, cognitive impairment, and functional impairment arise. This increases the
 importance of care partners in the lives of
 these individuals. Many older people with
 type 1 diabetes require placement in
 PALTC settings (i.e., nursing homes and
-skilled nursing facilities), and unfortu-
-nately staff in these settings are less fa-
-miliar with CGM devices, insulin pumps,
-or advanced insulin delivery devices. Nev-
-ertheless, a feasibility study in LTC facili-
-ties showed that CGM can be useful in
-older adults with diabetes, although it re-
-quires substantial staff training (140). Fur-
-thermore, an observational study of older
+skilled nursing facilities), and unfortunately staff in these settings are less familiar with CGM devices, insulin pumps,
+or advanced insulin delivery devices. Nevertheless, a feasibility study in LTC facilities showed that CGM can be useful in
+older adults with diabetes, although it requires substantial staff training (140). Furthermore, an observational study of older
 adults with diabetes living in LTC facilities
 using CGM revealed a high prevalence of
 hypoglycemia both in people using insulin
@@ -1720,103 +1402,73 @@ showing that this population of older
 adults in LTC facilities are at increased risk
 for hypoglycemia (141). Therefore, using
 CGM can provide useful and more prompt
-information on hypoglycemia in this vulner-
-able population. Of note, a recent random-
-ized controlled trial in LTC facilities showed
+information on hypoglycemia in this vulnerable population. Of note, a recent randomized controlled trial in LTC facilities showed
 that real-time CGM use for up to 60 days
 was safe and effective in guiding insulin
 doses compared with BGM by point of
 care. There were no differences in TIR,
 time below range, or mean glucose levels
-(142). Some staff may be less knowledge-
-able about the differences between type 1
+(142). Some staff may be less knowledgeable about the differences between type 1
 and type 2 diabetes. Diabetic ketoacidosis
-may be mistaken for sepsis, end-organ fail-
-ure, or other electrolyte abnormalities. In
-these instances, the individual or their fam-
-ily may be more familiar with their diabe-
-tes management plan than the staff or
+may be mistaken for sepsis, end-organ failure, or other electrolyte abnormalities. In
+these instances, the individual or their family may be more familiar with their diabetes management plan than the staff or
 health care professionals. Education of
 S276
 Older Adults
 Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
-relevant support staff and health care pro-
-fessionals in rehabilitation and PALTC set-
-tings regarding insulin dosing and use of
+relevant support staff and health care professionals in rehabilitation and PALTC settings regarding insulin dosing and use of
 pumps and CGM is recommended as part
-of general diabetes education (see Recom-
-mendations 13.18 and 13.19).
+of general diabetes education (see Recommendations 13.18 and 13.19).
 TREATMENT IN POST-ACUTE AND
 LONG-TERM CARE SETTINGS
 Recommendations
 13.18 Recommend diabetes education/
-training (including that for CGM devi-
-ces, insulin pumps, and advanced in-
-sulin delivery systems) for the staff of
-long-term care and rehabilitation facil-
-ities to improve the management of
+training (including that for CGM devices, insulin pumps, and advanced insulin delivery systems) for the staff of
+long-term care and rehabilitation facilities to improve the management of
 older adults with diabetes. E
-13.19 People with diabetes resid-
-ing in long-term care facilities need
-careful assessment of mobility, men-
-tation, medications, and management
+13.19 People with diabetes residing in long-term care facilities need
+careful assessment of mobility, mentation, medications, and management
 preferences to establish individualized
-glycemic goals and to make appropri-
-ate choices of glucose-lowering agents
+glycemic goals and to make appropriate choices of glucose-lowering agents
 and devices (including CGM devices,
 insulin pumps, and advanced insulin
 delivery systems) based on their clinical
 and functional status. E See Fig. 13.1
 for the 4Ms framework to address
-person-speciﬁc issues that affect diabe-
-tes management in older individuals.
-Management of diabetes in the LTC set-
-ting is unique. Individualization of health
-care is important for all people with dia-
-betes; however, practical guidance is
+person-speciﬁc issues that affect diabetes management in older individuals.
+Management of diabetes in the LTC setting is unique. Individualization of health
+care is important for all people with dia-betes; however, practical guidance is
 needed for health care professionals as
 well as the LTC staff and care partners
-(143,144). Training should include diabe-
-tes detection and institutional quality as-
-sessment. PALTC facilities should develop
-their own policies and procedures for pre-
-vention, recognition, and management of
-hypoglycemia. With the increased longev-
-ity of populations, the care of people with
+(143,144). Training should include diabetes detection and institutional quality assessment. PALTC facilities should develop
+their own policies and procedures for prevention, recognition, and management of
+hypoglycemia. With the increased longevity of populations, the care of people with
 diabetes and its complications in PALTC is
 an area that warrants greater study.
 Resources
-Staff of PALTC facilities should receive ap-
-propriate diabetes education to improve
-the management of older adults with dia-
-betes. Treatments for each person with
+Staff of PALTC facilities should receive appropriate diabetes education to improve
+the management of older adults with dia-betes. Treatments for each person with
 diabetes should be individualized. Special
 management considerations include the
 need to avoid both hypoglycemia and the
 complications of hyperglycemia (2,145).
 For more information, see the ADA position
 statement “Management of Diabetes in
-Long-term Care and Skilled Nursing Facili-
-ties” (135,143,144).
+Long-term Care and Skilled Nursing Facilities” (135,143,144).
 Nutritional Considerations
 An older adult residing in a PALTC facility
 may have irregular and unpredictable
-meal consumption, undernutrition, an-
-orexia, and impaired swallowing. Further-
-more, therapeutic
+meal consumption, undernutrition, anorexia, and impaired swallowing. Furthermore, therapeutic
 nutrition
 plans
 or
-modiﬁed food consistencies may inadver-
-tently lead to decreased food intake and
+modiﬁed food consistencies may inadvertently lead to decreased food intake and
 contribute to unintentional weight loss
 and undernutrition. Meals tailored to a
-person’s culture, preferences, and per-
-sonal goals may increase quality of life,
-satisfaction with meals, and nutrition sta-
-tus (146). It may be helpful to give insulin
+person’s culture, preferences, and personal goals may increase quality of life,
+satisfaction with meals, and nutrition status (146). It may be helpful to give insulin
 immediately after meals to ensure that
 the dose is appropriate for the amount of
 carbohydrate the individual consumed in
@@ -1824,34 +1476,25 @@ the meal.
 Hypoglycemia
 Older adults with diabetes in PALTC are
 especially vulnerable to hypoglycemia.
-They have a disproportionately high num-
-ber of clinical complications and comor-
-bidities that can increase hypoglycemia
-risk: impaired cognitive and renal func-
-tion, slowed hormonal regulation and
+They have a disproportionately high number of clinical complications and comorbidities that can increase hypoglycemia
+risk: impaired cognitive and renal function, slowed hormonal regulation and
 counterregulation, suboptimal hydration,
 variable appetite and nutritional intake,
-requirement for feeding assistance, poly-
-pharmacy, and slowed intestinal absorption
+requirement for feeding assistance, polypharmacy, and slowed intestinal absorption
 (147). Oral agents may achieve glycemic
 outcomes similar to basal insulin in PALTC
-populations (100,148). CGM may be a use-
-ful approach to monitoring for hypoglyce-
-mia among individuals treated with insulin
+populations (100,148). CGM may be a useful approach to monitoring for hypoglycemia among individuals treated with insulin
 in LTC, but the data are limited.
 Another consideration for the PALTC
 setting is that unlike in the hospital setting,
 health care professionals are not required
 to evaluate individuals daily. According to
-federal guidelines, at a minimum, assess-
-ments should be done at least every
-30 days for the ﬁrst 90 days after admis-
-sion and then at least once every 60 days
+federal guidelines, at a minimum, assessments should be done at least every
+30 days for the ﬁrst 90 days after admission and then at least once every 60 days
 and as clinically indicated. Although in
 practice individuals may actually be seen
 more frequently, the concern is that these
-individuals may have poorly managed glu-
-cose levels or wide excursions without the
+individuals may have poorly managed glucose levels or wide excursions without the
 practitioner being notiﬁed. Health care
 professionals may adjust treatment plans
 by telephone, fax, or in person directly at
@@ -1861,8 +1504,7 @@ management issues from a standardized
 alert system.
 The following alert strategy could be
 considered:
-1. Call a health care professional imme-
-diately in cases of low blood glucose
+1. Call a health care professional immediately in cases of low blood glucose
 levels (<70 mg/dL [<3.9 mmol/L]).
 However, treatment of hypoglycemia
 should not be delayed.
@@ -1872,8 +1514,7 @@ dL (3.9–5.6 mmol/L) (treatment
 plan may need to be adjusted),
 b) two or more blood glucose values
 >250 mg/dL (>13.9 mmol/L) are
-observed within a 24-h period ac-
-companied by a signiﬁcant change
+observed within a 24-h period accompanied by a signiﬁcant change
 in clinical status,
 c) glucose values are consistently
 >250
@@ -1887,31 +1528,25 @@ mg/dL
 (>16.7
 mmol/L)
 over 2 consecutive days,
-e) any reading is too high for the glu-
-cose monitoring device, or
-f) the individual is sick, with symp-
-tomatic hyperglycemia, vomiting,
+e) any reading is too high for the glucose monitoring device, or
+f) the individual is sick, with symptomatic hyperglycemia, vomiting,
 fever, lethargy, or poor oral intake.
 END-OF-LIFE CARE
 Recommendations
 13.20 When palliative care is needed
 in older adults with diabetes, health
-care professionals should initiate con-
-versations with people with diabetes
+care professionals should initiate conversations with people with diabetes
 and their care partners regarding the
-goals and intensity of care. Strict glu-
-cose and blood pressure management
+goals and intensity of care. Strict glucose and blood pressure management
 are not necessary, and simpliﬁcation
-of medication plans can be consid-
-ered. Similarly, the intensity of lipid
+of medication plans can be considered. Similarly, the intensity of lipid
 management can be relaxed, and
 withdrawal of lipid-lowering therapy
 may be appropriate. E
 13.21 Prioritize the overall comfort,
 prevention of distressing symptoms,
 and preservation of quality of life
-and dignity as primary goals for dia-
-betes management at the end of
+and dignity as primary goals for dia-betes management at the end of
 life. C
 Management of the older adult receiving
 palliative medicine or hospice care at the
@@ -1928,11 +1563,9 @@ dehydration), and preservation of dignity
 and quality of life in older adults with
 limited life expectancy (145,149).
 In the setting of palliative care, health
-care professionals should initiate conver-
-sations with people with diabetes and
+care professionals should initiate conversations with people with diabetes and
 their care partners regarding the goals
-and intensity of diabetes care; strict glu-
-cose and blood pressure management
+and intensity of diabetes care; strict glucose and blood pressure management
 may not be consistent with achieving
 comfort and quality of life. Avoidance of
 severe hypertension and hyperglycemia
@@ -1945,78 +1578,59 @@ and efﬁcacy of deintensiﬁcation protocols
 in older adults is growing for both glucose
 and blood pressure management (104,153)
 and is clearly relevant for palliative care.
-An individual has the right to refuse test-
-ing and treatment, whereas health care
+An individual has the right to refuse testing and treatment, whereas health care
 professionals may consider withdrawing
 treatment and limiting diagnostic testing,
 including a reduction in the frequency
 of blood glucose monitoring (154,155).
 CGM could be considered when frequent
 blood glucose testing is burdensome but
-monitoring for hypoglycemia and hyper-
-glycemia is needed. Glycemic goals should
-aim to prevent hypoglycemia and hyper-
-glycemia. Treatment interventions need
+monitoring for hypoglycemia and hyper-glycemia is needed. Glycemic goals should
+aim to prevent hypoglycemia and hyper-glycemia. Treatment interventions need
 to be mindful of quality of life. Careful
 monitoring of oral intake is warranted.
 The decision process may need to involve
 the individual, family, and care partners,
-leading to a care plan that is both conve-
-nient and effective for the goals of care
+leading to a care plan that is both convenient and effective for the goals of care
 (156). The pharmacologic therapy may
 include oral agents as ﬁrst line, followed
 by a simpliﬁed insulin plan. If needed,
-basal insulin can be implemented, accom-
-panied by oral agents and without rapid-
-acting insulin. Agents that can cause gas-
-trointestinal symptoms such as nausea or
+basal insulin can be implemented, accompanied by oral agents and without rapid-acting insulin. Agents that can cause gastrointestinal symptoms such as nausea or
 excess weight loss may not be good
-choices in this setting. As symptoms prog-
-ress, some agents may be slowly tapered
+choices in this setting. As symptoms progress, some agents may be slowly tapered
 and discontinued.
-Different categories have been pro-
-posed for diabetes management in those
+Different categories have been proposed for diabetes management in those
 with advanced disease (70).
 1. A stable individual: Continue with the
 person’s previous medication plan,
 with a focus on 1) the prevention of
-hypoglycemia and 2) the manage-
-ment of hyperglycemia using blood
-glucose monitoring, keeping levels be-
-low the renal threshold of glucose, and
+hypoglycemia and 2) the management of hyperglycemia using blood
+glucose monitoring, keeping levels below the renal threshold of glucose, and
 hyperglycemia-mediated
 dehydration.
 There is no role for A1C monitoring.
-2. An individual with organ failure: Pre-
-venting hypoglycemia is of greatest
+2. An individual with organ failure: Preventing hypoglycemia is of greatest
 signiﬁcance. Dehydration must be
 prevented and treated. In people
-with type 1 diabetes, insulin admin-
-istration may be reduced as the oral
+with type 1 diabetes, insulin administration may be reduced as the oral
 intake of food decreases but should
 not be stopped. For those with type 2
-diabetes, agents that may cause hypo-
-glycemia should be reduced in dose.
-The main goal is to avoid hypoglyce-
-mia, allowing for glucose values in the
+diabetes, agents that may cause hypoglycemia should be reduced in dose.
+The main goal is to avoid hypoglycemia, allowing for glucose values in the
 upper level of the desired goal range.
 3. A dying individual: For people with
 type 2 diabetes, the discontinuation
-of all medications may be a reason-
-able approach, as these individuals are
+of all medications may be a reasonable approach, as these individuals are
 unlikely to have any oral intake. In
 people with type 1 diabetes, there is
 no consensus, but a small amount of
-basal insulin may maintain glucose lev-
-els and prevent acute hyperglycemic
+basal insulin may maintain glucose levels and prevent acute hyperglycemic
 complications and symptom burden.
-Finally, diabetes health care profes-
-sionals are well positioned to support
+Finally, diabetes health care professionals are well positioned to support
 people with diabetes in advance care
 planning. Health care professionals can
 assist people with diabetes in clarifying
-and documenting their values, preferen-
-ces, and goals for care in an advance
+and documenting their values, preferences, and goals for care in an advance
 care plan (157). Advance care plans are
 guides and decision aids to help health
 care professionals and care partners make
@@ -2025,19 +1639,12 @@ person with diabetes is no longer able to
 make decisions for themselves. Research
 shows that people with diabetes want to
 discuss end-of-life care plans with their
-health care professional (158). Two vali-
-dated tools exist to support health care
-professionals in this process: the Sup-
-portive and Palliative Care Indicators
-Tool (159) and the Gold Standards Frame-
-work Proactive Identiﬁcation Guidance
+health care professional (158). Two validated tools exist to support health care
+professionals in this process: the Supportive and Palliative Care Indicators
+Tool (159) and the Gold Standards Framework Proactive Identiﬁcation Guidance
 (160).
-In conclusion, the management of dia-
-betes in older adults at the end of life ne-
-cessitates a person-centered approach
-that prioritizes comfort, symptom man-
-agement, quality of life, and the preserva-
-tion of dignity.
+In conclusion, the management of dia-betes in older adults at the end of life necessitates a person-centered approach
+that prioritizes comfort, symptom management, quality of life, and the preservation of dignity.
 References
 1. Laiteerapong N, Huang ES. Diabetes in older
 adults. In Diabetes in America, 3rd ed. Cowie CC,
@@ -2046,8 +1653,7 @@ Institute of Diabetes and Digestive and Kidney
 Diseases, 2018. Accessed 1 October 2024. Available
 from
 https://www.niddk.nih.gov/about-niddk/
-strategic-plans-reports/diabetes-in-america-3rd-
-edition
+strategic-plans-reports/diabetes-in-america-3rdedition
 2. Centers for Disease Control and Prevention.
 National
 Diabetes
@@ -2162,14 +1768,11 @@ Aging.
 Assessing
 cognitive impairment in older patients. Accessed
 31 August 2024. Available from https://www.nia.
-nih.gov/health/assessing-cognitive-impairment-
-older-patients
+nih.gov/health/assessing-cognitive-impairmentolder-patients
 26. Alzheimer’s Association. Cognitive assessment.
 Accessed 31 August 2024. Available from https://alz.
-org/professionals/healthcare-professionals/cognitive-
-assessment
-27. Folstein MF, Folstein SE, McHugh PR. “Mini-
-mental state”. A practical method for grading the
+org/professionals/healthcare-professionals/cognitiveassessment
+27. Folstein MF, Folstein SE, McHugh PR. “Mini-mental state”. A practical method for grading the
 cognitive state of patients for the clinician. J
 Psychiatr Res 1975;12:189–198
 28. Borson S, Scanlan JM, Chen P, Ganguli M.
@@ -2200,8 +1803,7 @@ from
 https://www.apa.org/practice/
 guidelines/dementia.aspx
 32. Lee AK, Lee CJ, Huang ES, Sharrett AR,
-Coresh J, Selvin E. Risk factors for severe hypo-
-glycemia in black and white adults with diabetes:
+Coresh J, Selvin E. Risk factors for severe hypoglycemia in black and white adults with diabetes:
 the Atherosclerosis Risk in Communities (ARIC)
 study. Diabetes Care 2017;40:1661–1667
 33. Feinkohl I, Aung PP, Keller M, et al.; Edinburgh
@@ -2282,8 +1884,7 @@ Closed-loop
 insulin
 delivery
 versus
-sensor-
-augmented pump therapy in older adults with
+sensor-augmented pump therapy in older adults with
 type 1 diabetes (ORACL): a randomized, crossover
 trial. Diabetes Care 2022;45:381–390
 48. Boughton CK, Hartnell S, Thabit H, et al.
@@ -2339,8 +1940,7 @@ adults with diabetes. J Gen Intern Med 2023;
 38:2857–2859
 58. Brown SES, Meltzer DO, Chin MH, Huang ES.
 Perceptions of quality-of-life effects of treatments
-for diabetes mellitus in vulnerable and non-
-vulnerable older patients. J Am Geriatr Soc 2008;
+for diabetes mellitus in vulnerable and nonvulnerable older patients. J Am Geriatr Soc 2008;
 56:1183–1190
 59. National Glycohemoglobin Standardization
 Program. Factors that interfere with HbA1c test
@@ -2468,8 +2068,7 @@ Relationship between cognitive impairment and
 nutritional assessment on functional status in
 Calabrian long-term-care. Clin Interv Aging 2014;
 9:105–110
-83. Alfonso-Rosa RM, Del Pozo-Cruz B, Del Pozo-
-Cruz J, Del Pozo-Cruz JT, Sa~nudo B.The relationship
+83. Alfonso-Rosa RM, Del Pozo-Cruz B, Del Pozo-Cruz J, Del Pozo-Cruz JT, Sa~nudo B.The relationship
 between nutritional status, functional capacity,
 and health-related quality of life in older adults
 with type 2 diabetes: a pilot explanatory study. J
@@ -2485,8 +2084,7 @@ of the randomised cohort from the Look AHEAD
 (Action for Health in Diabetes) study. Diab Vasc
 Dis Res 2006;3:202–215
 86. Curtis JM, Horton ES, Bahnson J, et al.; Look
-AHEAD Research Group. Prevalence and pre-
-dictors of abnormal cardiovascular responses to
+AHEAD Research Group. Prevalence and predictors of abnormal cardiovascular responses to
 exercise testing among individuals with type 2
 diabetes: the Look AHEAD (Action for Health in
 Diabetes) study. Diabetes Care 2010;33:901–907
@@ -2662,11 +2260,9 @@ Goodwin JS. Hypoglycemia after antimicrobial
 drug prescription for older patients using
 sulfonylureas. JAMA Intern Med 2014;174:
 1605–1612
-119. Lee S, Ock M, Kim H-S, Kim H. Effects of co-
-administration of sulfonylureas and antimicrobial
+119. Lee S, Ock M, Kim H-S, Kim H. Effects of co-administration of sulfonylureas and antimicrobial
 drugs on hypoglycemia in patients with type 2
-diabetes using a case-crossover design. Pharma-
-cotherapy 2020;40:902–912
+diabetes using a case-crossover design. Pharmacotherapy 2020;40:902–912
 120. Pilla SJ, Pitts SI, Maruthur NM. High
 concurrent use of sulfonylureas and antimicrobials
 with drug interactions causing hypoglycemia. J
@@ -2738,8 +2334,7 @@ Intern Med 2021;181:598–607
 Management
 Writing
 Group.
-Clinical practice guideline for diabetes man-
-agement in the post-acute and long-term care
+Clinical practice guideline for diabetes management in the post-acute and long-term care
 setting. J Am Med Dir Assoc 2024;25:105342
 136. Livingstone SJ, Levin D, Looker HC, et al.;
 Scottish Renal Registry. Estimated life expectancy

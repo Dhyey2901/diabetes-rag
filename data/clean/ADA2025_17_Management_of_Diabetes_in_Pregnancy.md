@@ -7,34 +7,23 @@ Professional Practice Committee*
 The American Diabetes Association (ADA) “Standards of Care in Diabetes” includes
 the ADA’s current clinical practice recommendations and is intended to provide the
 components of diabetes care, general treatment goals and guidelines, and tools to
-evaluate quality of care. Members of the ADA Professional Practice Committee, an in-
-terprofessional expert committee, are responsible for updating the Standards of Care
-annually, or more frequently as warranted. For a detailed description of ADA stand-
-ards, statements, and reports, as well as the evidence-grading system for ADA’s clini-
-cal practice recommendations and a full list of Professional Practice Committee
-members, please refer to Introduction and Methodology. Readers who wish to com-
-ment on the Standards of Care are invited to do so at professional.diabetes.org/SOC.
+evaluate quality of care. Members of the ADA Professional Practice Committee, an interprofessional expert committee, are responsible for updating the Standards of Care
+annually, or more frequently as warranted. For a detailed description of ADA standards, statements, and reports, as well as the evidence-grading system for ADA’s clinical practice recommendations and a full list of Professional Practice Committee
+members, please refer to Introduction and Methodology. Readers who wish to comment on the Standards of Care are invited to do so at professional.diabetes.org/SOC.
 DIABETES IN PREGNANCY
 The prevalence of diabetes in pregnancy has been increasing in the U.S. in parallel
 with the worldwide epidemic of obesity. Not only is the prevalence of type 1 diabetes
 and type 2 diabetes increasing in individuals of reproductive age but there is also a
-dramatic increase in the reported rates of gestational diabetes mellitus (GDM). Diabe-
-tes confers signiﬁcantly greater maternal and fetal risk that is largely related to the de-
-gree of hyperglycemia but also is related to chronic complications and comorbidities
+dramatic increase in the reported rates of gestational diabetes mellitus (GDM). Diabetes confers signiﬁcantly greater maternal and fetal risk that is largely related to the degree of hyperglycemia but also is related to chronic complications and comorbidities
 of diabetes. In general, speciﬁc risks of diabetes in pregnancy include spontaneous
-abortion, fetal anomalies, preeclampsia, fetal demise, macrosomia, neonatal hypogly-
-cemia, neonatal hyperbilirubinemia, and neonatal respiratory distress syndrome. In ad-
-dition, exposure to hyperglycemia in utero increases the risks of obesity, hypertension,
+abortion, fetal anomalies, preeclampsia, fetal demise, macrosomia, neonatal hypoglycemia, neonatal hyperbilirubinemia, and neonatal respiratory distress syndrome. In addition, exposure to hyperglycemia in utero increases the risks of obesity, hypertension,
 and type 2 diabetes in offspring later in life (1,2).
 Preconception Counseling
 Recommendations
-15.1 Starting at puberty and continuing in all people with diabetes and child-
-bearing potential, preconception counseling should be incorporated into rou-
-tine diabetes care. A
+15.1 Starting at puberty and continuing in all people with diabetes and child-bearing potential, preconception counseling should be incorporated into routine diabetes care. A
 15.2 Family planning should be discussed, and effective contraception (with
 consideration of long-acting, reversible contraception) should be prescribed
-and used until an individual’s treatment plan and A1C are optimized for preg-
-nancy. A
+and used until an individual’s treatment plan and A1C are optimized for pregnancy. A
 15.3 Preconception counseling should address the importance of achieving
 glucose levels as close to normal as is safely possible, ideally A1C <6.5%
 (<48 mmol/mol), to reduce the risk of congenital anomalies, preeclampsia,
@@ -67,71 +56,48 @@ for diabetes and preconception care to
 identify and treat hyperglycemia and
 prevent congenital malformations. E
 Preconception counseling for pregnant
-people with preexisting type 1 or type 2 di-
-abetes is highly effective in reducing the
-risk of congenital malformations and de-
-creasing the risk of preterm delivery and
+people with preexisting type 1 or type 2 diabetes is highly effective in reducing the
+risk of congenital malformations and decreasing the risk of preterm delivery and
 admission to neonatal intensive care units.
-Preconception counseling is also associ-
-ated with reductions in perinatal mortality
+Preconception counseling is also associated with reductions in perinatal mortality
 and small-for-gestational-age birth weight
 (3). A key point is the need to incorporate
 a question about plans for pregnancy into
 the routine primary and gynecologic care
 of people with diabetes.
 There are opportunities at any health
-care visit to educate all adults and ado-
-lescents with diabetes and childbearing
+care visit to educate all adults and adolescents with diabetes and childbearing
 potential about the risks of unplanned
-pregnancies and about improved mater-
-nal and fetal outcomes with pregnancy
+pregnancies and about improved maternal and fetal outcomes with pregnancy
 planning (4). Education and counseling
-should be offered, even when individu-
-als already use contraception or do not
-intend to conceive (5). Effective precon-
-ception counseling could avert substan-
-tial health and associated cost burdens
-related to the offspring (6). Family plan-
-ning should be discussed, including the
-beneﬁts of long-acting, reversible con-
-traception, and effective contraception
+should be offered, even when individuals already use contraception or do not
+intend to conceive (5). Effective preconception counseling could avert substantial health and associated cost burdens
+related to the offspring (6). Family planning should be discussed, including the
+beneﬁts of long-acting, reversible contraception, and effective contraception
 should be prescribed and used until the
-individual is prepared and ready to be-
-come pregnant (7–11).
-All individuals with diabetes and child-
-bearing potential should be informed about
-the importance of achieving and maintain-
-ing as near euglycemia as safely possible
-prior to conception and throughout pre-
-gnancy. Observational studies show an
-increased risk of diabetic embryopathy, es-
-pecially anencephaly, microcephaly, con-
-genital heart disease, kidney anomalies,
+individual is prepared and ready to become pregnant (7–11).
+All individuals with diabetes and child-bearing potential should be informed about
+the importance of achieving and maintaining as near euglycemia as safely possible
+prior to conception and throughout pregnancy. Observational studies show an
+increased risk of diabetic embryopathy, especially anencephaly, microcephaly, congenital heart disease, kidney anomalies,
 and caudal regression, directly proportional
 to elevations in A1C during the ﬁrst
 10 weeks of pregnancy (12). Although
 observational studies are confounded by
-the association between elevated peri-
-conceptional A1C and other engagement
+the association between elevated periconceptional A1C and other engagement
 in self-care behaviors, the quantity and
 consistency of data are convincing and
-support the recommendation to opti-
-mize glycemia prior to conception with
+support the recommendation to optimize glycemia prior to conception with
 an A1C <6.5% (<48 mmol/mol), as this
-is associated with the lowest risk of con-
-genital anomalies (given that organogenesis
+is associated with the lowest risk of congenital anomalies (given that organogenesis
 occurs primarily at 5–8 weeks of gestation),
 preeclampsia, and preterm birth (12–16). In
 a systematic review and meta-analysis of
 observational studies, preconception care
-for pregnant individuals with preexist-
-ing diabetes was associated with lower
+for pregnant individuals with preexisting diabetes was associated with lower
 A1C and reduced risks of birth defects,
-preterm delivery, perinatal mortality, small-
-for-gestational-age births, and neonatal in-
-tensive care unit admissions (17).
-To minimize the occurrence of compli-
-cations, beginning at the onset of puberty
+preterm delivery, perinatal mortality, small-for-gestational-age births, and neonatal intensive care unit admissions (17).
+To minimize the occurrence of complications, beginning at the onset of puberty
 or at diagnosis, all adults and adolescents
 with diabetes of childbearing potential
 should receive education about 1) the
@@ -140,35 +106,24 @@ unplanned pregnancies, even with mild
 hyperglycemia, and 2) the use of effective
 contraception at all times when trying
 to prevent a pregnancy. Preconception
-counseling using developmentally appro-
-priate educational tools enables adoles-
-cents with childbearing potential to make
+counseling using developmentally appropriate educational tools enables adolescents with childbearing potential to make
 well-informed decisions (4). Preconception
-counseling resources tailored to adoles-
-cents are available at no cost through the
+counseling resources tailored to adolescents are available at no cost through the
 American Diabetes Association (ADA) (18).
 Individuals with prediabetes or a history
 of GDM will need preconception evaluation
-for as long as they have childbearing poten-
-tial. Individuals with a history of GDM who
+for as long as they have childbearing potential. Individuals with a history of GDM who
 are planning pregnancy should undergo
-screening for prediabetes or type 2 dia-
-betes prior to conception, as outlined in
+screening for prediabetes or type 2 dia-betes prior to conception, as outlined in
 Section 2, “Diagnosis and Classiﬁcation
 of Diabetes.” In the nonpregnant state,
 evaluation may be performed with any
 glycemic test recommended in Section 2.
-If the evaluation reveals euglycemia with-
-out prediabetes or type 2 diabetes, then
-with a subsequent pregnancy the individ-
-ual with GDM should be screened for ab-
-normal glucose metabolism (<15 weeks)
-or GDM at 24–28 weeks (if abnormal glu-
-cose metabolism testing was not previ-
-ously performed or was not present) as
+If the evaluation reveals euglycemia without prediabetes or type 2 diabetes, then
+with a subsequent pregnancy the individual with GDM should be screened for abnormal glucose metabolism (<15 weeks)
+or GDM at 24–28 weeks (if abnormal glucose metabolism testing was not previously performed or was not present) as
 outlined in Section 2. Should prediabetes
-or type 2 diabetes be diagnosed, the indi-
-vidual should initiate treatment with a goal
+or type 2 diabetes be diagnosed, the individual should initiate treatment with a goal
 to achieve and maintain an A1C of <6.5%
 (<48 mmol/mol) prior to conception using
 therapies approved for use in pregnancy.
@@ -184,51 +139,36 @@ especially when weight loss was $5%
 should include the known beneﬁts and
 risks of different strategies for achieving
 and maintaining weight loss. For strategies
-that include pharmacotherapy, recom-
-mendations should be given for when
+that include pharmacotherapy, recommendations should be given for when
 changes in medications should occur
 prior to pregnancy.
 Preconception Care
 Recommendations
-15.5 Individuals with preexisting dia-
-betes who are planning a pregnancy
-should ideally begin receiving interpro-
-fessional care for preconception, which
+15.5 Individuals with preexisting dia-betes who are planning a pregnancy
+should ideally begin receiving interprofessional care for preconception, which
 includes an endocrinology health care
 professional, maternal-fetal medicine
-specialist, registered dietitian nutrition-
-ist, and diabetes care and education
+specialist, registered dietitian nutritionist, and diabetes care and education
 specialist, when available. B
 15.6 In addition to focused attention
-on achieving glycemic goals, A stan-
-dard preconception care should be
-augmented with extra focus on nutri-
-tion, physical activity, diabetes self-care
+on achieving glycemic goals, A standard preconception care should be
+augmented with extra focus on nutrition, physical activity, diabetes self-care
 education, and screening for diabetes
 comorbidities and complications. B
-15.7 Individuals with preexisting diabe-
-tes who are planning a pregnancy or
+15.7 Individuals with preexisting diabetes who are planning a pregnancy or
 who have become pregnant should be
 counseled on the risk of development
-and/or progression of diabetic retinop-
-athy. Dilated eye examinations should
+and/or progression of diabetic retinopathy. Dilated eye examinations should
 occur ideally before pregnancy as well
-as in the ﬁrst trimester, and then preg-
-nant individuals should be monitored
-every trimester and for 1 year postpar-
-tum as indicated by the degree of reti-
-nopathy and as recommended by the
+as in the ﬁrst trimester, and then pregnant individuals should be monitored
+every trimester and for 1 year postpartum as indicated by the degree of retinopathy and as recommended by the
 eye care health care professional. B
 The importance of preconception care
 for all pregnant people is highlighted by
 American College of Obstetricians and
-Gynecologists (ACOG) Committee Opin-
-ion 762, “Prepregnancy Counseling” (5).
-Preconception care for people with pre-
-diabetes and diabetes should include
-the standard screening and care recom-
-mended for any person planning preg-
-nancy (5). Prescription of prenatal vitamins
+Gynecologists (ACOG) Committee Opinion 762, “Prepregnancy Counseling” (5).
+Preconception care for people with pre-diabetes and diabetes should include
+the standard screening and care recommended for any person planning pregnancy (5). Prescription of prenatal vitamins
 with at least 400–800 mg of folic acid (20)
 and 150 mg of potassium iodide (21) is
 recommended prior to conception. Review
@@ -240,26 +180,19 @@ Management of Diabetes in Pregnancy
 S307
 ©AmericanDiabetesAssociation
 
-care includes screening for sexually trans-
-mitted infections and thyroid disease,
-recommended vaccinations, routine ge-
-netic screening, a careful review of all
-prescription and nonprescription medica-
-tions, herbal supplements, and nonherbal
+care includes screening for sexually transmitted infections and thyroid disease,
+recommended vaccinations, routine genetic screening, a careful review of all
+prescription and nonprescription medications, herbal supplements, and nonherbal
 supplements used and a review of travel
 history and plans with special attention
 on areas known to have relevant endemic
 viruses, as outlined by ACOG. See Table
 15.1 for additional details on elements of
 preconception care (5,20,22).
-Due to the complexity of insulin man-
-agement in pregnancy, referral to a spe-
-cialized center offering team-based care
-(with team members including a maternal-
-fetal medicine specialist, endocrinologist or
+Due to the complexity of insulin management in pregnancy, referral to a specialized center offering team-based care
+(with team members including a maternal-fetal medicine specialist, endocrinologist or
 other health care professional experienced
-in managing pregnancy and preexisting dia-
-betes, registered dietitian nutritionist (RDN),
+in managing pregnancy and preexisting dia-betes, registered dietitian nutritionist (RDN),
 diabetes care and education specialist, and
 social worker, as needed) is recommended
 if this resource is available. When a single
@@ -268,37 +201,26 @@ an interprofessional team approach through
 interprofessional team members at different
 centers may still be beneﬁcial.
 The most important diabetes-speciﬁc
-component of preconception care is the at-
-tainment of glycemic goals prior to concep-
-tion. Diabetes-speciﬁc counseling should
+component of preconception care is the attainment of glycemic goals prior to conception. Diabetes-speciﬁc counseling should
 include an explanation of the risks to
 mother and fetus related to pregnancies
 associated with diabetes and the ways to
-reduce risks, including glycemic goal set-
-ting, lifestyle and behavioral management,
+reduce risks, including glycemic goal setting, lifestyle and behavioral management,
 and medical nutrition therapy (3). Risks for
 GDM are characterized by an increased risk
 of large-for-gestational-age birth weight
 and neonatal and pregnancy complications
 and an increased riskof long-term maternal
-type 2 diabetes and abnormal glucose me-
-tabolism of offspring in childhood. These
-associations with maternal oral glucose tol-
-erance test (OGTT) results are continuous
-with no clear inﬂection points (23,24). Off-
-spring with exposure to untreated GDM
+type 2 diabetes and abnormal glucose metabolism of offspring in childhood. These
+associations with maternal oral glucose tolerance test (OGTT) results are continuous
+with no clear inﬂection points (23,24). Offspring with exposure to untreated GDM
 have reduced insulin sensitivity and b-cell
 compensation and are more likely to have
 impaired glucose tolerance in childhood
-(25). In other words, short-term and long-
-term risks increase with progressive mater-
-nal hyperglycemia.
-Counseling on the speciﬁc risks of obe-
-sity in pregnancy and lifestyle interventions
-to prevent and treat obesity, including refer-
-ral to an RDN, is recommended regardless
-of diabetes status (26). The risk for associ-
-ated hypertension and other comorbidities
+(25). In other words, short-term and long-term risks increase with progressive maternal hyperglycemia.
+Counseling on the speciﬁc risks of obesity in pregnancy and lifestyle interventions
+to prevent and treat obesity, including referral to an RDN, is recommended regardless
+of diabetes status (26). The risk for associated hypertension and other comorbidities
 may be as high or higher with type 2
 diabetes as it is with type 1 diabetes,
 even if diabetes is better managed
@@ -375,21 +297,15 @@ Management of Diabetes in Pregnancy
 Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
-ﬁrst trimester in those with type 1 diabe-
-tes (27,28).
-For individuals with preexisting diabe-
-tes, the presence of microvascular com-
-plications is associated with higher risk
-of disease progression and adverse preg-
-nancy outcomes (29). Diabetes-speciﬁc
+ﬁrst trimester in those with type 1 diabetes (27,28).
+For individuals with preexisting diabetes, the presence of microvascular complications is associated with higher risk
+of disease progression and adverse pregnancy outcomes (29). Diabetes-speciﬁc
 testing should include A1C, creatinine,
 and urinary albumin-to-creatinine ratio.
 Special attention should be paid to the
-review of the medication list for poten-
-tially harmful drugs, e.g., ACE inhibitors
+review of the medication list for potentially harmful drugs, e.g., ACE inhibitors
 (30), angiotensin receptor blockers (30),
-and statins in some cases (31). For indi-
-viduals using medications that are not
+and statins in some cases (31). For individuals using medications that are not
 approved for use in pregnancy (such as
 some glucose-lowering, lipid-lowering, and
 antihypertensive agents), preconception
@@ -402,18 +318,14 @@ pressure) on alternate therapies prior to
 pregnancy. A referral for a comprehensive
 eye exam is recommended. Individuals
 with preexisting diabetic retinopathy
-will need close monitoring during preg-
-nancy to assess stability or progression
+will need close monitoring during pregnancy to assess stability or progression
 of retinopathy and provide treatment
 if indicated (32).
 GLYCEMIC GOALS IN PREGNANCY
 Recommendations
-15.8 Fasting, preprandial, and post-
-prandial blood glucose monitoring are
-recommended in individuals with dia-
-betes in pregnancy to achieve optimal
-glucose levels. Glucose goals are fast-
-ing plasma glucose <95 mg/dL (<5.3
+15.8 Fasting, preprandial, and postprandial blood glucose monitoring are
+recommended in individuals with dia-betes in pregnancy to achieve optimal
+glucose levels. Glucose goals are fasting plasma glucose <95 mg/dL (<5.3
 mmol/L) and either 1-h postprandial
 glucose <140 mg/dL (<7.8 mmol/L)
 or 2-h postprandial glucose <120 mg/dL
@@ -421,156 +333,109 @@ or 2-h postprandial glucose <120 mg/dL
 15.9 Due to increased red blood cell
 turnover, A1C is slightly lower during
 pregnancy in people with and without
-diabetes. Ideally, the A1C goal in preg-
-nancy is <6% (<42 mmol/mol) if this
+diabetes. Ideally, the A1C goal in pregnancy is <6% (<42 mmol/mol) if this
 can be achieved without signiﬁcant
-hypoglycemia, but the goal may be re-
-laxed to <7% (<53 mmol/mol) if nec-
-essary to prevent hypoglycemia. B
+hypoglycemia, but the goal may be relaxed to <7% (<53 mmol/mol) if necessary to prevent hypoglycemia. B
 15.10 Continuous glucose monitoring
 (CGM) can help to achieve glycemic
 goals (e.g., time in range, time above
-range) A and A1C goal B in type 1 di-
-abetes and pregnancy and may be
+range) A and A1C goal B in type 1 diabetes and pregnancy and may be
 beneﬁcial for other types of diabetes
 in pregnancy. E
 15.11 Recommend CGM to pregnant
 individuals with type 1 diabetes. A In
-conjunction with aims to achieve tradi-
-tional pre- and postprandial glycemic
+conjunction with aims to achieve traditional pre- and postprandial glycemic
 goals, real-time CGM can reduce the
 risk for large-for-gestational-age infants
-and neonatal hypoglycemia in preg-
-nancy complicated by type 1 diabetes. A
+and neonatal hypoglycemia in pregnancy complicated by type 1 diabetes. A
 15.12 CGM metrics may be used in
-combination with blood glucose mon-
-itoring to achieve optimal pre- and
+combination with blood glucose monitoring to achieve optimal pre- and
 postprandial glycemic goals. E
 15.13 Commonly used estimated A1C
-and glucose management indicator cal-
-culations should not be used in preg-
-nancy as estimates of A1C. C
+and glucose management indicator calculations should not be used in pregnancy as estimates of A1C. C
 Insulin Physiology
 Pregnancy in people with normal glucose
-metabolism is characterized by fasting lev-
-els of blood glucose that are lower than
+metabolism is characterized by fasting levels of blood glucose that are lower than
 those in the nonpregnant state due to
 insulin-independent glucose uptake by the
-fetus and placenta and by mild postpran-
-dial hyperglycemia and carbohydrate intol-
-erance as a result of diabetogenic placental
+fetus and placenta and by mild postprandial hyperglycemia and carbohydrate intolerance as a result of diabetogenic placental
 factors. Early pregnancy may be a time of
-enhanced insulin sensitivity and lower glu-
-cose levels and is followed by progressive
+enhanced insulin sensitivity and lower glucose levels and is followed by progressive
 insulin resistance in the second and third
 trimesters (33–35). Insulin resistance drops
 rapidly with the delivery of the placenta. In
-people with normal pancreatic function, in-
-sulin production is sufﬁcient to meet the
-challenge of this physiological insulin re-
-sistance and to maintain normal glucose
+people with normal pancreatic function, insulin production is sufﬁcient to meet the
+challenge of this physiological insulin resistance and to maintain normal glucose
 levels. However, in people with diabetes,
 hyperglycemia occurs if treatment is not
 adjusted appropriately.
 Glucose Monitoring
-Reﬂecting this physiology, fasting and post-
-prandial blood glucose monitoring is rec-
-ommended to achieve glycemic goals in
+Reﬂecting this physiology, fasting and postprandial blood glucose monitoring is recommended to achieve glycemic goals in
 pregnant people with diabetes. Preprandial
 testing is also recommended when using
 insulin pumps or basal-bolus therapy so
-that the premeal rapid-acting insulin dos-
-age can be adjusted. Postprandial monitor-
-ing is associated with better glycemic
+that the premeal rapid-acting insulin dosage can be adjusted. Postprandial monitoring is associated with better glycemic
 outcomes and a lower risk of preeclampsia
 (36–38).There are no adequately powered
-randomized trials comparing different fast-
-ing and postmeal glycemic goals for preex-
-isting diabetes in pregnancy.
-Similar to the glycemic goals rec-
-ommended by ACOG (39), the ADA-
-recommended goals for pregnant people
+randomized trials comparing different fasting and postmeal glycemic goals for preexisting diabetes in pregnancy.
+Similar to the glycemic goals recommended by ACOG (39), the ADArecommended goals for pregnant people
 with type 1 or type 2 diabetes are shown
 in Table 15.2. Lower limits are based on
 the mean of normal blood glucose in
-pregnancy (40) but do not apply to indi-
-viduals with type 2 diabetes treated with
-nutrition alone. Hypoglycemia in preg-
-nancy is as deﬁned and discussed in Rec-
-ommendations 6.10–6.18 (see Section 6,
+pregnancy (40) but do not apply to individuals with type 2 diabetes treated with
+nutrition alone. Hypoglycemia in pregnancy is as deﬁned and discussed in Recommendations 6.10–6.18 (see Section 6,
 “Glycemic Goals and Hypoglycemia”). The
 most appropriate hypoglycemia threshold
 level in pregnancy has not been validated
 but has ranged from <60 to <70 mg/dL
-(<3.3 to <3.9 mmol/L) in the past. Cur-
-rent recommendations for hypoglycemia
+(<3.3 to <3.9 mmol/L) in the past. Current recommendations for hypoglycemia
 thresholds include blood glucose <70 mg/dL
 (<3.9 mmol/L) and sensor glucose
 <63 mg/dL (<3.5 mmol/L) (40,41).
-These fasting or premeal and postpran-
-dial glucose values represent optimal lev-
-els if they can be achieved safely. In
-practice, it may be challenging for a per-
-son with type 1 diabetes to achieve these
-goals without hypoglycemia, particu-
-larly those with a history of recurrent
+These fasting or premeal and postprandial glucose values represent optimal levels if they can be achieved safely. In
+practice, it may be challenging for a person with type 1 diabetes to achieve these
+goals without hypoglycemia, particularly those with a history of recurrent
 hypoglycemia or impaired awareness
 of hypoglycemia. If an individual cannot
 achieve these goals without signiﬁcant
 hypoglycemia, aim for less stringent goals
-based on clinical experience and individu-
-alization of care.
+based on clinical experience and individualization of care.
 For individuals with GDM, glucose
 monitoring should aim for the goals
 recommended by the Fifth International
-Workshop-Conference on Gestational Di-
-abetes Mellitus (42) (Table 15.2).
+Workshop-Conference on Gestational Diabetes Mellitus (42) (Table 15.2).
 A1C in Pregnancy
 In studies of individuals without preexisting
 diabetes, increasing A1C levels within the
 normal range are associated with adverse
 outcomes (43). In the Hyperglycemia and
 Adverse Pregnancy Outcome (HAPO) study,
-increasing levels of glycemia were also as-
-sociated with worsening outcomes (23).
-Observational studies in preexisting diabe-
-tes and pregnancy show the lowest rates
+increasing levels of glycemia were also associated with worsening outcomes (23).
+Observational studies in preexisting diabetes and pregnancy show the lowest rates
 of adverse fetal outcomes in association
 with A1C <6–6.5% (<42–48 mmol/mol)
-early in gestation (13,14,16,44). Clinical tri-
-als have not evaluated the risks and bene-
+early in gestation (13,14,16,44). Clinical trials have not evaluated the risks and bene-
 ﬁts of achieving these goals, and treatment
-goals should account for the risk of mater-
-nal hypoglycemia in setting an individual-
-ized goal of <6% (<42 mmol/mol) to
+goals should account for the risk of maternal hypoglycemia in setting an individualized goal of <6% (<42 mmol/mol) to
 diabetesjournals.org/care
 Management of Diabetes in Pregnancy
 S309
 ©AmericanDiabetesAssociation
 
-<7% (<53 mmol/mol). Due to physiologi-
-cal increases in red blood cell turnover,
+<7% (<53 mmol/mol). Due to physiological increases in red blood cell turnover,
 A1C levels fall during normal pregnancy
 (45,46). Additionally, as A1C represents an
 integrated measure of glucose, it may
-not fully capture postprandial hypergly-
-cemia, which drives macrosomia. Thus,
+not fully capture postprandial hyperglycemia, which drives macrosomia. Thus,
 although A1C may be useful, it should be
 used as a secondary measure of glycemic
-outcomes in pregnancy, after blood glu-
-cose monitoring.
+outcomes in pregnancy, after blood glucose monitoring.
 In the second and third trimesters,
-A1C <6% (<42 mmol/mol) has the low-
-est risk of large-for-gestational-age infants
-(44,47,48), preterm delivery (49), and pre-
-eclampsia (1,50). Taking all of this into ac-
-count, a goal of <6% (<42 mmol/mol) is
+A1C <6% (<42 mmol/mol) has the lowest risk of large-for-gestational-age infants
+(44,47,48), preterm delivery (49), and pre-eclampsia (1,50). Taking all of this into account, a goal of <6% (<42 mmol/mol) is
 optimal during pregnancy if it can be
-achieved without signiﬁcant hypoglyce-
-mia, which, in addition to the usual ad-
-verse sequelae, may increase the risk of
-low birth weight (51,52). Given the alter-
-ation in red blood cell kinetics during
+achieved without signiﬁcant hypoglycemia, which, in addition to the usual adverse sequelae, may increase the risk of
+low birth weight (51,52). Given the alteration in red blood cell kinetics during
 pregnancy and physiological changes in
 glycemic parameters, A1C levels may
 need to be monitored more frequently
@@ -579,57 +444,40 @@ Continuous Glucose Monitoring in
 Pregnancy
 The Continuous Glucose Monitoring in
 Pregnant Women With Type 1 Diabetes
-Trial (CONCEPTT) was a randomized con-
-trolled trial (RCT) of real-time continuous
+Trial (CONCEPTT) was a randomized controlled trial (RCT) of real-time continuous
 glucose monitoring (CGM) in addition to
 standard care, including optimization of
 pre- and postprandial glucose goals versus
 standard care for pregnant people with
 type 1 diabetes. It demonstrated the value
-of using real-time CGM in pregnant individ-
-uals with type 1 diabetes by showing a
+of using real-time CGM in pregnant individuals with type 1 diabetes by showing a
 mild improvement in A1C and signiﬁcant
 improvements in the maternal glucose
 time in range (TIR) and time above range
 (TAR), without an increase in hypoglycemia,
-and reductions in large-for-gestational-
-age births, length of infant hospital
-stays, and severe neonatal hypoglyce-
-mia (53). An observational cohort study
+and reductions in large-for-gestational-age births, length of infant hospital
+stays, and severe neonatal hypoglycemia (53). An observational cohort study
 that evaluated the glycemic variables
 reported using CGM systems found that
 lower mean glucose, lower SD, and
-higher percentage of TIR were associ-
-ated with lower risks of large-for-gesta-
-tional-age births and other adverse
+higher percentage of TIR were associated with lower risks of large-for-gestational-age births and other adverse
 neonatal outcomes (54). Data from one
-study suggest that the use of the CGM-
-reported mean glucose is superior to the
-use of estimated A1C, glucose manage-
-ment indicator, and other calculations to es-
-timate A1C, given the changes to A1C that
+study suggest that the use of the CGMreported mean glucose is superior to the
+use of estimated A1C, glucose management indicator, and other calculations to estimate A1C, given the changes to A1C that
 occur in pregnancy (55). One RCT and two
 observational studies have found that a 5%
 increase in CGM TIR was associated with
-improvements in neonatal morbidity, in-
-cluding large-for-gestational-age births and
+improvements in neonatal morbidity, including large-for-gestational-age births and
 neonatal intensive care unit admissions
-(53,54,56). CGM TIR can be used for assess-
-ment of glycemic outcomes in people with
-type 1 diabetes, but it does not provide ac-
-tionable data to address fasting and post-
-prandial hypoglycemia or hyperglycemia.
-The cost of CGM use by pregnant individ-
-uals with type 1 diabetes is offset by im-
-proved maternal and neonatal outcomes
+(53,54,56). CGM TIR can be used for assessment of glycemic outcomes in people with
+type 1 diabetes, but it does not provide actionable data to address fasting and postprandial hypoglycemia or hyperglycemia.
+The cost of CGM use by pregnant individuals with type 1 diabetes is offset by improved maternal and neonatal outcomes
 (57).
 There are insufﬁcient data to support
 the use of CGM in all people with type 2
 diabetes or GDM (58,59). The decision of
-whether to use CGM in pregnant indi-
-viduals with type 2 diabetes or GDM
-should be individualized based on treat-
-ment plan, circumstances, preferences,
+whether to use CGM in pregnant individuals with type 2 diabetes or GDM
+should be individualized based on treatment plan, circumstances, preferences,
 and needs.
 The international consensus on TIR
 (41) endorses pregnancy glucose goal
@@ -638,27 +486,20 @@ type 1 diabetes using CGM as reported
 on the ambulatory glucose proﬁle. The
 international consensus on TIR (41)
 endorses the same sensor glucose goal
-ranges for individuals with type 2 diabe-
-tes in pregnancy and GDM but could
+ranges for individuals with type 2 diabetes in pregnancy and GDM but could
 not quantify the goal of amount of time
 spent within each category because of
 insufﬁcient data. However, the consensus
 does not specify the type or accuracy of
 the CGM device or need for alarms and
 alerts. A small prospective, observational
-study of pregnant people with type 1 dia-
-betes simultaneously monitored with in-
-termittently scanning CGM (isCGM) and
-real-time CGM for 7 days in early preg-
-nancy demonstrated a higher percentage
+study of pregnant people with type 1 dia-betes simultaneously monitored with intermittently scanning CGM (isCGM) and
+real-time CGM for 7 days in early pregnancy demonstrated a higher percentage
 of time below range (TBR) in the isCGM
-group. Asymptomatic hypoglycemia mea-
-sured by isCGM should therefore not nec-
-essarily lead to a reduction of insulin dose
+group. Asymptomatic hypoglycemia measured by isCGM should therefore not necessarily lead to a reduction of insulin dose
 and/or increased carbohydrate intake at
 bedtime unless these episodes are con-
-ﬁrmed by blood glucose meter measure-
-ments (60). Selection of CGM device should
+ﬁrmed by blood glucose meter measurements (60). Selection of CGM device should
 be based on an individual’s circumstances,
 preferences, and needs.
 Goals for sensor glucose ranges in
@@ -697,8 +538,7 @@ Fasting glucose
 100–120 mg/dL (5.6–6.7 mmol/L)
 100–120 mg/dL (5.6–6.7 mmol/L)
 <120 mg/dL (<6.7 mmol/L)
-Gestational diabetes mellitus (GDM) blood glucose goals shown are recommended by the Fifth International Workshop-Conference on Gesta-
-tional Diabetes Mellitus (42). ^Lower glucose limits do not apply to individuals with type 2 diabetes treated with nutrition alone. Aim for less
+Gestational diabetes mellitus (GDM) blood glucose goals shown are recommended by the Fifth International Workshop-Conference on Gestational Diabetes Mellitus (42). ^Lower glucose limits do not apply to individuals with type 2 diabetes treated with nutrition alone. Aim for less
 stringent goals if these cannot be achieved without signiﬁcant hypoglycemia, based on clinical experience and individualization of care.
 *Optimal goal includes either a 1-h postprandial glucose level or 2-h postprandial glucose level within column of type of diabetes.
 S310
@@ -706,27 +546,19 @@ Management of Diabetes in Pregnancy
 Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
-eating pattern including fruits, vegeta-
-bles, legumes, whole grains, nuts, seeds,
+eating pattern including fruits, vegetables, legumes, whole grains, nuts, seeds,
 ﬁsh, and other lean protein, which will
 provide a balance of macronutrients
 and healthy n-3 fatty acids. C
 15.15 Lifestyle behavior change is
-an essential component of manage-
-ment of GDM and may sufﬁce as
-treatment for many individuals. In-
-sulin should be added if needed to
+an essential component of management of GDM and may sufﬁce as
+treatment for many individuals. Insulin should be added if needed to
 achieve glycemic goals. A
-15.16 Telehealth visits used in combi-
-nation with in-person visits for preg-
-nant people with GDM can improve
-outcomes compared with standard in-
-person care alone. A
-15.17 Insulin should be used to man-
-age type 1 diabetes in pregnancy A
+15.16 Telehealth visits used in combination with in-person visits for pregnant people with GDM can improve
+outcomes compared with standard in-person care alone. A
+15.17 Insulin should be used to manage type 1 diabetes in pregnancy A
 and is the preferred agent for the
-management of GDM A and type 2 di-
-abetes in pregnancy. B
+management of GDM A and type 2 diabetes in pregnancy. B
 15.18 Either multiple daily injections
 or insulin pump technology can be
 used in pregnancy complicated by
@@ -735,134 +567,94 @@ type 1 diabetes. C
 systems with pregnancy-speciﬁc glucose
 targets are recommended for pregnant
 individuals with type 1 diabetes. A
-15.20 AID systems without pregnancy-
-speciﬁc glucose targets or a pregnancy-
-speciﬁc algorithm may be considered
+15.20 AID systems without pregnancy-speciﬁc glucose targets or a pregnancy-speciﬁc algorithm may be considered
 for select pregnant individuals with
-type 1 diabetes when used with as-
-sistive techniques and working with
+type 1 diabetes when used with assistive techniques and working with
 experienced health care teams. B
-15.21 Metformin and glyburide, indi-
-vidually or in combination, should not
-be used as ﬁrst-line agents for man-
-agement of diabetes in pregnancy, as
+15.21 Metformin and glyburide, individually or in combination, should not
+be used as ﬁrst-line agents for management of diabetes in pregnancy, as
 both cross the placenta to the fetus A
 and may not be sufﬁcient to achieve
-glycemic goals. B Other oral and nonin-
-sulin injectable glucose-lowering medi-
-cations lack long-term safety data and
+glycemic goals. B Other oral and noninsulin injectable glucose-lowering medications lack long-term safety data and
 are not recommended. E
 15.22 Metformin, when used to treat
 polycystic ovary syndrome and induce
 ovulation, should be discontinued by
 the end of the ﬁrst trimester. A
-The management of pregnancies associ-
-ated with diabetes includes appropriate
-nutrition, lifestyle and behavior manage-
-ment, physical activity goals, and pharma-
-cotherapy to support the maternal, fetal,
+The management of pregnancies associated with diabetes includes appropriate
+nutrition, lifestyle and behavior management, physical activity goals, and pharmacotherapy to support the maternal, fetal,
 and placental needs and reach glycemic
 goals regardless of the diabetes type.
 Medical Nutrition Therapy
-In people with preexisting diabetes, gly-
-cemic goals are usually achieved through
+In people with preexisting diabetes, glycemic goals are usually achieved through
 a combination of insulin administration
 and medical nutrition therapy. Because
 glycemic goals in pregnant individuals are
 stricter than in nonpregnant individuals,
 it is important that pregnant people with
-diabetes eat consistent amounts of car-
-bohydrates to match their insulin dosage
-and to avoid hyperglycemia or hypoglyce-
-mia. Referral to an RDN is important
-to establish a food plan and insulin-to-
-carbohydrate ratio and determine weight
-gain goals. The quality of the carbohy-
-drates should be evaluated. A subgroup
-analysis of the CONCEPTT study demon-
-strated that the diets of individuals plan-
-ning pregnancy and currently pregnant
+diabetes eat consistent amounts of carbohydrates to match their insulin dosage
+and to avoid hyperglycemia or hypoglycemia. Referral to an RDN is important
+to establish a food plan and insulin-tocarbohydrate ratio and determine weight
+gain goals. The quality of the carbohydrates should be evaluated. A subgroup
+analysis of the CONCEPTT study demonstrated that the diets of individuals planning pregnancy and currently pregnant
 assessed during the run-in phase prior
 to randomization were characterized by
-high-fat, low-ﬁber, and poor-quality car-
-bohydrate intakes. Fruit and vegetable
+high-fat, low-ﬁber, and poor-quality carbohydrate intakes. Fruit and vegetable
 consumption was inadequate, with one
-in four participants at risk for micronutri-
-ent deﬁciencies, highlighting the impor-
-tance of medical nutrition therapy (61).
-An expert panel on nutrition in preg-
-nancy and the U.S. Department of Health
-and Human Services recommend a bal-
-ance of macronutrients. An eating pattern
+in four participants at risk for micronutrient deﬁciencies, highlighting the importance of medical nutrition therapy (61).
+An expert panel on nutrition in pregnancy and the U.S. Department of Health
+and Human Services recommend a balance of macronutrients. An eating pattern
 that severely restricts any macronutrient
 class should be avoided, speciﬁcally the
 ketogenic diet that lacks carbohydrates,
-the paleo diet because of dairy restric-
-tion, and any eating pattern characterized
-by excess saturated fats (62). Pregnant in-
-dividuals with diabetes are recommended
+the paleo diet because of dairy restriction, and any eating pattern characterized
+by excess saturated fats (62). Pregnant individuals with diabetes are recommended
 to consume whole foods, including fruits,
 vegetables, legumes, whole grains, lean
 protein, and healthy fats with n-3 fatty
 acids, which includes nuts and seeds and
-ﬁsh, which are less likely to promote ex-
-cessive weight gain (63). Processed foods,
+ﬁsh, which are less likely to promote excessive weight gain (63). Processed foods,
 fatty red meat, and sweetened foods and
 beverages should be limited (62,63).
 The recommended dietary reference
-intake for all pregnant people is a mini-
-mum of 175 g of carbohydrate (35%
+intake for all pregnant people is a minimum of 175 g of carbohydrate (35%
 of a 2,000-calorie diet), a minimum of
 71 g of protein, and 28 g of ﬁber (64).
 The nutrition plan should emphasize
 monounsaturated and polyunsaturated
 fats while limiting saturated fats and
-avoiding trans fats. As is true for all nu-
-trition therapy in people with diabetes,
+avoiding trans fats. As is true for all nutrition therapy in people with diabetes,
 the amount and type of carbohydrate
 will impact glucose levels. Promoting
-higher-quality, nutrient-dense carbohy-
-drates results in ability to meet fasting
+higher-quality, nutrient-dense carbohydrates results in ability to meet fasting
 or postprandial glucose goals, lower free
 fatty acids, improved insulin action, and
-vascular beneﬁts and may reduce excess in-
-fant adiposity. Individuals who substitute
+vascular beneﬁts and may reduce excess infant adiposity. Individuals who substitute
 fat for carbohydrates may unintentionally
 enhance lipolysis, promote elevated free
-fatty acids, and worsen maternal insulin re-
-sistance (65,66). Fasting urine ketone test-
-ing may be useful to identify those who
+fatty acids, and worsen maternal insulin resistance (65,66). Fasting urine ketone testing may be useful to identify those who
 are severely restricting carbohydrates to
-manage blood glucose. Carbohydrate re-
-striction can increase the risk of higher die-
-tary fat consumption, which may lead to
+manage blood glucose. Carbohydrate restriction can increase the risk of higher dietary fat consumption, which may lead to
 fetal overgrowth (62). Simple carbohydrates
 will result in higher postmeal excursions.
 Medical nutrition therapy for GDM is
-an individualized nutrition plan devel-
-oped between the pregnant person and
+an individualized nutrition plan developed between the pregnant person and
 an RDN familiar with the management
 of GDM (67,68). The food plan should
-provide adequate calorie intake to pro-
-mote fetal, neonatal, and maternal health,
-achieve glycemic goals, and promote ap-
-propriate weight gain, according to the
-2009 National Academy of Medicine rec-
-ommendations (69). There is no deﬁnitive
+provide adequate calorie intake to promote fetal, neonatal, and maternal health,
+achieve glycemic goals, and promote appropriate weight gain, according to the
+2009 National Academy of Medicine recommendations (69). There is no deﬁnitive
 research that identiﬁes a speciﬁc optimal
-calorie intake for people with GDM or sug-
-gests that their calorie needs are different
+calorie intake for people with GDM or suggests that their calorie needs are different
 from those of pregnant individuals without
 GDM. The food plan should be based on a
-nutrition assessment with dietary refer-
-ence intake guidance from the National
+nutrition assessment with dietary reference intake guidance from the National
 Academy of Medicine.
 Lifestyle and Behavioral Management
 Although there is some heterogeneity,
 many RCTs and a Cochrane review suggest
 that the risk of GDM may be reduced by
-diet, exercise, and lifestyle counseling, par-
-ticularly when interventions are started
+diet, exercise, and lifestyle counseling, particularly when interventions are started
 during the ﬁrst trimester or early in the
 second trimester (70–72).
 After diagnosis of GDM, treatment
@@ -871,10 +663,8 @@ physical activity, and weight management,
 depending on pregestational weight, as
 outlined in this section. Depending on the
 population, studies suggest that 70–85%
-of people diagnosed with GDM under Car-
-penter-Coustan criteria can manage GDM
-with lifestyle modiﬁcation alone; it is antici-
-pated that this proportion will be even
+of people diagnosed with GDM under Carpenter-Coustan criteria can manage GDM
+with lifestyle modiﬁcation alone; it is anticipated that this proportion will be even
 higher if the lower International Association
 of the Diabetes and Pregnancy Study
 Groups (73) diagnostic thresholds are used.
@@ -885,25 +675,17 @@ S311
 
 Physical Activity
 It is recommended that generally healthy
-people do at least 150 min of moderate-
-intensity aerobic activity each week dur-
-ing pregnancy and postpartum, preferably
-spread throughout the week (74). Adjust-
-ments to a physical activity routine or
+people do at least 150 min of moderate-intensity aerobic activity each week during pregnancy and postpartum, preferably
+spread throughout the week (74). Adjustments to a physical activity routine or
 plan should be done in consultation with
-a health care professional, especially if some-
-one is considering a big change in physical
+a health care professional, especially if someone is considering a big change in physical
 activity intensity (74). Such activity improves
 cardiorespiratory ﬁtness and reduces the risk
-for excessive gestational weight gain or post-
-partum weight retention (74).
-With respect to GDM, a systematic re-
-view demonstrated improvements in glu-
-cose outcomes and reductions in need to
+for excessive gestational weight gain or postpartum weight retention (74).
+With respect to GDM, a systematic review demonstrated improvements in glucose outcomes and reductions in need to
 start insulin or insulin dose requirements
 with an exercise intervention. However,
-there was heterogeneity in the types of ef-
-fective exercise (aerobic, resistance, or both)
+there was heterogeneity in the types of effective exercise (aerobic, resistance, or both)
 and duration of exercise (20–50 min/day,
 2–7 days/week of moderate intensity) (75),
 so there is insufﬁcient evidence about which
@@ -912,20 +694,14 @@ biggest impact on these diabetes-related
 outcomes in pregnancy.
 Health Care Delivery for People With
 Diabetes in Pregnancy
-As discussed in the preconception care sub-
-section above, team-based care is recom-
-mended either through a single specialized
+As discussed in the preconception care subsection above, team-based care is recommended either through a single specialized
 center (when available) or multiple centers
 with interprofessional team members as
 part of the care plan during pregnancy. A
-meta-analysis of 32 RCTs evaluating the ef-
-fectiveness of telemedicine interventions,
+meta-analysis of 32 RCTs evaluating the effectiveness of telemedicine interventions,
 which ranged from telemedicine visits to
-the use of health apps, used in combina-
-tion with in-person visits for GDM dem-
-onstrated reduced incidences of cesarean
-delivery, premature rupture of mem-
-branes, pregnancy-induced hypertension
+the use of health apps, used in combination with in-person visits for GDM demonstrated reduced incidences of cesarean
+delivery, premature rupture of membranes, pregnancy-induced hypertension
 or preeclampsia, preterm birth, neonatal
 asphyxia, and polyhydramnios compared
 with standard in-person care alone (76).
@@ -940,85 +716,61 @@ of insulin to match changing requirements
 and underscores the importance of daily
 and frequent blood glucose monitoring. In
 early pregnancy, many people with type 1
-diabetes will have lower insulin require-
-ments and an increased risk for hypogly-
-cemia (33). At around 16 weeks, insulin
+diabetes will have lower insulin requirements and an increased risk for hypoglycemia (33). At around 16 weeks, insulin
 resistance begins to increase, and total
 daily insulin doses increase linearly by
 5% per week through week 36. This
 usually results in a doubling of daily insulin
-dose compared with the prepregnancy re-
-quirement. While there is an increase in
+dose compared with the prepregnancy requirement. While there is an increase in
 both basal and bolus insulin requirements,
 bolus insulin requirements take up a
-larger proportion of overall total daily in-
-sulin needs in individuals with preexisting
+larger proportion of overall total daily insulin needs in individuals with preexisting
 diabetes as pregnancy progresses (34,35).
 The insulin requirement levels off toward
 the end of the third trimester. A rapid and
-signiﬁcant reduction in insulin require-
-ments may indicate the development of
+signiﬁcant reduction in insulin requirements may indicate the development of
 placental insufﬁciency (36), although data
 are conﬂicting (77).
-Optimal glycemic goals are often eas-
-ier to achieve during pregnancy with
-type 2 diabetes than with type 1 diabe-
-tes but can require much higher doses
-of insulin, sometimes necessitating con-
-centrated insulin formulations. It is rec-
-ommended that insulin management be
+Optimal glycemic goals are often easier to achieve during pregnancy with
+type 2 diabetes than with type 1 diabetes but can require much higher doses
+of insulin, sometimes necessitating concentrated insulin formulations. It is recommended that insulin management be
 performed with interprofessional team
 members with relevant expertise.
 None of the currently available human
-insulin preparations have been demon-
-strated to cross the placenta (78–83). Insu-
-lins studied in RCTs are preferred (84–86)
+insulin preparations have been demonstrated to cross the placenta (78–83). Insulins studied in RCTs are preferred (84–86)
 over those studied in cohort studies (87),
 which are preferred over those studied in
 case reports only.
 Both multiple daily insulin injections
-and continuous subcutaneous insulin in-
-fusion are reasonable delivery strategies
-in pregnancy, with neither showing su-
-periority over the other (82,88). Partial
+and continuous subcutaneous insulin infusion are reasonable delivery strategies
+in pregnancy, with neither showing superiority over the other (82,88). Partial
 closed-loop therapy, such as predictive
 low-glucose suspend (PLGS) technology,
 has been shown in nonpregnant people
-to be better than sensor-augmented insu-
-lin pumps (SAP) for reducing low glucose
+to be better than sensor-augmented insulin pumps (SAP) for reducing low glucose
 values (89). It may be suited for pregnancy
 because predictive low-glucose thresholds
 for suspending insulin are in the pregnancy
 ranges of premeal and overnight glucose
 goals and may allow for more aggressive
 prandial dosing.
-Automated insulin delivery (AID) sys-
-tems have been studied in pregnancy
-and postpartum. In one study, 124 preg-
-nant individuals with type 1 diabetes
+Automated insulin delivery (AID) systems have been studied in pregnancy
+and postpartum. In one study, 124 pregnant individuals with type 1 diabetes
 used either an AID system with glucose
 targets that could be set near or in the
 pregnancy-speciﬁc fasting glucose range
-or standard of care (CGM use with an-
-other insulin delivery strategy). Investiga-
-tors recommended pump glucose targets
+or standard of care (CGM use with another insulin delivery strategy). Investigators recommended pump glucose targets
 of 100 mg/dL in early pregnancy and
-81–90 mg/dL from 16 to 20 weeks on-
-ward. The AID group had a higher CGM
+81–90 mg/dL from 16 to 20 weeks onward. The AID group had a higher CGM
 TIR (10.5% difference between groups,
 P < 0.001), lower TAR (10.2% [95% CI
 13.8 to 6.6]), and lower A1C (0.31%
-[0.50 to 0.12]), and a subset of partic-
-ipants who were interviewed reported
+[0.50 to 0.12]), and a subset of participants who were interviewed reported
 beneﬁts with AID use during pregnancy
-(e.g., more enjoyment of pregnancy, bet-
-ter sleep, less worry) (90,91).
+(e.g., more enjoyment of pregnancy, better sleep, less worry) (90,91).
 There have been RCTs examining AID
-systems that do not have either preg-
-nancy-speciﬁc pump glucose targets in the
-algorithms or algorithms that adapt specif-
-ically to pregnancy but were used with as-
-sistive techniques. In a study with 95
+systems that do not have either pregnancy-speciﬁc pump glucose targets in the
+algorithms or algorithms that adapt specifically to pregnancy but were used with assistive techniques. In a study with 95
 pregnant individuals with type 1 diabetes,
 participants used an AID system set to a
 pump glucose target of 100 mg/dL or to
@@ -1029,23 +781,17 @@ h TBR was lower (1.34%, P = 0.002),
 and the nocturnal TBR was lower
 (1.86%, P = 0.0005) in the AID group
 (92). AID users reported higher diabetes
-treatment satisfaction and had less hypo-
-glycemia unawareness (per Gold scores)
-(92). In a pilot study (n = 23) where par-
-ticipants were randomized in the second
-trimester to AID with a system whose glu-
-cose target is 120 mg/dL or SAP with the
-same system, time spent in TBR de-
-creased signiﬁcantly in the AID group
+treatment satisfaction and had less hypoglycemia unawareness (per Gold scores)
+(92). In a pilot study (n = 23) where participants were randomized in the second
+trimester to AID with a system whose glucose target is 120 mg/dL or SAP with the
+same system, time spent in TBR decreased signiﬁcantly in the AID group
 from baseline to third trimester (7.5%
 ﬁrst trimester vs. 2.8% third trimester,
 P < 0.05), but the average sensor glucose
 was higher in the AID group in the third
 trimester (mean [SE] 119 [4] SAP vs. 132
-[4] AID, P = 0.0475) without signiﬁcant dif-
-ferences between groups in other CGM
-metrics (93). These two studies used assis-
-tive techniques, such as administration
+[4] AID, P = 0.0475) without signiﬁcant differences between groups in other CGM
+metrics (93). These two studies used assistive techniques, such as administration
 of fake carbohydrate insulin boluses for
 carbohydrates that were not consumed,
 and pump management was determined
@@ -1053,99 +799,69 @@ by expert guidance from an experienced
 interprofessional team (92–94). Thus, it
 may be appropriate to continue or initiate
 AID therapy with systems that do not have
-pregnancy-speciﬁc glucose targets or algo-
-rithms in carefully selected pregnant indi-
-viduals with type 1 diabetes in the setting
+pregnancy-speciﬁc glucose targets or algorithms in carefully selected pregnant individuals with type 1 diabetes in the setting
 S312
 Management of Diabetes in Pregnancy
 Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
 of using assistive techniques with expert
-guidance (92–94). Assessments of poten-
-tial candidates for AID wear in pregnancy
+guidance (92–94). Assessments of potential candidates for AID wear in pregnancy
 should include relevant parameters such
 as glycemic levels, presence or absence
-of severe hypoglycemic or hyperglyce-
-mic events, ability or comfort in engaging
+of severe hypoglycemic or hyperglycemic events, ability or comfort in engaging
 with diabetes technology, psychosocial
 determinants, cost, individual preference,
 and other factors as relevant.
-Continuous subcutaneous insulin infu-
-sion was compared with intravenous insu-
-lin infusion in an RCT of 70 participants
+Continuous subcutaneous insulin infusion was compared with intravenous insulin infusion in an RCT of 70 participants
 during labor and delivery. There was no
 difference between groups in the primary
 outcome of neonatal hypoglycemia or in
 secondary outcomes (e.g., mean neonatal
-glucose in ﬁrst 24 h of life, severe neona-
-tal hypoglycemia) (95). In an RCTof 18 par-
-ticipants using AID or sensor-augmented
+glucose in ﬁrst 24 h of life, severe neonatal hypoglycemia) (95). In an RCTof 18 participants using AID or sensor-augmented
 pump therapy for 12 weeks postpartum
 (96), those in the AID group had fewer
-hypoglycemia episodes (96). See sensor-
-augmented pumps and automated insulin
+hypoglycemia episodes (96). See sensor-augmented pumps and automated insulin
 delivery systems in Section 7, “Diabetes
 Technology,” for more information on
 these systems.
 Treatment of GDM with lifestyle and
-insulin has been demonstrated to im-
-prove perinatal outcomes in two large
+insulin has been demonstrated to improve perinatal outcomes in two large
 RCTs, as summarized in a U.S. Preventive
 Services Task Force review (97). Insulin is
 the ﬁrst-line agent recommended for the
-treatment of GDM in the U.S. While indi-
-vidual studies support limited efﬁcacy of
+treatment of GDM in the U.S. While individual studies support limited efﬁcacy of
 metformin (98,99) and glyburide (100) in
 reducing glucose levels for the treatment
-of GDM, these agents are not recom-
-mended as the ﬁrst-line treatment of
+of GDM, these agents are not recommended as the ﬁrst-line treatment of
 GDM because they are known to cross the
 placenta and data on long-term safety for
-offspring is of some concern (39). Further-
-more, in separate RCTs, glyburide and met-
-formin failed to achieve adequate glycemic
-outcomes in 23% and 25–28% of partici-
-pants with GDM, respectively (101,102).
+offspring is of some concern (39). Furthermore, in separate RCTs, glyburide and metformin failed to achieve adequate glycemic
+outcomes in 23% and 25–28% of participants with GDM, respectively (101,102).
 Sulfonylureas
-Sulfonylureas are known to cross the pla-
-centa and have been associated with
-increased neonatal hypoglycemia. Concen-
-trations of glyburide in umbilical cord
-plasma are approximately 50–70% of ma-
-ternal levels (101,102). In systematic re-
-views and meta-analyses, compared with
-insulin or metformin, glyburide was as-
-sociated with a higher rate of neonatal
+Sulfonylureas are known to cross the placenta and have been associated with
+increased neonatal hypoglycemia. Concentrations of glyburide in umbilical cord
+plasma are approximately 50–70% of maternal levels (101,102). In systematic reviews and meta-analyses, compared with
+insulin or metformin, glyburide was associated with a higher rate of neonatal
 hypoglycemia and macrosomia and an
-increased neonatal abdominal circumfer-
-ence (103,104).
-Glyburide was not found to be nonin-
-ferior to insulin based on a composite
-outcome of neonatal hypoglycemia, mac-
-rosomia, and hyperbilirubinemia (105).
-Long-term safety data for offspring ex-
-posed to glyburide are not available (105).
+increased neonatal abdominal circumference (103,104).
+Glyburide was not found to be noninferior to insulin based on a composite
+outcome of neonatal hypoglycemia, macrosomia, and hyperbilirubinemia (105).
+Long-term safety data for offspring exposed to glyburide are not available (105).
 Metformin
 Metformin was associated with a lower risk
-of neonatal hypoglycemia and less mater-
-nal weight gain than insulin in systematic
+of neonatal hypoglycemia and less maternal weight gain than insulin in systematic
 reviews and RCTs for GDM treatment, but
 treatment monotherapy failure occurred in
 14–46% of individuals (103,106–109). A
 meta-analysis of 11 RCTs demonstrated
 that metformin treatment in pregnancy
-does not reduce the risk of GDM in high-
-risk individuals with obesity, polycystic
-ovary syndrome, or preexisting insulin re-
-sistance (110). RCTs of individuals with
+does not reduce the risk of GDM in high-risk individuals with obesity, polycystic
+ovary syndrome, or preexisting insulin resistance (110). RCTs of individuals with
 preexisting type 2 diabetes treated either
-with insulin alone or insulin plus metfor-
-min did not show differences in compos-
-ite neonatal health outcomes between
+with insulin alone or insulin plus metformin did not show differences in composite neonatal health outcomes between
 groups (111,112), and one of these also
-included individuals diagnosed with dia-
-betes early in gestation (112). Neonatal
+included individuals diagnosed with dia-betes early in gestation (112). Neonatal
 birth weights were smaller in the metformin
 groups of these studies, but the metformin
 group experienced more drug intolerance in
@@ -1153,8 +869,7 @@ one study and there was a doubling of
 small-for-gestational-age neonates in the
 other (111,112). RCTs comparing metformin
 with other therapies for ovulation induction
-in individuals with polycystic ovary syn-
-drome have not demonstrated beneﬁt in
+in individuals with polycystic ovary syndrome have not demonstrated beneﬁt in
 preventing spontaneous abortion or GDM
 (113), and there is no evidence-based need
 to continue metformin in these individuals
@@ -1171,37 +886,27 @@ for the treatment of GDM in the Auckland
 cohort (but not the Adelaide cohort) were
 heavier and had a higher waist-to-height
 ratio and waist circumference than those
-exposed to insulin (119). In one RCTof met-
-formin use in pregnancy for polycystic
+exposed to insulin (119). In one RCTof metformin use in pregnancy for polycystic
 ovary syndrome, follow-up of 4-year-old
-offspring demonstrated higher BMI and in-
-creased obesity in the offspring exposed
+offspring demonstrated higher BMI and increased obesity in the offspring exposed
 to metformin (120). A follow-up study at
 5–10 years showed that the offspring had
 higher BMI, weight-to-height ratios, and
-waist circumferences and a borderline in-
-crease in fat mass (121,122). A meta-analysis
-demonstrated that metformin exposure re-
-sulted in smaller neonates with an accelera-
-tion of postnatal growth, resulting in higher
-BMI in childhood (121). Follow-up of off-
-spring from the Metformin in Women with
+waist circumferences and a borderline increase in fat mass (121,122). A meta-analysis
+demonstrated that metformin exposure resulted in smaller neonates with an acceleration of postnatal growth, resulting in higher
+BMI in childhood (121). Follow-up of offspring from the Metformin in Women with
 Type 2 Diabetes in Pregnancy (MiTy Kids)
-trial showed no differences in anthropomet-
-rics of children at 24 months (123).
-There are some people with GDM requir-
-ing medical therapy who may not be able
+trial showed no differences in anthropometrics of children at 24 months (123).
+There are some people with GDM requiring medical therapy who may not be able
 to use insulin safely or effectively during
 pregnancy due to cost, comprehension, or
 cultural inﬂuences. Oral agents may be an
-alternative for these individuals after discus-
-sing the known risks and the need for more
+alternative for these individuals after discussing the known risks and the need for more
 long-term safety data in offspring. However,
 due to the potential for growth restriction
 or acidosis in the setting of placental insufﬁ-
 ciency, metformin should not be used in
-pregnant people with hypertension or pre-
-eclampsia or those at risk for intrauterine
+pregnant people with hypertension or pre-eclampsia or those at risk for intrauterine
 growth restriction (123–125).
 Special Considerations for Management of
 Pregnancies With Diabetes
@@ -1210,17 +915,12 @@ have an increased risk of hypoglycemia in
 the ﬁrst trimester and after delivery, and
 like all pregnant people, they have altered
 counterregulatory response in pregnancy
-that may decrease hypoglycemia aware-
-ness. Education for people with diabetes
-and family members about the preven-
-tion, recognition, and treatment of hypo-
-glycemia is important before, during, and
-after pregnancy to help prevent and man-
-age hypoglycemia risk.
+that may decrease hypoglycemia awareness. Education for people with diabetes
+and family members about the prevention, recognition, and treatment of hypoglycemia is important before, during, and
+after pregnancy to help prevent and manage hypoglycemia risk.
 Pregnancy is a ketogenic state, and
 people with type 1 diabetes and, to a
-lesser extent, those with type 2 diabe-
-tes are at risk for diabetic ketoacidosis
+lesser extent, those with type 2 diabetes are at risk for diabetic ketoacidosis
 (DKA) at lower blood glucose levels
 than in the nonpregnant state. Pregnant
 people with type 1 diabetes should be
@@ -1233,8 +933,7 @@ an insulin drip to adequately meet the
 higher carbohydrate demands of the
 placenta and fetus in the third trimester
 to resolve their ketosis.
-Retinopathy is a special concern in preg-
-nancy.The necessary rapid implementation
+Retinopathy is a special concern in pregnancy.The necessary rapid implementation
 of euglycemia in the setting of retinopathy
 diabetesjournals.org/care
 Management of Diabetes in Pregnancy
@@ -1242,74 +941,54 @@ S313
 ©AmericanDiabetesAssociation
 
 is associated with worsening of retinopathy
-(126). Meta-analyses have also demon-
-strated a high risk of new-onset retinopa-
-thy and progression of existing retinopathy
+(126). Meta-analyses have also demonstrated a high risk of new-onset retinopathy and progression of existing retinopathy
 in pregnant individuals with type 1 or type 2
-diabetes (32,127). Therefore, it is recom-
-mended that individuals with preexisting
-diabetes have dilated eye examinations be-
-fore pregnancy, in each trimester of
+diabetes (32,127). Therefore, it is recommended that individuals with preexisting
+diabetes have dilated eye examinations before pregnancy, in each trimester of
 pregnancy, and for 1 year postpartum
-as indicated by the degree of retinopa-
-thy and as recommended by the eye
+as indicated by the degree of retinopathy and as recommended by the eye
 care health care professional.
-Recommended weight gain during preg-
-nancy for people with overweight status is
+Recommended weight gain during pregnancy for people with overweight status is
 15–25 lbs (6.8–11.3 kg) and for those with
 obesity is 10–20 lbs (4.5–9.1 kg) (69).
 There are no adequate data on optimal
 weight gain versus weight maintenance in
 pregnant people with BMI >35 kg/m2;
-however, losing weight is not recom-
-mended because of the increased risk
+however, losing weight is not recommended because of the increased risk
 of small-for-gestational-age infants (26).
 PREECLAMPSIA AND ASPIRIN
 Recommendation
 15.23 Pregnant individuals with type 1
 or type 2 diabetes should be prescribed
-low-dose aspirin 100–150 mg/day start-
-ing at 12–16 weeks of gestation to
-lower the risk of preeclampsia. E A dos-
-age of 162 mg/day may be acceptable;
-E currently, in the U.S., low-dose aspi-
-rin is available in 81-mg tablets.
+low-dose aspirin 100–150 mg/day starting at 12–16 weeks of gestation to
+lower the risk of preeclampsia. E A dosage of 162 mg/day may be acceptable;
+E currently, in the U.S., low-dose aspirin is available in 81-mg tablets.
 Diabetes in pregnancy is associated with
 an increased risk of preeclampsia (128).
 The U.S. Preventive Services Task Force
-recommends that blood pressure meas-
-urements be obtained throughout gesta-
-tion to screen for hypertensive disorders
+recommends that blood pressure measurements be obtained throughout gestation to screen for hypertensive disorders
 of pregnancy (129). The Task Force also
 recommends using low-dose aspirin
 (81 mg/day) as a preventive medication
 at 12 weeks of gestation in individuals at
 high risk for preeclampsia, such as those
 with type 1 or type 2 diabetes (130).
-However, a meta-analysis and an addi-
-tional trial demonstrate that low-dose as-
-pirin <100 mg is not effective in reducing
+However, a meta-analysis and an additional trial demonstrate that low-dose aspirin <100 mg is not effective in reducing
 preeclampsia, so a dose of >100 mg is
 required (131–133). A cost-beneﬁt analysis
 has concluded that this approach would
 reduce morbidity, save lives, and lower
 health care costs (134). There are insufﬁ-
-cient data about whether the use of aspi-
-rin speciﬁcally in pregnant people with
+cient data about whether the use of aspirin speciﬁcally in pregnant people with
 preexisting diabetes ultimately reduces the
-incidence of preeclampsia (135,136), al-
-though a meta-analysis showed that pre-
-eclampsia reductions occurred with aspirin
+incidence of preeclampsia (135,136), although a meta-analysis showed that pre-eclampsia reductions occurred with aspirin
 administration in high-risk groups overall
-(128). Individuals with GDM may be candi-
-dates for aspirin therapy for preeclampsia
+(128). Individuals with GDM may be candidates for aspirin therapy for preeclampsia
 prevention if they have a single high-risk
 factor, such as chronic hypertension or an
-autoimmune disease, or multiple moder-
-ate risk factors, such as being nulliparous,
+autoimmune disease, or multiple moderate risk factors, such as being nulliparous,
 having obesity, being age $35 years, or
-other factors per the U.S. Preventive Serv-
-ices Task Force (130). More studies are
+other factors per the U.S. Preventive Services Task Force (130). More studies are
 needed to assess the long-term effects of
 prenatal aspirin exposure on offspring (135).
 PREGNANCY AND DRUG
@@ -1319,35 +998,24 @@ Recommendations
 diabetes and chronic hypertension, a
 blood pressure threshold of 140/90
 mmHg for initiation or titration of
-therapy is associated with better preg-
-nancy outcomes than reserving treat-
-ment for severe hypertension, with no
-increase in risk of small-for-gestational-
-age birth weight. A There are lim-
-ited data on the optimal lower
-limit, but therapy should be dein-
-tensiﬁed for blood pressure <90/
+therapy is associated with better pregnancy outcomes than reserving treatment for severe hypertension, with no
+increase in risk of small-for-gestational-age birth weight. A There are limited data on the optimal lower
+limit, but therapy should be deintensiﬁed for blood pressure <90/
 60 mmHg. E A blood pressure goal
 of 110–135/85 mmHg is suggested
 in the interest of reducing the risk
-for accelerated maternal hyper-
-tension. A
-15.25a Potentially harmful medica-
-tions in pregnancy (e.g., ACE inhibitors,
-angiotensin receptor blockers, mineral-
-ocorticoid receptor antagonists) should
+for accelerated maternal hypertension. A
+15.25a Potentially harmful medications in pregnancy (e.g., ACE inhibitors,
+angiotensin receptor blockers, mineralocorticoid receptor antagonists) should
 be stopped prior to conception and
 avoided in sexually active individuals
 of childbearing potential who are not
 using reliable contraception. B
-15.25b In most circumstances, lipid-
-lowering medications should be stopped
+15.25b In most circumstances, lipid-lowering medications should be stopped
 prior to conception and avoided in
-sexually active individuals of childbear-
-ing potential with diabetes who are
+sexually active individuals of childbearing potential with diabetes who are
 not using reliable contraception. B In
-some circumstances (familial hyper-
-cholesterolemia, prior atherosclerotic
+some circumstances (familial hypercholesterolemia, prior atherosclerotic
 cardiovascular disease event), statin
 therapy may be continued when the
 beneﬁts outweigh risks. E
@@ -1355,38 +1023,29 @@ In normal pregnancy, blood pressure is
 lower than in the nonpregnant state. The
 Chronic Hypertension and Pregnancy (CHAP)
 Trial Consortium’s RCT on treatment of
-mild chronic hypertension during preg-
-nancy demonstrated that a blood pressure
-of 140/90 mmHg, as the threshold for initi-
-ation or titration of treatment, reduces the
+mild chronic hypertension during pregnancy demonstrated that a blood pressure
+of 140/90 mmHg, as the threshold for initiation or titration of treatment, reduces the
 incidence of adverse pregnancy outcomes
 without compromising fetal growth (137).
 The CHAP Consortium’s study mitigates
 concerns about small-for-gestational-age
 birth weight. Attained mean ± SD blood
-pressure measurements in the treated ver-
-sus untreated groups were systolic 129.5 ±
-10.0 vs. 132.6 ± 10.1 mmHg (between-
-group difference 3.11 [95% CI 3.95 to
+pressure measurements in the treated versus untreated groups were systolic 129.5 ±
+10.0 vs. 132.6 ± 10.1 mmHg (between-group difference 3.11 [95% CI 3.95 to
 2.28]) and diastolic 79.1 ± 7.4 vs. 81.5 ± 8.0
-mmHg (2.33 [95% CI 2.97 to 0.04]), re-
-spectively (137). Individuals with diabetes
+mmHg (2.33 [95% CI 2.97 to 0.04]), respectively (137). Individuals with diabetes
 had an even better composite outcome
 score than those without diabetes (137).
-As a result of the CHAP study, ACOG is-
-sued a Practice Advisory recommending a
+As a result of the CHAP study, ACOG issued a Practice Advisory recommending a
 blood pressure of 140/90 mmHg as the
-threshold for initiation or titration of med-
-ical therapy for chronic hypertension in
-pregnancy (138) rather than their previ-
-ously recommended threshold of 160/110
+threshold for initiation or titration of medical therapy for chronic hypertension in
+pregnancy (138) rather than their previously recommended threshold of 160/110
 mmHg (139).
 Data from the previously published
 Control of Hypertension in Pregnancy
 Study (CHIPS) supports a blood pressure
 goal of 110–135/85 mmHg to reduce
-the risk of unmanaged maternal hyper-
-tension and minimize impaired fetal
+the risk of unmanaged maternal hypertension and minimize impaired fetal
 growth (139–141). The 2015 study (140)
 excluded pregnancies complicated by
 preexisting diabetes, and only 6% of
@@ -1397,22 +1056,14 @@ outcomes between the groups with
 tighter versus less tight management
 of hypertension (140).
 During pregnancy, treatment with ACE
-inhibitors and angiotensin receptor block-
-ers is contraindicated because they may
-cause fetal renal dysplasia, oligohydram-
-nios, pulmonary hypoplasia, and intra-
-uterine growth restriction (30). A large
-study found that after adjusting for con-
-founders, ﬁrst-trimester ACE inhibitor ex-
-posure does not appear to be associated
+inhibitors and angiotensin receptor blockers is contraindicated because they may
+cause fetal renal dysplasia, oligohydramnios, pulmonary hypoplasia, and intrauterine growth restriction (30). A large
+study found that after adjusting for confounders, ﬁrst-trimester ACE inhibitor exposure does not appear to be associated
 with congenital malformations (142). ACE
-inhibitors and angiotensin receptor block-
-ers should be stopped prior to pregnancy
-or as soon as possible in the ﬁrst trimes-
-ter to avoid second- and third-trimester
+inhibitors and angiotensin receptor blockers should be stopped prior to pregnancy
+or as soon as possible in the ﬁrst trimester to avoid second- and third-trimester
 fetopathy (142). Antihypertensive drugs
-known to be effective and safe in preg-
-nancy include methyldopa, nifedipine,
+known to be effective and safe in pregnancy include methyldopa, nifedipine,
 S314
 Management of Diabetes in Pregnancy
 Diabetes Care Volume 48, Supplement 1, January 2025
@@ -1422,38 +1073,27 @@ labetalol, and clonidine. Atenolol is not
 recommended, but other b-blockers may
 be used, if necessary. Diuretic use during
 pregnancy is generally not recommended,
-although it may be used safely when pre-
-scribed at lower doses for individuals in
+although it may be used safely when prescribed at lower doses for individuals in
 certain circumstances (e.g., chronic kidney
 disease and reduced glomerular ﬁltration
 rate) (143).
-For most individuals, lipid-lowering medi-
-cations (e.g., bempedoic acid, PCSK9 thera-
-pies, ﬁbrates) should be stopped prior to
+For most individuals, lipid-lowering medications (e.g., bempedoic acid, PCSK9 therapies, ﬁbrates) should be stopped prior to
 pregnancy or at the ﬁrst pregnancy visit
 (31). Based on available evidence, statins
 should also be avoided in pregnancy in
-most circumstances (31). The risk of terato-
-genicity with statins appears to be low, but
-data are limited (31). Statins can be consid-
-ered in a shared decision-making process
+most circumstances (31). The risk of teratogenicity with statins appears to be low, but
+data are limited (31). Statins can be considered in a shared decision-making process
 between pregnant people with diabetes
-and their health care teams, including dis-
-cussion of risks and beneﬁts in pregnant in-
-dividuals at high-risk, such as those with a
-history of atherosclerotic cardiovascular dis-
-ease or familial hypercholesterolemia (ho-
-mozygous or severe heterozygous) (31).
+and their health care teams, including discussion of risks and beneﬁts in pregnant individuals at high-risk, such as those with a
+history of atherosclerotic cardiovascular disease or familial hypercholesterolemia (homozygous or severe heterozygous) (31).
 Hydrophilic statins, such as pravastatin,
 may be associated with less fetal harm
 than lipophilic statins (144). Pravastatin
-has been studied in multiple pregnancy tri-
-als administering therapy at various time
+has been studied in multiple pregnancy trials administering therapy at various time
 points in gestation with the aim to reduce
 preeclampsia risk, and although its ability
 to do so is inconclusive to date, there does
-not appear to be increased neonatal mor-
-tality or morbidity associated with its use
+not appear to be increased neonatal mortality or morbidity associated with its use
 during gestation (31). See pregnancy and
 antihypertensive medications in Section
 10, “Cardiovascular Disease and Risk
@@ -1464,27 +1104,20 @@ Recommendations
 15.26 Insulin requirements need to be
 evaluated and adjusted for individuals
 requiring insulin after delivery because
-insulin resistance decreases dramati-
-cally immediately postpartum. C
+insulin resistance decreases dramatically immediately postpartum. C
 15.27 A contraceptive plan should be
 discussed and implemented with all
 people with diabetes of childbearing
 potential. A
-15.28 Breastfeeding efforts are recom-
-mended for all individuals with diabe-
-tes. A Breastfeeding is recommended
+15.28 Breastfeeding efforts are recommended for all individuals with diabetes. A Breastfeeding is recommended
 for individuals with a history of GDM
 for multiple beneﬁts, A including a
 reduced risk for type 2 diabetes later in
 life. B
-15.29 Postpartum care should in-
-clude psychosocial assessment and
+15.29 Postpartum care should include psychosocial assessment and
 support for self-care. E
-15.30 Screen individuals with a re-
-cent history of GDM at 4–12 weeks
-postpartum, using the 75-g oral glu-
-cose tolerance test and clinically ap-
-propriate nonpregnancy diagnostic
+15.30 Screen individuals with a recent history of GDM at 4–12 weeks
+postpartum, using the 75-g oral glucose tolerance test and clinically appropriate nonpregnancy diagnostic
 criteria. B
 15.31 Individuals with a history of
 GDM should have lifelong screening for
@@ -1496,81 +1129,56 @@ to have prediabetes should receive
 intensive lifestyle interventions and/or
 metformin to prevent diabetes. A
 Diabetes Treatment Postpartum
-For individuals requiring insulin after de-
-livery, insulin sensitivity increases dramati-
-cally with the delivery of the placenta. In
-one study, insulin requirements in the im-
-mediate postpartum period are roughly
-34% lower than prepregnancy insulin re-
-quirements (145). Insulin sensitivity then
+For individuals requiring insulin after delivery, insulin sensitivity increases dramatically with the delivery of the placenta. In
+one study, insulin requirements in the immediate postpartum period are roughly
+34% lower than prepregnancy insulin requirements (145). Insulin sensitivity then
 returns to prepregnancy levels over the
-following 1–2 weeks. For individuals tak-
-ing insulin, particular attention should be
+following 1–2 weeks. For individuals taking insulin, particular attention should be
 directed to hypoglycemia prevention in
 the setting of breastfeeding and erratic
-sleep and eating schedules (146). Indi-
-viduals with GDM usually do not require
+sleep and eating schedules (146). Individuals with GDM usually do not require
 diabetes medications in the postpartum
 period.
 Contraception
 A major barrier to effective preconception
-care is the fact that the majority of preg-
-nancies are unplanned. Planning pregnancy
-is critical in individuals with preexisting dia-
-betes to achieve the optimal glycemic goals
-necessary to prevent congenital malfor-
-mations and reduce the risk of other com-
-plications. Therefore, all individuals with
+care is the fact that the majority of pregnancies are unplanned. Planning pregnancy
+is critical in individuals with preexisting dia-betes to achieve the optimal glycemic goals
+necessary to prevent congenital malformations and reduce the risk of other complications. Therefore, all individuals with
 diabetes of childbearing potential should
 have family planning options reviewed at
-regular intervals to make sure that effec-
-tive contraception is implemented and
+regular intervals to make sure that effective contraception is implemented and
 maintained. This applies to individuals in
-the immediate postpartum period. Indi-
-viduals with diabetes have the same con-
-traception options and recommendations
+the immediate postpartum period. Individuals with diabetes have the same contraception options and recommendations
 as those without diabetes, although the
 existence of diabetes complications or
-other vascular disease may modify recom-
-mended options. Long-acting, reversible
+other vascular disease may modify recommended options. Long-acting, reversible
 contraception may be ideal for individuals
 with diabetes and childbearing potential.
-The risk of an unplanned pregnancy out-
-weighs the risk of any currently available
+The risk of an unplanned pregnancy outweighs the risk of any currently available
 contraception option.
 Lactation
 Considering the immediate nutritional
-and immunological beneﬁts of breast-
-feeding for the baby, all mothers, in-
-cluding those with diabetes, should be
+and immunological beneﬁts of breastfeeding for the baby, all mothers, including those with diabetes, should be
 supported in attempts to breastfeed. An
 analysis of 28 systematic reviews and
 meta-analyses of associations between
 breastfeeding and outcomes in children
 found that breastfeeding was associated
-with numerous health beneﬁts for chil-
-dren, such as reduced infant mortality
+with numerous health beneﬁts for children, such as reduced infant mortality
 due to infectious diseases at <6 months
-of age (OR 0.22–0.59 across studies), re-
-duced respiratory infections in children
+of age (OR 0.22–0.59 across studies), reduced respiratory infections in children
 aged <2 years, and reduced asthma or
 wheezing in children aged 5–18 years
 (OR 0.91, 0.85–0.98) (147). The same
-analysis found that breastfeeding was asso-
-ciated with improved maternal health out-
-comes, including reduced risks of breast
-cancer (OR 0.81 [95% CI 0.77–0.86]), ovar-
-ian cancer (OR 0.70 [95% CI 0.64–0.75]),
+analysis found that breastfeeding was associated with improved maternal health outcomes, including reduced risks of breast
+cancer (OR 0.81 [95% CI 0.77–0.86]), ovarian cancer (OR 0.70 [95% CI 0.64–0.75]),
 and type 2 diabetes (OR 0.68 [95% CI
 0.57–0.82]). Breastfeeding may also confer
 longer-term metabolic beneﬁts to both
-mother (148) and offspring (149). Breast-
-feeding reduces the risk of developing
+mother (148) and offspring (149). Breastfeeding reduces the risk of developing
 type 2 diabetes in mothers with previous
-GDM (148). It may improve the meta-
-bolic risk factors of offspring, but more
-studies are needed (150). However, lac-
-tation can increase the risk of overnight
+GDM (148). It may improve the metabolic risk factors of offspring, but more
+studies are needed (150). However, lactation can increase the risk of overnight
 hypoglycemia, and insulin dosing may
 need to be adjusted.
 Special Postpartum Considerations
@@ -1581,21 +1189,17 @@ undiagnosed prediabetes, type 2 diabetes,
 maturity-onset diabetes of the young, or
 even developing type 1 diabetes, individuals
 with GDM should be tested for persistent
-diabetes or prediabetes at 4–12 weeks post-
-partum with a fasting 75-g OGTTusing non-
-pregnancy criteria as outlined in Section 2,
+diabetes or prediabetes at 4–12 weeks postpartum with a fasting 75-g OGTTusing nonpregnancy criteria as outlined in Section 2,
 “Diagnosis and Classiﬁcation of Diabetes,”
 speciﬁcally Tables 2.1 and 2.2. The OGTT is
 recommended over A1C at 4–12 weeks
-postpartum, because A1C may be persis-
-tently impacted (lowered) by the increased
+postpartum, because A1C may be persistently impacted (lowered) by the increased
 diabetesjournals.org/care
 Management of Diabetes in Pregnancy
 S315
 ©AmericanDiabetesAssociation
 
-red blood cell turnover related to preg-
-nancy, by blood loss at delivery, or by the
+red blood cell turnover related to pregnancy, by blood loss at delivery, or by the
 preceding 3-month glucose proﬁle. The
 OGTT is more sensitive at detecting glucose
 intolerance, including both prediabetes and
@@ -1603,61 +1207,46 @@ diabetes, and has been examined as a
 screening tool for these conditions in the
 ﬁrst 12 weeks after delivery in individuals
 who had a recent pregnancy with GDM
-(151,152). In the absence of unequivocal hy-
-perglycemia, a positive screen for diabetes
+(151,152). In the absence of unequivocal hyperglycemia, a positive screen for diabetes
 requires two abnormal values. If both the
 fasting plasma glucose ($126 mg/dL
 [$7.0 mmol/L]) and 2-h plasma glucose
-($200 mg/dL [$11.1 mmol/L]) are abnor-
-mal in a single screening test, then the diag-
-nosis of diabetes is made. If only one
+($200 mg/dL [$11.1 mmol/L]) are abnormal in a single screening test, then the diagnosis of diabetes is made. If only one
 abnormal value in the OGTTmeets diabetes
 criteria,the test should be repeated to con-
 ﬁrm that the abnormality persists. OGTT
 testing immediately postpartum, while still
 hospitalized, has demonstrated improved
-engagement in testing but also variably re-
-duced sensitivity to the diagnosis of im-
-paired fasting glucose, impaired glucose
+engagement in testing but also variably reduced sensitivity to the diagnosis of impaired fasting glucose, impaired glucose
 tolerance, and type 2 diabetes (153,154).
 Individuals with a history of GDM
-should have ongoing screening for predia-
-betes or type 2 diabetes every 1–3 years,
+should have ongoing screening for prediabetes or type 2 diabetes every 1–3 years,
 even if results of the initial 75-g OGTT at
-4–12 weeks postpartum are normal. On-
-going evaluation may be performed with
-any recommended glycemic test (e.g., an-
-nual A1C, annual fasting plasma glucose,
+4–12 weeks postpartum are normal. Ongoing evaluation may be performed with
+any recommended glycemic test (e.g., annual A1C, annual fasting plasma glucose,
 or triennial 75-g OGTT using thresholds for
 nonpregnant individuals).
 Individuals with a history of GDM have
-an increased lifetime maternal risk for dia-
-betes estimated at 50–60% (155,156), and
+an increased lifetime maternal risk for dia-betes estimated at 50–60% (155,156), and
 those with GDM have a 10-fold increased
-risk of developing type 2 diabetes com-
-pared with those without GDM (155). Ab-
-solute risk of developing type 2 diabetes
+risk of developing type 2 diabetes compared with those without GDM (155). Absolute risk of developing type 2 diabetes
 after GDM increases linearly through a
 person’s lifetime, being 20% at 10 years,
 30% at 20 years, 40% at 30 years, 50% at
-40 years, and 60% at 50 years (156). Haz-
-ard ratios for incident diabetes were signif-
-icantly elevated for a history of GDM in a
+40 years, and 60% at 50 years (156). Hazard ratios for incident diabetes were significantly elevated for a history of GDM in a
 single pregnancy but were even higher for
 a history of two GDM pregnancies in a
 large retrospective cohort study (hazard
 ratios ranged from 4.35- to 15.8-fold based
 on number of pregnancies with GDM and
 in which pregnancy the individual had
-GDM (ﬁrst or second) (157). In the pro-
-spective Nurses’ Health Study II (NHS II),
+GDM (ﬁrst or second) (157). In the prospective Nurses’ Health Study II (NHS II),
 subsequent diabetes risk after a history of
 GDM was signiﬁcantly lower in those who
 followed healthy eating patterns (158).
 Adjusting for BMI moderately attenuated
 this association. Interpregnancy weight
-gain is associated with increased risk of ad-
-verse pregnancy outcomes (159) and
+gain is associated with increased risk of adverse pregnancy outcomes (159) and
 higher risk of GDM, while in people with
 BMI >25 kg/m2, weight loss is associated
 with lower risk of developing GDM in the
@@ -1666,22 +1255,16 @@ of type 2 diabetes is 18% higher per unit of
 BMI increase from prepregnancy BMI at
 follow-up, highlighting the importance of
 effective weight management after GDM
-(161). In addition, postdelivery lifestyle in-
-terventions are effective in reducing risk of
+(161). In addition, postdelivery lifestyle interventions are effective in reducing risk of
 type 2 diabetes (162).
-Both metformin and intensive life-
-style intervention prevent or delay pro-
-gression to diabetes in individuals with
+Both metformin and intensive life-style intervention prevent or delay progression to diabetes in individuals with
 prediabetes and a history of GDM. Only
 ﬁve to six individuals with prediabetes and
 a history of GDM need to be treated with
 either intervention to prevent one case of
-diabetes over 3 years (163). In these indi-
-viduals, lifestyle intervention and metfor-
-min reduced progression to diabetes by
+diabetes over 3 years (163). In these individuals, lifestyle intervention and metformin reduced progression to diabetes by
 35% and 40%, respectively, over 10 years
-compared with placebo (164). If the preg-
-nancy has motivated the adoption of
+compared with placebo (164). If the pregnancy has motivated the adoption of
 healthy nutrition, building on these gains
 to support weight loss is recommended
 in the postpartum period (see Section 3,
@@ -1694,10 +1277,8 @@ type 2 diabetes and obesity: a study of discordant
 sibships. Diabetes 2000;49:2208–2211
 2. Holmes VA, Young IS, Patterson CC, et al.;
 Diabetes and Pre-eclampsia Intervention Trial
-Study Group. Optimal glycemic control, pre-
-eclampsia, and gestational hypertension in women
-with type 1 diabetes in the diabetes and pre-
-eclampsia intervention trial. Diabetes Care 2011;
+Study Group. Optimal glycemic control, pre-eclampsia, and gestational hypertension in women
+with type 1 diabetes in the diabetes and pre-eclampsia intervention trial. Diabetes Care 2011;
 34:1683–1688
 3. Wahabi HA, Fayed A, Esmaeil S, et al. Systematic
 review and meta-analysis of the effectiveness of
@@ -1710,8 +1291,7 @@ READY-Girls preconception counseling program
 on intentions and behaviors for family planning
 in teens with diabetes. Diabetes Care 2013;36:
 3870–3874
-5. ACOG Committee Opinion No. 762: Pre-
-pregnancy Counseling. Obstet Gynecol 2019;133:
+5. ACOG Committee Opinion No. 762: Pre-pregnancy Counseling. Obstet Gynecol 2019;133:
 e78–e89
 6. Peterson C, Grosse SD, Li R, et al. Preventable
 health and cost burden of adverse birth outcomes
@@ -1723,9 +1303,7 @@ Brooks JL, Bryant AG. Contraceptive use among
 women with prediabetes and diabetes in a US
 national sample. J Midwifery Womens Health
 2019;64:36–45
-8. Morris JR, Tepper NK. Description and com-
-parison of postpartum use of effective contra-
-ception among women with and without diabetes.
+8. Morris JR, Tepper NK. Description and comparison of postpartum use of effective contraception among women with and without diabetes.
 Contraception 2019;100:474–479
 9. Goldstuck ND, Steyn PS. The intrauterine
 device in women with diabetes mellitus type I
@@ -1736,16 +1314,14 @@ reversible contraception-highly efﬁcacious, safe,
 and underutilized. JAMA 2018;320:397–398
 11. American College of Obstetricians and
 Gynecologists’ Committee on Practice Bulletins—
-Obstetrics. ACOG Practice Bulletin No. 201: Pre-
-gestational Diabetes Mellitus. Obstet Gynecol 2018;
+Obstetrics. ACOG Practice Bulletin No. 201: Pre-gestational Diabetes Mellitus. Obstet Gynecol 2018;
 132:e228–e248
 12. Guerin A, Nisenbaum R, Ray JG. Use of
 maternal GHb concentration to estimate the risk
 of congenital anomalies in the offspring of
 women with prepregnancy diabetes. Diabetes
 Care 2007;30:1920–1925
-13. Jensen DM, Korsholm L, Ovesen P, et al. Peri-
-conceptional A1C and risk of serious adverse
+13. Jensen DM, Korsholm L, Ovesen P, et al. Periconceptional A1C and risk of serious adverse
 pregnancy outcome in 933 women with type 1
 diabetes. Diabetes Care 2009;32:1046–1048
 14. Nielsen GL, Møller M, Sørensen HT. HbA1c
@@ -1769,23 +1345,19 @@ outcomes:
 a
 systematic
 review
-and meta-
-analysis. BMC Pregnancy Childbirth 2010;10:63
+and meta-analysis. BMC Pregnancy Childbirth 2010;10:63
 18. American Diabetes Association. Reproductive
 Health for Teen Girls with Diabetes. Accessed 25
 August 2024. Available from https://diabetes.org/
-health-wellness/sexual-health/reproductive-health-
-teen-girls-diabetes
-19. Phelan S, Jelalian E, Coustan D, et al. Ran-
-domized controlled trial of prepregnancy lifestyle
+health-wellness/sexual-health/reproductive-healthteen-girls-diabetes
+19. Phelan S, Jelalian E, Coustan D, et al. Randomized controlled trial of prepregnancy lifestyle
 intervention to reduce recurrence of gestational
 diabetes mellitus. Am J Obstet Gynecol 2023;229:
 158.e151–158.e114
 20. Barry MJ, Nicholson WK, Silverstein M,
 et al.; US Preventive Services Task Force. Folic
 acid supplementation to prevent neural tube
-defects: US Preventive Services Task Force re-
-afﬁrmation recommendation statement. JAMA 2023;
+defects: US Preventive Services Task Force reafﬁrmation recommendation statement. JAMA 2023;
 330:454–459
 21. Alexander EK, Pearce EN, Brent GA, et al. 2017
 Guidelines of the American Thyroid Association for
@@ -1814,8 +1386,7 @@ Diabetes Care 2019;42:381–392
 Follow-up Study Cooperative Research Group.
 Hyperglycemia and Adverse Pregnancy Outcome
 Follow-up Study (HAPO FUS): maternal gestational
-diabetes mellitus and childhood glucose meta-
-bolism. Diabetes Care 2019;42:372–380
+diabetes mellitus and childhood glucose metabolism. Diabetes Care 2019;42:372–380
 26. Obesity in pregnancy: ACOG Practice Bulletin,
 Number 230. Obstet Gynecol 2021;137:e128–
 e144
@@ -1838,12 +1409,10 @@ GD.
 Pregnancy
 outcome
 following
-exposure to angiotensin-converting enzyme in-
-hibitors or angiotensin receptor antagonists: a
+exposure to angiotensin-converting enzyme inhibitors or angiotensin receptor antagonists: a
 systematic review. Hypertension 2012;60:444–450
 31. Agarwala A, Dixon DL, Gianos E, et al.
-Dyslipidemia management in women of repro-
-ductive potential: an expert clinical consensus from
+Dyslipidemia management in women of reproductive potential: an expert clinical consensus from
 the national lipid association. J Clin Lipidol. 30 May
 2024 [Epub ahead of print].
 32. Widyaputri F, Rogers S, Lim L. Global estimates
@@ -1924,8 +1493,7 @@ type 1 diabetes. Diabetes Care 2015;38:34–42
 levels are signiﬁcantly lower in early and late
 pregnancy. Diabetes Care 2004;27:1200–1201
 46. Mosca A, Paleari R, Dalfra MG, et al.
-Reference intervals for hemoglobin A1c in pre-
-gnant women: data from an Italian multicenter
+Reference intervals for hemoglobin A1c in pregnant women: data from an Italian multicenter
 study. Clin Chem 2006;52:1138–1143
 47. Hummel M, Marienfeld S, Huppmann M,
 et al. Fetal growth is increased by maternal type 1
@@ -2032,8 +1600,7 @@ Dietary_Guidelines_for_Americans_2020-2025.pdf
 to Nutrient Requirements.The National Academies
 Press, 2006. Accessed 30 October 2024. Available
 from https://nap.nationalacademies.org/catalog/
-11537/dietary-reference-intakes-the-essential-
-guide-to-nutrient-requirements
+11537/dietary-reference-intakes-the-essentialguide-to-nutrient-requirements
 65. Hernandez
 TL,
 Mande A,
@@ -2049,8 +1616,7 @@ S317
 ©AmericanDiabetesAssociation
 
 gestational diabetes mellitus achieves glucose
-targets and lowers postprandial lipids: a ran-
-domized crossover study. Diabetes Care 2014;37:
+targets and lowers postprandial lipids: a randomized crossover study. Diabetes Care 2014;37:
 1254–1262
 67. Han S, Middleton P, Shepherd E, Van Ryswyk
 E, Crowther CA. Different types of dietary advice
@@ -2065,8 +1631,7 @@ outcomes. Diabetes Care 2014;37:3345–3355
 the Guidelines. Rasmussen KM, Yaktine AL, Eds.
 Washington, DC, 2009. Accessed 16 October 2024.
 Available from https://nap.nationalacademies.org/
-catalog/12584/weight-gain-during-pregnancy-
-reexamining-the-guidelines
+catalog/12584/weight-gain-during-pregnancyreexamining-the-guidelines
 70. Koivusalo SB, R€on€o K, Klemetti MM, et al.
 Gestational diabetes mellitus can be prevented
 by lifestyle intervention: the Finnish Gestational
@@ -2084,8 +1649,7 @@ gestational diabetes mellitus: an overview of
 Cochrane Reviews. Cochrane Database Syst Rev
 2020;6:Cd012394
 73. Mayo K, Melamed N, Vandenberghe H,
-Berger H. The impact of adoption of the inter-
-national association of diabetes in pregnancy study
+Berger H. The impact of adoption of the international association of diabetes in pregnancy study
 group criteria for the screening and diagnosis of
 gestational diabetes. Am J Obstet Gynecol 2015;
 212:e221–e224
@@ -2101,9 +1665,7 @@ edition.pdf
 JA,
 Gallardo-Bravo
 M,
-Rabanales-Sotos JA, Cobo-Cuenca AI, Carmona-
-Torres JM. Physical activity programs during pre-
-gnancy are effective for the control of gestational
+Rabanales-Sotos JA, Cobo-Cuenca AI, CarmonaTorres JM. Physical activity programs during pregnancy are effective for the control of gestational
 diabetes mellitus. Int J Environ Res Public Health
 2020;17:6151
 76. Xie W, Dai P, Qin Y, Wu M, Yang B, Yu X.
@@ -2147,8 +1709,7 @@ Insulin detemir does not cross the human placenta.
 Diabetes Care 2015;38:e20–e21
 84. O’Neill SM, Kenny LC, Khashan AS,West HM,
 Smyth RM, Kearney PM. Different insulin types
-and regimens for pregnant women with pre-
-existing diabetes. Cochrane Database Syst Rev
+and regimens for pregnant women with pre-existing diabetes. Cochrane Database Syst Rev
 2017;2:Cd011880
 85. Fishel Bartal M, Ward C, Blackwell SC, et al.
 Detemir vs neutral protamine Hagedorn insulin
@@ -2159,9 +1720,7 @@ Obstet Gynecol 2021;225:87 e81–e87
 et al.; EXPECT Study Group. Insulin degludec
 versus insulin detemir, both in combination with
 insulin aspart, in the treatment of pregnant
-women with type 1 diabetes (EXPECT): an open-
-label, multinational, randomised, controlled, non-
-inferiority trial. Lancet Diabetes Endocrinol 2023;
+women with type 1 diabetes (EXPECT): an open-label, multinational, randomised, controlled, non-inferiority trial. Lancet Diabetes Endocrinol 2023;
 11:86–95
 87. Pollex E, Moretti ME, Koren G, Feig DS. Safety
 of insulin glargine use in pregnancy: a systematic
@@ -2172,8 +1731,7 @@ Fetal growth in women managed with insulin
 pump therapy compared to conventional insulin.
 Eur J Obstet Gynecol Reprod Biol 2008;137:47–49
 89. Forlenza GP, Li Z, Buckingham BA, et al.
-Predictive low-glucose suspend reduces hypo-
-glycemia in adults, adolescents, and children with
+Predictive low-glucose suspend reduces hypoglycemia in adults, adolescents, and children with
 type 1 diabetes in an at-home randomized
 crossover study: results of the PROLOG trial.
 Diabetes Care 2018;41:2155–2161
@@ -2206,8 +1764,7 @@ subcutaneous
 insulin
 infusion
 vs
-intravenous insulin infusion among pregnant indi-
-viduals with type 1 diabetes mellitus: a randomized
+intravenous insulin infusion among pregnant individuals with type 1 diabetes mellitus: a randomized
 controlled trial. Am J Obstet Gynecol 2023;229:
 680.e681–680.e688
 96. Donovan LE, Feig DS, Lemieux P, et al. A
@@ -2226,8 +1783,7 @@ Moore MP; MiG Trial Investigators. Metformin
 versus insulin for the treatment of gestational
 diabetes. N Engl J Med 2008;358:2003–2015
 99. Gui J, Liu Q, Feng L. Metformin vs insulin in
-the management of gestational diabetes: a meta-
-analysis. PLoS One 2013;8:e64585
+the management of gestational diabetes: a meta-analysis. PLoS One 2013;8:e64585
 100. Song R, Chen L, Chen Y, et al. Comparison
 of glyburide and insulin in the management of
 gestational diabetes: a meta-analysis. PLoS One
@@ -2252,8 +1808,7 @@ metformin, and insulin for the treatment of
 gestational diabetes: a systematic review and
 meta-analysis. BMJ 2015;350:h102
 104. Tarry-Adkins JL, Aiken CE, Ozanne SE.
-Comparative impact of pharmacological treat-
-ments for gestational diabetes on neonatal
+Comparative impact of pharmacological treatments for gestational diabetes on neonatal
 anthropometry independent of maternal glycaemic
 control: a systematic review and meta-analysis.
 PLoS Med 2020;17:e1003126
@@ -2266,8 +1821,7 @@ Obstetrique
 et
 Gynecologie (GROG). Effect of glyburide vs
 subcutaneous insulin on perinatal complications
-among women with gestational diabetes: a ran-
-domized clinical trial. JAMA 2018;319:1773–1780
+among women with gestational diabetes: a randomized clinical trial. JAMA 2018;319:1773–1780
 106. Silva JC, Pacheco C, Bizato J, de Souza BV,
 Ribeiro TE, Bertini AM. Metformin compared with
 glyburide for the management of gestational
@@ -2279,8 +1833,7 @@ randomized controlled study. Diabetes Care 2017;
 40:332–337
 108. Jiang Y-F, Chen X-Y, Ding T, Wang X-F, Zhu
 Z-N, Su S-W. Comparative efﬁcacy and safety of
-OADs in management of GDM: network meta-
-analysis of randomized controlled trials. J Clin
+OADs in management of GDM: network meta-analysis of randomized controlled trials. J Clin
 Endocrinol Metab 2015;100:2071–2080
 109. Dunne F, Newman C, Alvarez-Iglesias A,
 et al. Early metformin in gestational diabetes: a
@@ -2308,9 +1861,7 @@ MOMPOD randomized clinical trial. JAMA 2023;
 330:2182–2190
 113. Vanky E, Stridsklev S, Heimstad R, et al.
 Metformin versus placebo from ﬁrst trimester to
-delivery in polycystic ovary syndrome: a ran-
-domized, controlled multicenter study. J Clin Endo-
-crinol Metab 2010;95:E448–E455
+delivery in polycystic ovary syndrome: a randomized, controlled multicenter study. J Clin Endocrinol Metab 2010;95:E448–E455
 114. Palomba
 S,
 Orio
@@ -2320,8 +1871,7 @@ A,
 et al.
 Prospective parallel randomized, double-blind,
 double-dummy controlled clinical trial comparing
-clomiphene citrate and metformin as the ﬁrst-
-line
+clomiphene citrate and metformin as the ﬁrst-line
 treatment
 for
 ovulation
@@ -2412,8 +1962,7 @@ pre-eclampsia at antenatal booking: systematic
 review of controlled studies. Bmj 2005;330:565
 129. Barry MJ, Nicholson WK, Silverstein M, et al.;
 US Preventive Services Task Force. Screening for
-hypertensive disorders of pregnancy: US Pre-
-ventive Services Task Force ﬁnal recommendation
+hypertensive disorders of pregnancy: US Preventive Services Task Force ﬁnal recommendation
 statement. JAMA 2023;330:1074–1082
 130. Henderson JT, Whitlock EP, O’Conner E,
 Senger CA, Thompson JH, Rowland MG. Low-Dose
@@ -2424,8 +1973,7 @@ MD, Agency for Healthcare Research and Quality,
 2014. Accessed 16 October 2024. Available from
 https://www.ncbi.nlm.nih.gov/books/NBK196392/
 131. Roberge S, Bujold E, Nicolaides KH. Aspirin
-for the prevention of preterm and term pre-
-eclampsia: systematic review and metaanalysis.
+for the prevention of preterm and term pre-eclampsia: systematic review and metaanalysis.
 Am J Obstet Gynecol 2018;218:287–293
 132. Rolnik DL, Wright D, Poon LC, et al. Aspirin
 versus placebo in pregnancies at high risk for
@@ -2437,8 +1985,7 @@ the prevention of preterm delivery in nulliparous
 women with a singleton pregnancy (ASPIRIN): a
 randomised, double-blind, placebo-controlled trial.
 Lancet 2020;395:285–293
-134. Werner EF, Hauspurg AK, Rouse DJ. A cost-
-beneﬁt analysis of low-dose aspirin prophylaxis
+134. Werner EF, Hauspurg AK, Rouse DJ. A cost-beneﬁt analysis of low-dose aspirin prophylaxis
 for the prevention of preeclampsia in the United
 States. Obstet Gynecol 2015;126:1242–1250
 135. Zen M, Haider R, Simmons D, et al. Aspirin
@@ -2449,14 +1996,11 @@ Aust N Z J Obstet Gynaecol 2022;62:12–21
 A,
 Pervanidou
 P,
-Kanaka-
-Gantenbein C. Aspirin for the prevention of pre-
-eclampsia and potential consequences for fetal brain
+KanakaGantenbein C. Aspirin for the prevention of pre-eclampsia and potential consequences for fetal brain
 development. JAMA Pediatr 2019;173:619–620
 137. Tita AT, Szychowski JM, Boggess K, et al.;
 Chronic Hypertension and Pregnancy (CHAP) Trial
-Consortium. Treatment for mild chronic hyper-
-tension during pregnancy. N Engl J Med 2022;
+Consortium. Treatment for mild chronic hypertension during pregnancy. N Engl J Med 2022;
 386:1781–1792
 138. American
 College
@@ -2468,9 +2012,7 @@ of the ﬁndings of the Chronic Hypertension and
 Pregnancy (CHAP) study. 2022. Accessed 31
 August 2024. Available from https://www.acog.
 org/clinical/clinical-guidance/practice-advisory/
-articles/2022/04/clinical-guidance-for-the-
-integration-of-the-ﬁndings-of-the-chronic-
-hypertension-and-pregnancy-chap-study
+articles/2022/04/clinical-guidance-for-theintegration-of-the-ﬁndings-of-the-chronichypertension-and-pregnancy-chap-study
 139. ACOG Practice Bulletin No. 203: Chronic
 Hypertension in Pregnancy. Obstet Gynecol 2019;
 133:e26–e50
@@ -2478,8 +2020,7 @@ Hypertension in Pregnancy. Obstet Gynecol 2019;
 Less-tight versus tight control of hypertension in
 pregnancy. N Engl J Med 2015;372:407–417
 141. Brown MA, Magee LA, Kenny LC, et al.;
-International Society for the Study of Hyper-
-tension in Pregnancy (ISSHP). Hypertensive disorders
+International Society for the Study of Hypertension in Pregnancy (ISSHP). Hypertensive disorders
 of pregnancy: ISSHP classiﬁcation, diagnosis, and
 management recommendations for international
 practice. Hypertension 2018;72:24–43
@@ -2488,9 +2029,7 @@ Angiotensin-converting enzyme inhibitors and
 the risk of congenital malformations. Obstet
 Gynecol 2017;129:174–184
 143. Garovic VD, Dechend R, Easterling T, et al.;
-American Heart Association Council on Hyper-
-tension; Council on the Kidney in Cardiovascu-
-lar Disease, Kidney in Heart Disease Science
+American Heart Association Council on Hypertension; Council on the Kidney in Cardiovascular Disease, Kidney in Heart Disease Science
 Committee; Council on Arteriosclerosis,Thrombosis
 and Vascular Biology; Council on Lifestyle and
 Cardiometabolic Health; Council on Peripheral
@@ -2509,8 +2048,7 @@ Duncan EL, McIntyre HD,
 Callaway L. Peripartum management of glycemia
 in women with type 1 diabetes. Diabetes Care
 2014;37:364–371
-146. Riviello C, Mello G, Jovanovic LG. Breast-
-feeding and the basal insulin requirement in type 1
+146. Riviello C, Mello G, Jovanovic LG. Breastfeeding and the basal insulin requirement in type 1
 diabetic women. Endocr Pract 2009;15:187–193
 147. Victora CG, Bahl R, Barros AJD, et al.;
 Lancet Breastfeeding Series Group. Breastfeeding
@@ -2542,24 +2080,20 @@ S319
 ©AmericanDiabetesAssociation
 
 152. Liu Z, Zhang Q, Liu L, Liu W. Risk factors
-associated with early postpartum glucose in-
-tolerance in women with a history of gestational
-diabetes mellitus: a systematic review and meta-
-analysis. Endocrine 2023;82:498–512
+associated with early postpartum glucose intolerance in women with a history of gestational
+diabetes mellitus: a systematic review and meta-analysis. Endocrine 2023;82:498–512
 153. Waters TP, Kim SY, Werner E, et al. Should
 women with gestational diabetes be screened at
 delivery hospitalization for type 2 diabetes? Am J
 Obstet Gynecol 2020;222:e71
-154. Werner EF, Has P, Rouse D, Clark MA. Two-
-day postpartum compared with 4- to 12-week
+154. Werner EF, Has P, Rouse D, Clark MA. Twoday postpartum compared with 4- to 12-week
 postpartum glucose tolerance testing for women
 with gestational diabetes. Am J Obstet Gynecol
 2020;223:e431–e437
 155. Vounzoulaki E, Khunti K, Abner SC, Tan BK,
 Davies MJ, Gillies CL. Progression to type 2
 diabetes in women with a known history of
-gestational diabetes: systematic review and meta-
-analysis. BMJ 2020;369:m1361
+gestational diabetes: systematic review and meta-analysis. BMJ 2020;369:m1361
 156. Li Z, Cheng Y, Wang D, et al. Incidence rate of
 type 2 diabetes mellitus after gestational diabetes
 mellitus: a systematic review and meta-analysis of
@@ -2580,8 +2114,7 @@ weight change and risk of adverse pregnancy
 outcomes: a population-based study. Lancet 2006;
 368:1164–1170
 160. Martınez-Hortelano JA, Cavero-Redondo I,
-Alvarez-Bueno C, Dıez-Fernandez A, Hernandez-
-Luengo M, Martınez-Vizcaıno V. Interpregnancy
+Alvarez-Bueno C, Dıez-Fernandez A, HernandezLuengo M, Martınez-Vizcaıno V. Interpregnancy
 weight change and gestational diabetes mellitus:
 a systematic review and meta-analysis. Obesity
 (Silver Spring) 2021;29:454–464
@@ -2592,8 +2125,7 @@ meta-analysis of 129 studies. Diabetes Res Clin
 Pract 2021;171:108625
 162. Li N, Yang Y, Cui D, et al. Effects of lifestyle
 intervention on long-term risk of diabetes in
-women with prior gestational diabetes: a sy-
-stematic review and meta-analysis of randomized
+women with prior gestational diabetes: a systematic review and meta-analysis of randomized
 controlled trials. Obes Rev 2021;22:e13122
 163. Ratner RE, Christophi CA, Metzger BE, et al.;
 Diabetes Prevention Program Research Group.

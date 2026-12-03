@@ -12,8 +12,7 @@ evaluate quality of care. Members of the ADA Professional Practice Committee, an
 interprofessional expert committee, are responsible for updating the Standards of
 Care annually, or more frequently as warranted. For a detailed description of ADA
 standards, statements, and reports, as well as the evidence-grading system for
-ADA’s clinical practice recommendations and a full list of Professional Practice Com-
-mittee members, please refer to Introduction and Methodology. Readers who wish
+ADA’s clinical practice recommendations and a full list of Professional Practice Committee members, please refer to Introduction and Methodology. Readers who wish
 to comment on the Standards of Care are invited to do so at professional.diabetes
 .org/SOC.
 PERSON-CENTERED COLLABORATIVE CARE
@@ -23,25 +22,18 @@ strength-based language and active listening; elicits individual preferences and
 beliefs; and assesses literacy, numeracy, and potential barriers to care should be
 used to optimize health outcomes and health-related quality of life. B
 4.2 People with diabetes can beneﬁt from a coordinated interprofessional
-team that may include but is not limited to diabetes care and education spe-
-cialists, primary care and subspecialty clinicians, nurses, registered dietitian
-nutritionists, exercise specialists, pharmacists, dentists, podiatrists, and behav-
-ioral health professionals. C
-A successful medical evaluation depends on beneﬁcial interactions and care coor-
-dination between the person with diabetes and the care team (1). The Chronic
+team that may include but is not limited to diabetes care and education specialists, primary care and subspecialty clinicians, nurses, registered dietitian
+nutritionists, exercise specialists, pharmacists, dentists, podiatrists, and behavioral health professionals. C
+A successful medical evaluation depends on beneﬁcial interactions and care coordination between the person with diabetes and the care team (1). The Chronic
 Care Model (2–4) (see Section 1, “Improving Care and Promoting Health in
 Populations”) is a person-centered approach to care that requires a close working
-relationship between the person with diabetes and clinicians involved in treat-
-ment planning. People with diabetes should receive health care from a coordi-
-nated interprofessional team that may include but is not limited to diabetes care
-and education specialists, primary care and subspecialty clinicians, nurses, regis-
-tered dietitian nutritionists, exercise specialists, pharmacists, dentists, podiatrists,
+relationship between the person with diabetes and clinicians involved in treatment planning. People with diabetes should receive health care from a coordinated interprofessional team that may include but is not limited to diabetes care
+and education specialists, primary care and subspecialty clinicians, nurses, registered dietitian nutritionists, exercise specialists, pharmacists, dentists, podiatrists,
 behavioral health professionals, and community partners such as community
 health workers and community paramedics. Individuals with diabetes and their
 care partners must assume an active role in their care. Based on the preferences
 and values of the person with diabetes, elicited by the care team, the person with
-diabetes, their family or support group, and the health care team together formu-
-late the management plan, which includes lifestyle management (see Section 5,
+diabetes, their family or support group, and the health care team together formulate the management plan, which includes lifestyle management (see Section 5,
 *A complete list of members of the American
 Diabetes Association Professional Practice Committee
 can be found at https://doi.org/10.2337/dc25-SINT.
@@ -49,8 +41,7 @@ Duality of interest information for each author is
 available at https://doi.org/10.2337/dc25-SDIS.
 Suggested citation: American Diabetes Association
 Professional Practice Committee. 4. Comprehensive
-medical evaluation and assessment of com-
-orbidities: Standards of Care in Diabetes—2025.
+medical evaluation and assessment of comorbidities: Standards of Care in Diabetes—2025.
 Diabetes Care 2025;48(Suppl. 1):S59–S85
 The BONE HEALTH subsection has received endorsement
 from the American Society for Bone and Mineral
@@ -76,76 +67,56 @@ appropriate.
 The goals of treatment for diabetes
 are to prevent or delay complications
 and optimize quality of life (Fig. 4.1).
-Treatment goals and plans should be co-
-created by the care team and people
+Treatment goals and plans should be cocreated by the care team and people
 with diabetes based on their individual
-preferences, values, and goals. This indi-
-vidualized management plan should take
+preferences, values, and goals. This individualized management plan should take
 into account the person’s age, cognitive
-abilities, school/work schedule and condi-
-tions, health beliefs, support systems, eating
+abilities, school/work schedule and conditions, health beliefs, support systems, eating
 patterns, physical activity, social situation, ﬁ-
 nancial concerns, cultural factors, literacy
-and numeracy (mathematical literacy), dia-
-betes history (duration, complications, and
+and numeracy (mathematical literacy), dia-betes history (duration, complications, and
 current use of medications), comorbidities,
 disabilities, health priorities, other medical
 conditions, preferences for care, access to
 health care services, and life expectancy.
-People living with diabetes should be en-
-gaged in conversation about these aspects
+People living with diabetes should be engaged in conversation about these aspects
 of their lives and diabetes management,
 with routine reassessment as necessary
 given their changing circumstances across
-the life span. Various strategies and techni-
-ques should be used to support the person’s
-self-management efforts, including pro-
-viding education on problem-solving and
+the life span. Various strategies and techniques should be used to support the person’s
+self-management efforts, including providing education on problem-solving and
 coping skills for all aspects of diabetes
 management.
-Communication by health care professio-
-nals with people with diabetes and their
+Communication by health care professionals with people with diabetes and their
 families should acknowledge that multiple
 factors impact glycemic management but
-also emphasize that collaboratively devel-
-oped treatment plans and a healthy lifestyle
+also emphasize that collaboratively developed treatment plans and a healthy lifestyle
 can signiﬁcantly improve disease outcomes
 and well-being (5–10). Thus, the goal of
-communication between health care pro-
-fessionals and people with diabetes is to es-
-tablish a collaborative relationship and to
-assess and address self-management bar-
-riers without blaming people with diabetes
+communication between health care professionals and people with diabetes is to establish a collaborative relationship and to
+assess and address self-management barriers without blaming people with diabetes
 for “noncompliance” or “nonadherence”
 when the outcomes of self-management
 are not optimal (11). The familiar terms
 noncompliance and nonadherence denote
 a passive, obedient role for a person with
 diabetes in “following doctor’s orders,”
-which is at odds with the active role peo-
-ple with diabetes take in the day-to-day
+which is at odds with the active role people with diabetes take in the day-to-day
 decision-making, planning, monitoring,
 evaluation, and problem-solving involved
 in diabetes self-management. Using a
-nonjudgmental approach that normal-
-izes periodic lapses in management may
+nonjudgmental approach that normalizes periodic lapses in management may
 help minimize the person’s resistance to
 reporting problems with self-management.
-Empathizing and using active listening tech-
-niques, such as open-ended questions, re-
+Empathizing and using active listening techniques, such as open-ended questions, re-
 ﬂective statements, and summarizing what
-the person said, can help facilitate commu-
-nication. Perceptions of people with diabe-
-tes about their own ability, or self-efﬁcacy,
+the person said, can help facilitate communication. Perceptions of people with diabetes about their own ability, or self-efﬁcacy,
 to self-manage diabetes constitute one
 important psychosocial factor related to
 improved diabetes self-management and
 treatment outcomes in diabetes (12–14)
-and should be a goal of ongoing assess-
-ment, education, and treatment planning.
-Language has a strong impact on per-
-ceptions and behavior. Empowering lan-
-guage can help to inform and motivate,
+and should be a goal of ongoing assessment, education, and treatment planning.
+Language has a strong impact on perceptions and behavior. Empowering language can help to inform and motivate,
 while
 shame
 and
@@ -216,34 +187,24 @@ Comprehensive Medical Evaluation and Assessment of Comorbidities
 Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
-discouraging.The American Diabetes Associ-
-ation (ADA) and the Association of Diabetes
-Care & Education Specialists (ADCES) (for-
-merly called the American Association of Di-
-abetes Educators) joint consensus report,
+discouraging.The American Diabetes Association (ADA) and the Association of Diabetes
+Care & Education Specialists (ADCES) (formerly called the American Association of Diabetes Educators) joint consensus report,
 “The Use of Language in Diabetes Care and
 Education,” provides the authors’ expert
 opinion regarding the use of language by
 health care professionals when speaking or
-writing about diabetes for people with di-
-abetes or for professional audiences (15).
+writing about diabetes for people with diabetes or for professional audiences (15).
 Although further research is needed to
-address the impact of language on diabe-
-tes outcomes, the report includes ﬁve
-key consensus recommendations for lan-
-guage use:
-• Use language that is neutral, non-
-judgmental, and based on facts, ac-
-tions, physiology, or biology.
+address the impact of language on diabetes outcomes, the report includes ﬁve
+key consensus recommendations for language use:
+• Use language that is neutral, nonjudgmental, and based on facts, actions, physiology, or biology.
 • Use language free from stigma.
 • Use language that is strength based,
 respectful, and inclusive and that
 imparts hope.
-• Use language that fosters collabora-
-tion between people with diabetes
+• Use language that fosters collaboration between people with diabetes
 and health care professionals.
-• Use language that is person cen-
-tered (e.g., “person with diabetes” is
+• Use language that is person centered (e.g., “person with diabetes” is
 preferred over “diabetic”).
 COMPREHENSIVE MEDICAL
 EVALUATION
@@ -253,13 +214,11 @@ should be performed at the initial visit
 and follow-up, as appropriate, to:
 • Conﬁrm the diagnosis and classify
 diabetes. A
-• Assess glycemic status and previ-
-ous treatment. A
+• Assess glycemic status and previous treatment. A
 • Evaluate for diabetes complications,
 potential comorbid conditions, and
 overall health status. A
-• Identify care partners and sup-
-port system. E
+• Identify care partners and support system. E
 • Assess social determinants of health
 and structural barriers to optimal
 health and health care. A
@@ -274,24 +233,16 @@ care. A
 4.4 Ongoing management should be
 guided by the assessment of overall
 health and functional status, diabetes
-complications, cardiovascular risk, hy-
-poglycemia risk, and shared decision-
-making to set therapeutic goals. B
+complications, cardiovascular risk, hypoglycemia risk, and shared decision-making to set therapeutic goals. B
 The comprehensive medical evaluation
-includes the initial and follow-up evalua-
-tions, which comprise assessment of
+includes the initial and follow-up evaluations, which comprise assessment of
 complications, psychosocial assessment,
-management of comorbid conditions, over-
-all health, functional and cognitive status,
-and engagement of the person with diabe-
-tes throughout the process. While a com-
-prehensive list is provided in Table 4.1, in
+management of comorbid conditions, overall health, functional and cognitive status,
+and engagement of the person with diabetes throughout the process. While a comprehensive list is provided in Table 4.1, in
 clinical practice the health care professional
 may need to prioritize the components of
 the medical evaluation given the available
-resources and time. Engaging other mem-
-bers of the health care team can also sup-
-port comprehensive diabetes care.The goal
+resources and time. Engaging other members of the health care team can also support comprehensive diabetes care.The goal
 of these recommendations is to provide
 the health care team information so it can
 optimally support people with diabetes and
@@ -308,8 +259,7 @@ routine immunizations.The assessment of
 sleep pattern and duration should also be
 considered, as this may affect glycemic
 management. Interval follow-up visits
-should occur at least every 3–6 months in-
-dividualized to the person and then at
+should occur at least every 3–6 months individualized to the person and then at
 least annually.
 Lifestyle management and behavioral
 health care are cornerstones of diabetes
@@ -318,19 +268,13 @@ be referred for diabetes self-management
 education and support, medical nutrition
 therapy, and assessment of behavioral
 health concerns as appropriate. People
-with diabetes should receive recom-
-mended preventive care services (e.g., im-
-munizations and age- and sex-appropriate
+with diabetes should receive recommended preventive care services (e.g., immunizations and age- and sex-appropriate
 cancer screening); smoking cessation
-counseling; and ophthalmological, den-
-tal, podiatric, and other referrals, as
+counseling; and ophthalmological, dental, podiatric, and other referrals, as
 needed.
 The assessment of risk of acute and
-chronic diabetes complications and treat-
-ment planning are key components of ini-
-tial and follow-up visits (Table 4.2). The
-risk of atherosclerotic cardiovascular dis-
-ease and heart failure (see Section 10,
+chronic diabetes complications and treatment planning are key components of initial and follow-up visits (Table 4.2). The
+risk of atherosclerotic cardiovascular disease and heart failure (see Section 10,
 “Cardiovascular
 Disease
 and
@@ -339,23 +283,16 @@ Management”), chronic kidney disease
 (CKD) staging (see Section 11, “Chronic
 Kidney Disease and Risk Management”),
 presence of retinopathy and neuropathy
-(see Section 12, “Retinopathy, Neuro-
-pathy, and Foot Care”), and risk of treat-
-ment-associated hypoglycemia should be
+(see Section 12, “Retinopathy, Neuropathy, and Foot Care”), and risk of treatment-associated hypoglycemia should be
 used to individualize goals for glycemia (see
-Section 6, “Glycemic Goals and Hypo-
-glycemia”), blood pressure, and lipids and
-to select speciﬁc glucose-lowering medica-
-tion(s) (see Section 9, “Pharmacologic
+Section 6, “Glycemic Goals and Hypoglycemia”), blood pressure, and lipids and
+to select speciﬁc glucose-lowering medication(s) (see Section 9, “Pharmacologic
 Approaches to Glycemic Treatment”),
-antihypertension medications, and lipid-
-lowering treatment intensity.
+antihypertension medications, and lipid-lowering treatment intensity.
 Additional referrals should be arranged
 as necessary (Table 4.2). Clinicians should
-ensure that people with diabetes are ap-
-propriately screened for complications,
-comorbidities, and treatment burden. Dis-
-cussing and implementing an approach to
+ensure that people with diabetes are appropriately screened for complications,
+comorbidities, and treatment burden. Discussing and implementing an approach to
 glycemic management with the person is
 a part, not the sole goal, of the clinical
 encounter.
@@ -366,11 +303,8 @@ vaccinations for children and adults
 with diabetes as indicated by age
 (see Table 4.3). A
 Children and adults with diabetes should
-receive vaccinations according to age-
-appropriate recommendations (16,17).
-The Centers for Disease Control and Pre-
-vention (CDC) provides vaccination sched-
-ules speciﬁcally for children, adolescents,
+receive vaccinations according to age-appropriate recommendations (16,17).
+The Centers for Disease Control and Prevention (CDC) provides vaccination schedules speciﬁcally for children, adolescents,
 and adults with diabetes (cdc.gov/
 vaccines/). The CDC Advisory Committee
 on Immunization Practices (ACIP) makes
@@ -378,72 +312,58 @@ recommendations based on its own review
 and rating of the evidence, provided in
 Table 4.3 for selected vaccinations. The
 ACIP evidence review has evolved over
-time with the adoption of Grading of Rec-
-ommendations Assessment, Development,
+time with the adoption of Grading of Recommendations Assessment, Development,
 and Evaluation (GRADE) in 2010 and then
 the Evidence to Decision or Evidence to
 Recommendation frameworks in 2020 (18).
 Here, we discuss the particular importance
 of speciﬁc vaccines.
 COVID-19
-People with underlying medical condi-
-tions, including diabetes, are more likely
+People with underlying medical conditions, including diabetes, are more likely
 to become severely ill with coronavirus
 diabetesjournals.org/care
 Comprehensive Medical Evaluation and Assessment of Comorbidities
 S61
 ©AmericanDiabetesAssociation
 
-disease 2019 (COVID-19). COVID-19 vac-
-cination using an appropriate number
-of doses of updated vaccines is recom-
-mended for everyone aged 6 months
+disease 2019 (COVID-19). COVID-19 vaccination using an appropriate number
+of doses of updated vaccines is recommended for everyone aged 6 months
 and older in the U.S. (18).
 Hepatitis B
 Compared with the general population,
 people with type 1 or type 2 diabetes
 have higher rates of hepatitis. Because of
 the higher likelihood of transmission of
-the disease, hepatitis B vaccine is recom-
-mended for adults with diabetes aged
+the disease, hepatitis B vaccine is recommended for adults with diabetes aged
 <60 years. For adults aged $60 years,
 hepatitis B vaccine may be administered
 at the discretion of the treating clinician
-based on the person’s likelihood of ac-
-quiring hepatitis B infection (19).
+based on the person’s likelihood of acquiring hepatitis B infection (19).
 Influenza
-Inﬂuenza is a common, preventable infec-
-tious disease associated with high mortality
+Inﬂuenza is a common, preventable infectious disease associated with high mortality
 and morbidity in vulnerable populations,
 including youth, older adults, and people
 with chronic diseases. Inﬂuenza vaccination
 in people with diabetes has been found to
-signiﬁcantly reduce inﬂuenza and diabetes-
-related hospital admissions (20). In people
+signiﬁcantly reduce inﬂuenza and diabetes-related hospital admissions (20). In people
 with diabetes, the inﬂuenza vaccine has
 been associated with lower risk of all-cause
-mortality, cardiovascular mortality, and car-
-diovascular events (21). Given the beneﬁts
-of the annual inﬂuenza vaccination, it is rec-
-ommended for all individuals $6 months
+mortality, cardiovascular mortality, and car-diovascular events (21). Given the beneﬁts
+of the annual inﬂuenza vaccination, it is recommended for all individuals $6 months
 of age who do not have a contraindication.
 The live attenuated inﬂuenza vaccine, which
 is delivered by nasal spray, is an option for
 people who are 2–49 years of age and are
-not pregnant, but people with chronic con-
-ditions such as diabetes are cautioned
+not pregnant, but people with chronic conditions such as diabetes are cautioned
 against taking the live attenuated inﬂuenza
 vaccine and are instead recommended to
-receive the inactive or recombinant inﬂu-
-enza vaccination. As of the 2024–2025 sea-
-son, all inﬂuenza vaccines offered in the
+receive the inactive or recombinant inﬂuenza vaccination. As of the 2024–2025 season, all inﬂuenza vaccines offered in the
 U.S. are trivalent (22).
 Pneumococcal Pneumonia
 Like inﬂuenza, pneumococcal pneumonia
 is a common, preventable disease. People
 with diabetes are at increased risk for
-pneumococcal infection and have been re-
-ported to have a high risk of hospitalization
+pneumococcal infection and have been reported to have a high risk of hospitalization
 and death, with a mortality rate as high as
 50% (23). All people with diabetes should
 receive one of the CDC-recommended
@@ -467,8 +387,7 @@ response
 past hospitalizations
 
 Family history
- Family history of diabetes in a ﬁrst-
-degree relative
+ Family history of diabetes in a ﬁrstdegree relative
 
  Family history of autoimmune disorders
 
@@ -587,8 +506,7 @@ including older adults. People with chronic
 conditions such as diabetes have a higher
 risk of severe illness. The U.S. Food and
 Drug Administration (FDA) approved the
-ﬁrst vaccines for prevention of RSV-associ-
-ated lower respiratory tract disease in
+ﬁrst vaccines for prevention of RSV-associated lower respiratory tract disease in
 adults aged $60 years. On 26 June 2024,
 ACIP voted to recommend that all adults
 aged $75 years and adults aged 60–74
@@ -596,45 +514,31 @@ years who are at increased risk for severe
 RSV should receive a single dose of RSV
 vaccine (25).
 ASSESSMENT OF COMORBIDITIES
-Besides assessing diabetes-related compli-
-cations, clinicians and people with diabetes
-need to be aware of common comorbid-
-ities that affect people with diabetes and
+Besides assessing diabetes-related complications, clinicians and people with diabetes
+need to be aware of common comorbidities that affect people with diabetes and
 that may complicate management (26–28).
 Diabetes comorbidities are conditions that
 affect people with diabetes more often
-than age-matched people without diabe-
-tes. This section discusses many of the
+than age-matched people without diabetes. This section discusses many of the
 common comorbidities observed in people
-with diabetes but is not necessarily inclu-
-sive of all the conditions that have been
+with diabetes but is not necessarily inclusive of all the conditions that have been
 reported.
 Autoimmune Diseases
 Recommendations
-4.6 Screen people with type 1 diabe-
-tes for autoimmune thyroid disease
+4.6 Screen people with type 1 diabetes for autoimmune thyroid disease
 soon after diagnosis and thereafter
-at repeated intervals if clinically indi-
-cated. B
+at repeated intervals if clinically indicated. B
 4.7 Adults with type 1 diabetes should
 be screened for celiac disease in the
 presence of gastrointestinal symptoms,
-signs, laboratory manifestations, or clin-
-ical suspicion suggestive of celiac dis-
-ease. B
-People with type 1 diabetes are at in-
-creased risk for other autoimmune dis-
-eases, with thyroid disease, celiac disease,
+signs, laboratory manifestations, or clinical suspicion suggestive of celiac disease. B
+People with type 1 diabetes are at increased risk for other autoimmune diseases, with thyroid disease, celiac disease,
 and pernicious anemia (vitamin B12 deﬁ-
 ciency) being among the most common
-(29). Other autoimmune conditions asso-
-ciated with type 1 diabetes include auto-
-immune liver disease, primary adrenal
+(29). Other autoimmune conditions associated with type 1 diabetes include auto-immune liver disease, primary adrenal
 insufﬁciency (Addison disease), vitiligo,
-collagen vascular diseases, and myasthe-
-nia gravis (30–33). Type 1 diabetes may
-also occur with other autoimmune dis-
-eases in the context of speciﬁc genetic
+collagen vascular diseases, and myasthenia gravis (30–33). Type 1 diabetes may
+also occur with other autoimmune diseases in the context of speciﬁc genetic
 Table 4.1—Continued
 Visit
 Initial
@@ -662,8 +566,7 @@ homelessness, transportation access,
 
  Assess daily routine and environment,
 including school or work schedules and
-ability to engage in diabetes self-
-management
+ability to engage in diabetes self-management
 
 
 
@@ -764,10 +667,8 @@ Comprehensive Medical Evaluation and Assessment of Comorbidities
 S63
 ©AmericanDiabetesAssociation
 
-disorders such as polyglandular autoim-
-mune syndromes (34). Given the high
-prevalence, nonspeciﬁc symptoms, and in-
-sidious onset of primary hypothyroidism,
+disorders such as polyglandular autoimmune syndromes (34). Given the high
+prevalence, nonspeciﬁc symptoms, and insidious onset of primary hypothyroidism,
 routine screening for thyroid dysfunction
 is recommended for all people with type 1
 diabetes.
@@ -775,30 +676,25 @@ Screening
 for
 celiac
 disease
-should be considered in adults with dia-
-betes with suggestive symptoms (e.g.,
+should be considered in adults with dia-betes with suggestive symptoms (e.g.,
 diarrhea, malabsorption, and abdominal
 pain) or signs (e.g., osteoporosis, vitamin
 deﬁciencies, and iron deﬁciency anemia)
-(35,36). Measurement of vitamin B12 lev-
-els should be considered for people with
-type 1 diabetes and peripheral neuropa-
-thy or unexplained anemia.
+(35,36). Measurement of vitamin B12 levels should be considered for people with
+type 1 diabetes and peripheral neuropathy or unexplained anemia.
 Bone Health
 Recommendations
 4.8 Assess fracture risk in older adults
 with diabetes as a part of routine care
 in diabetes clinical practice, according
 to risk factors and comorbidities. A
-4.9 Monitor bone mineral density us-
-ing dual-energy X-ray absorptiometry
+4.9 Monitor bone mineral density using dual-energy X-ray absorptiometry
 in older adults with diabetes (aged
 $65 years) and younger individuals
 with diabetes and multiple risk factors
 every 2–3 years (Table 4.4). A
 4.10 Consider the potential adverse
-impact on skeletal health when se-
-lecting pharmacological options to
+impact on skeletal health when selecting pharmacological options to
 lower glucose levels in people with
 diabetes. Avoiding medications with
 a known association with higher
@@ -816,28 +712,21 @@ low risk for hypoglycemia to avoid
 falls. B
 4.12 Advise people with diabetes
 on their intake of calcium (1,000–
-1,200 mg/day) and vitamin D to en-
-sure it meets the recommended
+1,200 mg/day) and vitamin D to ensure it meets the recommended
 daily allowance for those at risk for
 fracture, either through their diet or
 supplemental means. B
 4.13 Antiresorptive medications and
-osteoanabolic agents should be recom-
-mended for older adults with diabetes
-who are at higher risk of fracture, in-
-cluding those with low bone mineral
+osteoanabolic agents should be recommended for older adults with diabetes
+who are at higher risk of fracture, including those with low bone mineral
 density with a T-score #2.0, history
-of fragility fracture, or elevated Frac-
-ture Risk Assessment Tool score ($3%
-for hip fracture or $20% for major os-
-teoporotic fracture). B
+of fragility fracture, or elevated Fracture Risk Assessment Tool score ($3%
+for hip fracture or $20% for major osteoporotic fracture). B
 Determination of fracture risk traditionally
-has relied on measurements of bone min-
-eral density (BMD) and the World Health
+has relied on measurements of bone mineral density (BMD) and the World Health
 Organization–deﬁned T-score of #–2.5 SD.
 However, it is now established that the
-consideration of other risk factors im-
-proves the categorization of fracture risk
+consideration of other risk factors improves the categorization of fracture risk
 (Table 4.4). There are factors beyond
 BMD that contribute to bone strength in
 people with diabetes.
@@ -847,48 +736,36 @@ is diagnostic for osteoporosis independent
 of BMD and is one of the strongest risk
 factors for subsequent fractures, especially
 in the ﬁrst 1–2 years after a fracture
-(37,38). Osteoporotic hip fractures are as-
-sociated with signiﬁcant morbidity, mortal-
-ity, and societal costs (39). It is estimated
+(37,38). Osteoporotic hip fractures are associated with signiﬁcant morbidity, mortality, and societal costs (39). It is estimated
 that 20% of individuals do not survive to 1
 year after hip fracture, while 60% do not
 regain their prior functionality, living with
 permanent disability (40).
 Hip fractures in people with diabetes
-are associated with higher risk of mor-
-tality (28% in women and 57% in men),
+are associated with higher risk of mortality (28% in women and 57% in men),
 longer recovery, and delayed healing
 (41) compared with individuals without
 diabetes.
 Epidemiology and Risk Factors
 Age-speciﬁc fracture risk is signiﬁcantly
 increased in people with type 1 or type 2
-diabetes in both sexes, with a 34% in-
-crease in fracture risk compared with
+diabetes in both sexes, with a 34% increase in fracture risk compared with
 those without diabetes (42).
 Type 1 Diabetes. Fracture risk in people
 with type 1 diabetes is increased by 4.35
-times for hip fractures, 1.83 times for up-
-per limb fractures, and 1.97 times for an-
-kle fractures (43). Fractures occur even
+times for hip fractures, 1.83 times for upper limb fractures, and 1.97 times for ankle fractures (43). Fractures occur even
 at young ages, 10–15 years earlier than
 they do in people without diabetes, and
 are less frequent at the vertebral level.
 Type 1 diabetes is often associated with
-low bone mass, although BMD underes-
-timates the high risk of fracture observed
+low bone mass, although BMD underestimates the high risk of fracture observed
 in young individuals (43). Risk of fracture is
 increased in people with type 1 diabetes
-withmicrovascularcomplicationsorneurop-
-athy (41). Moreover, average A1C >7.9%
-(risk ratio [RR] 3.57 [CI 1.08–11.78]), dura-
-tion of diabetes >26 years (RR 7.6 [CI
+withmicrovascularcomplicationsorneuropathy (41). Moreover, average A1C >7.9%
+(risk ratio [RR] 3.57 [CI 1.08–11.78]), duration of diabetes >26 years (RR 7.6 [CI
 1.67–34.6]), and family history of fractures
-(RR 2.64 [CI 1.15–6.09]) have been inde-
-pendently associated with high risk of non-
-vertebral fractures (44).
-Type 2 Diabetes. In people with type 2 di-
-abetes, even with normal or higher BMD,
+(RR 2.64 [CI 1.15–6.09]) have been independently associated with high risk of nonvertebral fractures (44).
+Type 2 Diabetes. In people with type 2 diabetes, even with normal or higher BMD,
 hip fracture risk is increased by 1.79
 times, and risk throughout life is 40–70%
 Table 4.1—Continued
@@ -913,15 +790,11 @@ appropriate people with diabetes
 
 
 ABI, ankle brachial index; ARBs, angiotensin receptor blockers; CBC, complete blood count;
-CGM, continuous glucose monitor; FIB-4: ﬁbrosis-4 index; MASLD, metabolic-associated stea-
-totic liver disease; MDI, multiple daily injections; OSA, obstructive sleep apnea; PAD, periph-
-eral arterial disease. *Should be performed at every visit in people with diabetes with
+CGM, continuous glucose monitor; FIB-4: ﬁbrosis-4 index; MASLD, metabolic-associated steatotic liver disease; MDI, multiple daily injections; OSA, obstructive sleep apnea; PAD, peripheral arterial disease. *Should be performed at every visit in people with diabetes with
 sensory loss, previous foot ulcers, or amputations. †At 65 years of age or older. ‡May also
-need to be checked after initiation or dose changes of medications that affect these labora-
-tory values (i.e., diabetes medications, blood pressure medications, cholesterol medications,
+need to be checked after initiation or dose changes of medications that affect these laboratory values (i.e., diabetes medications, blood pressure medications, cholesterol medications,
 or thyroid medications). ^In people without dyslipidemia and not on cholesterol-lowering
-therapy, testing may be less frequent. §May be needed more frequently in people with dia-
-betes with known chronic kidney disease or with changes in medications that affect kidney
+therapy, testing may be less frequent. §May be needed more frequently in people with dia-betes with known chronic kidney disease or with changes in medications that affect kidney
 function and serum potassium (see Table 11.2). jjIn people with presence of gastrointestinal
 symptoms, signs, laboratory manifestations, or clinical suspicion suggestive of celiac disease.
 S64
@@ -930,38 +803,26 @@ Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
 higher than in it is in individuals without
-diabetes (42,45–47). According to a meta-
-analysis that included 15 studies, people
-with type 2 diabetes had a 35% higher in-
-cidence of vertebral fractures, causing in-
-creased risk of mortality (HR 2.11 [95% CI
-1.72–2.59]) (48). Fracture risk is also in-
-creased in the upper limbs and ankle.
+diabetes (42,45–47). According to a meta-analysis that included 15 studies, people
+with type 2 diabetes had a 35% higher incidence of vertebral fractures, causing increased risk of mortality (HR 2.11 [95% CI
+1.72–2.59]) (48). Fracture risk is also increased in the upper limbs and ankle.
 However, bone loss is accelerated, and
 low BMD remains an independent risk
 factor for fractures (49,50).
-Glycemic management signiﬁcantly im-
-pacts fracture risk in people with diabetes.
+Glycemic management signiﬁcantly impacts fracture risk in people with diabetes.
 A meta-analysis revealed an 8% increased
 fracture risk per 1% rise in A1C level (RR
-1.08 [95% CI 1.03–1.14]) (51). Poor glyce-
-mic management (A1C >9%) over 2 years
-in individuals with type 2 diabetes corre-
-lated with a 29% heightened fracture risk
+1.08 [95% CI 1.03–1.14]) (51). Poor glycemic management (A1C >9%) over 2 years
+in individuals with type 2 diabetes correlated with a 29% heightened fracture risk
 (52). Notably, this risk was higher among
 White individuals than in other racial
 groups. Hypoglycemia also escalated the
 risk of fractures at the hip and other
 skeletal sites (RR 1.52 [95% CI 1.23–1.88])
-(51). A Japanese study echoed these ﬁnd-
-ings, showing a fracture risk increase (haz-
-ard ratio [HR] 2.24 [95% CI 1.56–3.21])
+(51). A Japanese study echoed these ﬁndings, showing a fracture risk increase (hazard ratio [HR] 2.24 [95% CI 1.56–3.21])
 with severe hypoglycemia episodes (53).
-Longer disease duration further ele-
-vates fracture risk (54); data indicate indi-
-viduals who have had type 2 diabetes for
->10 years face signiﬁcantly higher frac-
-ture risks, which are largely attributed to
+Longer disease duration further elevates fracture risk (54); data indicate individuals who have had type 2 diabetes for
+>10 years face signiﬁcantly higher fracture risks, which are largely attributed to
 ensuing microvascular and macrovascular
 damage affecting the skeleton. Additionally,
 high fracture risk is seen in people with
@@ -989,42 +850,32 @@ diabetes on insulin (RR 1.49 [95% CI
 heightened fracture risk (61).
 Screening
 Most evidence on screening in individuals
-at risk for fracture is available from peo-
-ple with type 2 diabetes; fracture risk
+at risk for fracture is available from people with type 2 diabetes; fracture risk
 prediction using BMD in type 1 diabetes
 has not been extensively studied. Health
 care professionals should assess fracture
-history and risk factors in people with di-
-abetes and recommend measurement of
-BMD if appropriate according to the indi-
-vidual’s age and sex.
-Type 2 Diabetes. People with type 2 diabe-
-tes have 5–10% higher BMD than people
+history and risk factors in people with diabetes and recommend measurement of
+BMD if appropriate according to the individual’s age and sex.
+Type 2 Diabetes. People with type 2 diabetes have 5–10% higher BMD than people
 without diabetes, although they present
 with lower bone strength, impaired bone
 microarchitecture, and accelerated bone
 loss (49,62–64). A T-score adjustment of
-0.5 has been proposed to improve frac-
-ture prediction by dual-energy X-ray ab-
-sorptiometry (DXA). For example, a T-score
+0.5 has been proposed to improve fracture prediction by dual-energy X-ray absorptiometry (DXA). For example, a T-score
 #–2.0 should be interpreted as equivalent
 to –2.5 in a person without diabetes (50).
 Notably, the Fracture Risk Assessment Tool
 (FRAX), although useful, does not factor in
-type 2 diabetes; an inclusion of the condi-
-tion is estimated to mirror the effect of ei-
-ther a 10-year age increase or a 0.5 SD
+type 2 diabetes; an inclusion of the condition is estimated to mirror the effect of either a 10-year age increase or a 0.5 SD
 reduction in BMD T-score (65). Fracture
-risk was higher in large observational stud-
-ies in participants with diabetes compared
+risk was higher in large observational studies in participants with diabetes compared
 with those without diabetes for a given
 T-score and age or for a given FRAX score
 (50). One method to potentially improve
 fracture risk prediction for people with
 type 2 diabetes involves using the FRAX
 “rheumatoid arthritis” input as a proxy for
-diabetes risk (66,67). Additionally, perfor-
-mance of FRAX can be improved by using
+diabetes risk (66,67). Additionally, performance of FRAX can be improved by using
 1) trabecular bone score adjustment, 2)
 lowering femoral neck T-score input by
 0.5 SD, or 3) increasing the age by 10
@@ -1066,8 +917,7 @@ Referrals for initial care management
  Rehabilitation medicine or another relevant health care professional for physical and
 cognitive disability evaluation, if indicated
  Other appropriate health care professionals
-Assessment and treatment planning are essential components of initial and all follow-up vis-
-its. ASCVD, atherosclerotic cardiovascular disease; MASH, metabolic dysfunction–associated
+Assessment and treatment planning are essential components of initial and all follow-up visits. ASCVD, atherosclerotic cardiovascular disease; MASH, metabolic dysfunction–associated
 steatohepatitis; MASLD, metabolic dysfunction–associated steatotic liver disease.
 diabetesjournals.org/care
 Comprehensive Medical Evaluation and Assessment of Comorbidities
@@ -1228,27 +1078,19 @@ such as insulin use or diabetes duration
 >10 years (Table 4.4). Reassessment is
 recommended every 2–3 years (65),
 depending on the screening evaluation
-and the presence of additional risk fac-
-tors, although the evidence on how fre-
-quently DXA should be repeated is less
-robust. According to the European Asso-
-ciation for the Study of Obesity (EASO),
+and the presence of additional risk factors, although the evidence on how frequently DXA should be repeated is less
+robust. According to the European Association for the Study of Obesity (EASO),
 DXA should be performed every 2 years
 in subjects undergoing bariatric-metabolic
 surgery.
-DXA-assisted vertebral fracture assess-
-ment is a convenient and low-cost method
-to assess vertebral fractures, although tradi-
-tional lateral thoracic/lumbar spine X-ray is
+DXA-assisted vertebral fracture assessment is a convenient and low-cost method
+to assess vertebral fractures, although traditional lateral thoracic/lumbar spine X-ray is
 still considered the gold standard (68). MRI
 or computed tomography imaging studies
 performed for other purposes should be
-analyzed for presence of vertebral frac-
-tures as well as chest X-rays in hospital-
-ized individuals. Bone turnover markers
+analyzed for presence of vertebral fractures as well as chest X-rays in hospitalized individuals. Bone turnover markers
 are commonly used in clinical practice to
-monitor bone formation and bone re-
-sorption, although they are suppressed
+monitor bone formation and bone resorption, although they are suppressed
 in people with diabetes and have not
 been shown to predict fracture risk (69).
 Type 1 Diabetes. Because hip fracture
@@ -1257,8 +1099,7 @@ after the age of 50, clinicians may consider
 assessing BMD after the 5th decade of
 life (43). In people with type 1 diabetes,
 BMD underestimates fracture risk, but
-studies do not address the extent of un-
-derestimation of fracture risk.
+studies do not address the extent of underestimation of fracture risk.
 According to the International Society
 for Pediatric and Adolescent Diabetes
 (ISPAD), regular assessment of bone health
@@ -1268,14 +1109,10 @@ recommended, but it may be considered in
 association with celiac disease (70).
 Management
 Appropriate glycemic management and
-minimizing hypoglycemic episodes are cru-
-cial for bone health in people with diabe-
-tes. Individuals with prolonged disease,
-microvascular and macrovascular complica-
-tions, or frequent hypoglycemic episodes
+minimizing hypoglycemic episodes are crucial for bone health in people with diabetes. Individuals with prolonged disease,
+microvascular and macrovascular complications, or frequent hypoglycemic episodes
 face higher fracture risks and fall risks due
-to factors like poor vision, neuropathy, sar-
-copenia, and impaired gait. Health care
+to factors like poor vision, neuropathy, sarcopenia, and impaired gait. Health care
 professionals should advocate moderate
 physical activity to enhance muscle health,
 gait coordination, and balance as part of
@@ -1295,23 +1132,18 @@ stop smoking, and have regular physical
 activity (73–75).
 Intake of calcium should reﬂect the
 age-speciﬁc recommendations for the
-general population and should be ob-
-tained through diet and/or oral supple-
-ments (76).
-The optimal level of 25-hydroxyvita-
-min D is a matter of controversy (77),
+general population and should be obtained through diet and/or oral supplements (76).
+The optimal level of 25-hydroxyvitamin D is a matter of controversy (77),
 although serum levels 20–30 ng/mL are
 generally thought to be sufﬁcient (78).
 The safe upper limit is also a matter of
-debate, and there is substantial disagree-
-ment over whether to treat to a speciﬁed
+debate, and there is substantial disagreement over whether to treat to a speciﬁed
 serum level. In the U.S., the recommended
 daily allowance of vitamin D is 600 IU for
 people aged 51–70 years and 800 IU for
 people aged >70 years (78). In clinical
 practice, this dose of supplement may not
-be sufﬁcient to reach recommended se-
-rum levels of vitamin D, particularly in
+be sufﬁcient to reach recommended serum levels of vitamin D, particularly in
 those at risk for vitamin D deﬁciency, and
 therefore supplementation should be
 individualized.
@@ -1333,13 +1165,9 @@ Dooling et al., Recommendations of
 the Advisory Committee on
 Immunization Practices for Use of
 Herpes Zoster Vaccines (323)
-For a comprehensive list of vaccines, refer to the Centers for Disease Control and Prevention web site at cdc.gov/vaccines/. Advisory Commit-
-tee on Immunization Practices recommendations can be found at cdc.gov/vaccines/acip/recommendations. GRADE, Grading of Recommenda-
-tions Assessment, Development, and Evaluation; PCV13, 13-valent pneumococcal conjugate vaccine; PCV15, 15-valent pneumococcal
+For a comprehensive list of vaccines, refer to the Centers for Disease Control and Prevention web site at cdc.gov/vaccines/. Advisory Committee on Immunization Practices recommendations can be found at cdc.gov/vaccines/acip/recommendations. GRADE, Grading of Recommendations Assessment, Development, and Evaluation; PCV13, 13-valent pneumococcal conjugate vaccine; PCV15, 15-valent pneumococcal
 conjugate vaccine; PCV 20, 20-valent pneumococcal conjugate vaccine; PPSV23, 23-valent pneumococcal polysaccharide vaccine. *Evidence
-type: 1, randomized controlled trials (RCTs) or overwhelming evidence from observational studies; 2, RCTs with important limitations or excep-
-tionally strong evidence from observational studies; 3, observational studies or RCTs with notable limitations; 4, clinical experience and obser-
-vations, observational studies with important limitations, or RCTs with several major limitations.
+type: 1, randomized controlled trials (RCTs) or overwhelming evidence from observational studies; 2, RCTs with important limitations or exceptionally strong evidence from observational studies; 3, observational studies or RCTs with notable limitations; 4, clinical experience and observations, observational studies with important limitations, or RCTs with several major limitations.
 Table 4.4—Diagnostic assessment
 Individuals who should receive BMD testing
 People aged $65 years
@@ -1360,90 +1188,67 @@ S67
 interventions to prevent falls, maintain
 mobility, and delay disability (72). In many
 circumstances, conservative management
-(calcium, vitamin D, and lifestyle meas-
-ures) are not enough to reduce fracture
+(calcium, vitamin D, and lifestyle measures) are not enough to reduce fracture
 risk. When pharmacological treatment is
 needed, treatment initiation strategies are
 the same as those used for the general
 population. Antiosteoporosis medications
 reduce bone resorption (bisphosphonates,
 selective estrogen receptor modulators,
-and denosumab), stimulate bone forma-
-tion (teriparatide and abaloparatide), or
+and denosumab), stimulate bone formation (teriparatide and abaloparatide), or
 have dual actions by stimulating bone
 formation and reducing bone resorption
 (romosozumab). These agents improve
-bone density and reduce the risk of ver-
-tebral and nonvertebral fractures. Al-
-though there are no studies speciﬁcally
+bone density and reduce the risk of vertebral and nonvertebral fractures. Although there are no studies speciﬁcally
 designed for people with diabetes, data on
 antiresorptive and osteoanabolic agents
 suggest efﬁcacy in type 2 diabetes is similar
 to that for individuals without diabetes
 (79–81). Using individual participant data
-from randomized trials, antiresorptive ther-
-apies show similar effects in people with
+from randomized trials, antiresorptive therapies show similar effects in people with
 and without type 2 diabetes for vertebral,
 hip, and nonvertebral fractures (79). No
-similar studies of efﬁcacy of antiosteoporo-
-sis treatment in people with type 1 diabe-
-tes have been published.
+similar studies of efﬁcacy of antiosteoporosis treatment in people with type 1 diabetes have been published.
 Primary Prevention of Fragility Fractures
 in People With Diabetes. In the general
-population, a T-score #–2.5 is the thresh-
-old to consider pharmacological treatment
+population, a T-score #–2.5 is the threshold to consider pharmacological treatment
 for osteoporosis. In type 2 diabetes, since
 T-score underestimates fracture risk (as
 discussed above), a T-score #–2.0 may be
 more appropriate for considering initiation
-of a ﬁrst-line drug, including bisphospho-
-nates (alendronate, risedronate, and zole-
-dronic acid) or denosumab.
+of a ﬁrst-line drug, including bisphosphonates (alendronate, risedronate, and zoledronic acid) or denosumab.
 Denosumab is preferred in individuals
 with estimated glomerular ﬁltration rate
 <30–35 mL/min/1.73 m2, although the
 FDA has recently issued a boxed warning
 for increased risk of severe hypocalcemia
-in individuals with advanced chronic kid-
-ney disease. Self-management abilities of
-the person with diabetes should be con-
-sidered in medication selection, recom-
-mending strict medication-taking behavior,
+in individuals with advanced chronic kidney disease. Self-management abilities of
+the person with diabetes should be considered in medication selection, recommending strict medication-taking behavior,
 as there can be rebound bone loss causing
 multiple vertebral fractures with missed
 doses of denosumab or delays in care.
-Bisphosphonate therapy (oral or intrave-
-nous) may be more appropriate in individ-
-uals with poor medication-taking behavior
+Bisphosphonate therapy (oral or intravenous) may be more appropriate in individuals with poor medication-taking behavior
 or gaps in access to medical care.
-There are some additional considera-
-tions related to medication selection in
+There are some additional considerations related to medication selection in
 people with diabetes. Data from a phase 3
 trial, Future Revascularization Evaluation
-in Patients With Diabetes Mellitus: Opti-
-mal Management of Multivessel Disease
+in Patients With Diabetes Mellitus: Optimal Management of Multivessel Disease
 (FREEDOM), and its 10-year extension
 have shown that people with diabetes
-treated with denosumab experienced pos-
-itive effects on fasting glucose (82) and sig-
-niﬁcant improvements in BMD and lower
-vertebral fracture risk (67). However, ac-
-cording to a post hoc subgroup analysis, a
+treated with denosumab experienced positive effects on fasting glucose (82) and signiﬁcant improvements in BMD and lower
+vertebral fracture risk (67). However, according to a post hoc subgroup analysis, a
 higher risk of nonvertebral fractures was
 observed in people with diabetes treated
-with denosumab (67). Romosozumab re-
-ceived FDA approval with a box warning
+with denosumab (67). Romosozumab received FDA approval with a box warning
 because it may increase risk of myocardial
 infarction, stroke, or cardiovascular death
 and should not be prescribed in women
 who experienced a myocardial infarction
 or a stroke within the past year (83,84).
-Secondary Prevention of Fragility Frac-
-tures. The risk of subsequent fracture in
+Secondary Prevention of Fragility Fractures. The risk of subsequent fracture in
 individuals with hip or vertebral fracture
 is high, especially in the ﬁrst 1–2 years
-after a fracture. Antiosteoporosis treat-
-ment reduces the risk of fracture in older
+after a fracture. Antiosteoporosis treatment reduces the risk of fracture in older
 individuals with prior hip or vertebral
 fracture.
 As in the general population, people
@@ -1454,21 +1259,16 @@ and 2) receive the appropriate work-up
 and therapy to prevent future fractures
 (85). Individuals on long-term treatment
 with antiosteoporosis medications, with
-multiple fragility fractures, or with multi-
-ple comorbidities should be referred to a
+multiple fragility fractures, or with multiple comorbidities should be referred to a
 bone metabolic specialist. In these more
 complicated cases, a bone specialist may
 choose to initiate an osteoanabolic agent
 to optimize bone formation and reduce
 immediate fracture risk (86). It is strongly
 recommended that all individuals with a
-fragility fracture be started on antiosteo-
-porosis therapy and adequate calcium
-and vitamin D supplementation (if re-
-quired) as soon as possible. In the appro-
-priate individual, therapy may even be
-initiated during an inpatient stay to re-
-duce care delays (85).
+fragility fracture be started on antiosteoporosis therapy and adequate calcium
+and vitamin D supplementation (if required) as soon as possible. In the appropriate individual, therapy may even be
+initiated during an inpatient stay to reduce care delays (85).
 Glucose-Lowering Medications and Bone
 Health
 Care plans for type 2 diabetes treatment
@@ -1478,35 +1278,24 @@ bone metabolism. Medications other than
 TZDs are advisable for postmenopausal
 women or older men with type 2 diabetes
 due to their safer bone health proﬁles.
-While several studies have shown metfor-
-min to have a safe proﬁle, special atten-
-tion should be paid to the wide use of
+While several studies have shown metformin to have a safe proﬁle, special attention should be paid to the wide use of
 sulfonylureas because of the high risk of
 hypoglycemic events leading to falls and
-fractures (87). Dipeptidyl peptidase 4 in-
-hibitors and glucagon-like peptide 1 re-
-ceptor agonists (GLP-1 RAs) have been
+fractures (87). Dipeptidyl peptidase 4 inhibitors and glucagon-like peptide 1 receptor agonists (GLP-1 RAs) have been
 used in clinical practice for more than
 15 years, and both clinical trials and
-postmarketing data suggest a neutral im-
-pact on bone health (88,89). Tirzepatide
-may play a positive effect through glucose-
-dependent insulinotropic polypeptide (GIP)
-receptor agonism, preventing bone loss as-
-sociated with weight loss (90), although
+postmarketing data suggest a neutral impact on bone health (88,89). Tirzepatide
+may play a positive effect through glucose-dependent insulinotropic polypeptide (GIP)
+receptor agonism, preventing bone loss associated with weight loss (90), although
 bone outcomes have not yet been reported
 in clinical data.
 Use of sodium–glucose cotransporter 2
-(SGLT2) inhibitors has raised some con-
-cerns.The Canagliﬂozin Cardiovascular As-
-sessment Study (CANVAS) study showed
-that the proportion of subjects with frac-
-ture was higher in the canagliﬂozin groups
+(SGLT2) inhibitors has raised some concerns.The Canagliﬂozin Cardiovascular Assessment Study (CANVAS) study showed
+that the proportion of subjects with fracture was higher in the canagliﬂozin groups
 than the noncanagliﬂozin groups (2.7% vs.
 1.9%, respectively). Further analyses from
 the same trial and from the Canagliﬂozin
-and Renal Events in Diabetes with Estab-
-lished Nephropathy Clinical Evaluation
+and Renal Events in Diabetes with Established Nephropathy Clinical Evaluation
 (CREDENCE) study found a neutral effect
 on fracture risk (91–94). Although few
 data are available, use of empagliﬂozin,
@@ -1515,12 +1304,10 @@ associated with negative effects on bone
 health (93–95). Use of insulin has been
 shown to be associated with a doubling of
 the risk of hip fractures (87), likely because
-of higher risk of hypoglycemia, longer du-
-ration of the disease, and comorbidities
+of higher risk of hypoglycemia, longer duration of the disease, and comorbidities
 that may contribute to diminished bone
 strength.
-In conclusion, glucose-lowering medica-
-tions with a good bone safety proﬁle are
+In conclusion, glucose-lowering medications with a good bone safety proﬁle are
 preferred. This is especially true in older
 adults, in people with longer duration of
 disease, or in people with complications.
@@ -1530,8 +1317,7 @@ older adults to prevent hypoglycemic
 events and falls.
 Cancer
 Diabetes is associated with increased
-risk of cancers of the liver, pancreas, en-
-dometrium, colon and rectum, breast,
+risk of cancers of the liver, pancreas, endometrium, colon and rectum, breast,
 S68
 Comprehensive Medical Evaluation and Assessment of Comorbidities
 Diabetes Care Volume 48, Supplement 1, January 2025
@@ -1542,21 +1328,16 @@ result from shared risk factors between
 type 2 diabetes and cancer (older age,
 obesity, and physical inactivity) but may
 also be due to diabetes-related factors
-(97), such as underlying disease physiol-
-ogy or diabetes treatments, although evi-
-dence for these links is scarce. People
+(97), such as underlying disease physiology or diabetes treatments, although evidence for these links is scarce. People
 with diabetes should be encouraged
-to undergo recommended age-and sex-
-appropriate cancer screenings, coordinated
+to undergo recommended age-and sex-appropriate cancer screenings, coordinated
 with their primary health care professional,
 and to reduce their modiﬁable cancer
 risk factors (obesity, physical inactivity,
-and smoking). New onset of atypical dia-
-betes (lean body habitus and negative
+and smoking). New onset of atypical dia-betes (lean body habitus and negative
 family history) in a middle-aged or older
 person may precede the diagnosis of
-pancreatic adenocarcinoma (98). Addi-
-tionally, in a nationwide cancer registry in
+pancreatic adenocarcinoma (98). Additionally, in a nationwide cancer registry in
 New Zealand, postpancreatitis diabetes
 mellitus was associated with signiﬁcantly
 higher risk (2.4-fold) of pancreatic cancer
@@ -1564,67 +1345,50 @@ compared with pancreatitis after type 2
 diabetes (99). However, in the absence
 of other symptoms (e.g., weight loss and
 abdominal pain), routine screening for
-pancreatic cancer is not currently recom-
-mended. Metformin and sulfonylureas
+pancreatic cancer is not currently recommended. Metformin and sulfonylureas
 may have anticancer properties. Data for
 pioglitazone are mixed, with a previous
 concern for bladder cancer association.
 Recommendations cannot be made at
 this time (100–102). Thus far, the use of
-GLP-1 RAs has not been shown to be as-
-sociated with the incidence of thyroid
+GLP-1 RAs has not been shown to be associated with the incidence of thyroid
 cancer, pancreatic cancer, or any other
 type of cancer in humans (103).
 Cognitive Impairment/Dementia
 Recommendation
-4.14 In the presence of cognitive im-
-pairment, diabetes treatment plans
-should be simpliﬁed as much as pos-
-sible and tailored to minimize the
+4.14 In the presence of cognitive impairment, diabetes treatment plans
+should be simpliﬁed as much as possible and tailored to minimize the
 risk of hypoglycemia. B
 Diabetes is associated with a signiﬁcantly
-increased risk and rate of cognitive de-
-cline and an increased risk of dementia
-(104). A meta-analysis of prospective ob-
-servational studies found that individuals
+increased risk and rate of cognitive decline and an increased risk of dementia
+(104). A meta-analysis of prospective observational studies found that individuals
 with diabetes had a 43% higher risk of all
 types of dementia, a 43% higher risk of
 Alzheimer dementia, and a 91% higher
 risk of vascular dementia compared with
-individuals without diabetes (104). The re-
-verse is also true: people with Alzheimer
+individuals without diabetes (104). The reverse is also true: people with Alzheimer
 dementia are more likely to develop
 diabetes than people without Alzheimer
 dementia. In a 15-year prospective study
 of community-dwelling people >60 years
-of age, the presence of diabetes at base-
-line signiﬁcantly increased the age-and
-sex-adjusted incidence of all-cause demen-
-tia, Alzheimer dementia, and vascular de-
-mentia compared with rates in those with
+of age, the presence of diabetes at baseline signiﬁcantly increased the age-and
+sex-adjusted incidence of all-cause dementia, Alzheimer dementia, and vascular dementia compared with rates in those with
 normal glucose tolerance (105). A new
 clinical entity of diabetes-related dementia
 is being recognized as distinct from
 Alzheimer dementia or vascular dementia.
 It is characterized by slow progression of
-dementia, absence of typical neuroimag-
-ing ﬁndings seen in Alzheimer or vascu-
-lar dementia, old age, high A1C levels,
-long duration of diabetes, high fre-
-quency of insulin use, frailty, and sarco-
-penia or dynapenia (106). See Section
+dementia, absence of typical neuroimaging ﬁndings seen in Alzheimer or vascular dementia, old age, high A1C levels,
+long duration of diabetes, high frequency of insulin use, frailty, and sarcopenia or dynapenia (106). See Section
 13, “Older Adults,” for a more detailed
 discussion regarding assessment of
 cognitive impairment.
 Glycemic Status and Cognition
 In individuals with diabetes, higher A1C
 level is associated with lower cognitive
-function (107). A meta-analysis of ran-
-domized trials found that intensive glyce-
-mic management, compared with higher
+function (107). A meta-analysis of randomized trials found that intensive glycemic management, compared with higher
 A1C goals, was associated with a slightly
-lower rate of cognitive decline (108). How-
-ever, these ﬁndings were driven by an
+lower rate of cognitive decline (108). However, these ﬁndings were driven by an
 older study with an A1C goal of <7.0% in
 the intensive treatment arm. Analyses
 within the ACCORD, Action in Diabetes and
@@ -1632,52 +1396,36 @@ Vascular Disease: Preterax and Diamicron
 MR Controlled Evaluation (ADVANCE), and
 Veterans Affairs Diabetes Trial (VADT) studies
 found that intensive glycemic management
-(A1C goal of <6.0–6.5%) resulted in no dif-
-ferences in cognitive outcomes compared
+(A1C goal of <6.0–6.5%) resulted in no differences in cognitive outcomes compared
 with standard control (108–110).Therefore,
 intensive glycemic management should not
-be advised for the improvement of cogni-
-tive function in individuals with type 2
+be advised for the improvement of cognitive function in individuals with type 2
 diabetes. Additionally, people with type 2
 diabetes and dementia are at heightened
 risk for experiencing hyperglycemic crises
 (diabetic ketoacidosis and hyperglycemic
 hyperosmolar state) compared with people
 without dementia (111), underscoring the
-importance of supporting diabetes man-
-agement for individuals experiencing cogni-
-tive decline and diminished capacity for
+importance of supporting diabetes management for individuals experiencing cognitive decline and diminished capacity for
 self-care. In addition, these individuals have
 increased difﬁculty with complex treatment
 and monitoring plans and are at risk of
 frailty, hypoglycemia, and disability (112).
 In type 2 diabetes, severe hypoglycemia
-is associated with reduced cognitive func-
-tion, and those with poor cognitive function
+is associated with reduced cognitive function, and those with poor cognitive function
 have more severe or repeated episodes of
-hypoglycemia. Multiple observational stud-
-ies of adults with diabetes have found an
-association between severe hypoglyce-
-mic episodes and cognitive decline or in-
-cident dementia (113–116). Decreased
+hypoglycemia. Multiple observational studies of adults with diabetes have found an
+association between severe hypoglycemic episodes and cognitive decline or incident dementia (113–116). Decreased
 cognitive function also increases the risk
 for severe hypoglycemia, likely through
 impaired ability to recognize and respond
 appropriately to hypoglycemic symptoms
-(113,117,118). Additionally, long-term follow-
-up of Diabetes Control and Complica-
-tions Trial/Epidemiology of Diabetes In-
-terventions and Complications (DCCT/
-EDIC) showed recurrent severe hypogly-
-cemia was associated with the highest
-risk of long-term psychomotor and men-
-tal function decline (119). Simplifying or
+(113,117,118). Additionally, long-term follow-up of Diabetes Control and Complications Trial/Epidemiology of Diabetes Interventions and Complications (DCCT/
+EDIC) showed recurrent severe hypoglycemia was associated with the highest
+risk of long-term psychomotor and mental function decline (119). Simplifying or
 deintensifying glycemic therapy and/or
-liberalizing A1C goals may prevent hypo-
-glycemia in individuals with cognitive dys-
-function. See Section 13, “Older Adults,”
-for more detailed discussion of hypogly-
-cemia in older people with type 1 and
+liberalizing A1C goals may prevent hypoglycemia in individuals with cognitive dysfunction. See Section 13, “Older Adults,”
+for more detailed discussion of hypoglycemia in older people with type 1 and
 type 2 diabetes.
 Dental Care
 Recommendations
@@ -1685,9 +1433,7 @@ Recommendations
 referred for a dental exam at least
 once per year. E
 4.16 Coordinate efforts between the
-medical and dental teams to appropri-
-ately adjust glucose-lowering medica-
-tion and treatment plans prior to and
+medical and dental teams to appropriately adjust glucose-lowering medication and treatment plans prior to and
 in the post–dental procedure period
 as needed. B
 Periodontal disease is more severe, and
@@ -1697,16 +1443,12 @@ been associated with higher A1C levels
 (120–122). Longitudinal studies suggest
 that people with periodontal disease
 have higher rates of incident diabetes.
-Current evidence suggests that periodon-
-tal disease adversely affects diabetes out-
-comes, and periodontal treatment using
+Current evidence suggests that periodontal disease adversely affects diabetes outcomes, and periodontal treatment using
 subgingival instrumentation may improve
-glycemic outcomes (123,124). In a ran-
-domized controlled trial (RCT), intensive
+glycemic outcomes (123,124). In a randomized controlled trial (RCT), intensive
 periodontal treatment was associated
 with better glycemic outcomes (A1C 8.3%
-vs. 7.8% in control subjects and the inten-
-sive-treatment group, respectively) and
+vs. 7.8% in control subjects and the intensive-treatment group, respectively) and
 diabetesjournals.org/care
 Comprehensive Medical Evaluation and Assessment of Comorbidities
 S69
@@ -1722,87 +1464,58 @@ prompt referral to dental care and mitigate
 the expensive and extensive procedures
 needed to treat advanced oral disease
 (127,128). Clinical assessment of people
-with diabetes should include a dental his-
-tory, and dental professionals should be in-
-formed about key aspects of the person’s
-health and diabetes treatment plan, in-
-cluding glycemic goals, medications, and
-comorbid conditions (127,128). It is impor-
-tant for dental professionals to know
+with diabetes should include a dental history, and dental professionals should be informed about key aspects of the person’s
+health and diabetes treatment plan, including glycemic goals, medications, and
+comorbid conditions (127,128). It is important for dental professionals to know
 when people with diabetes have high A1C
 levels, as this population may have lower
 oral healing capacity (129,130). Hepatic,
 renal, and pulmonary conditions should
 also be known by dental professionals to
 assist in appropriate dosing of antibiotics
-and other medications. Coordination be-
-tween dental professionals and the diabe-
-tes care team will be especially important
-for people treated with insulin, sulfonylur-
-eas, or meglitinides who are at risk of hy-
-poglycemia
+and other medications. Coordination between dental professionals and the diabetes care team will be especially important
+for people treated with insulin, sulfonylureas, or meglitinides who are at risk of hypoglycemia
 during
 dental
 procedures,
-especially if fasting. The risk of hypoglyce-
-mia can be mitigated by coordination be-
-tween the dentist and treating clinician
-prior to the procedure to make a hypogly-
-cemia prevention plan, which may include
+especially if fasting. The risk of hypoglycemia can be mitigated by coordination between the dentist and treating clinician
+prior to the procedure to make a hypoglycemia prevention plan, which may include
 medication adjustment, blood glucose
-monitoring before and during the proce-
-dure, and treatment of hypoglycemia if ap-
-propriate. Therefore, dental professionals
+monitoring before and during the procedure, and treatment of hypoglycemia if appropriate. Therefore, dental professionals
 caring for people with diabetes should
 have access to blood glucose monitors
-during procedures as well as carbohy-
-drates and glucagon to treat any hypo-
-glycemia that occurs.
+during procedures as well as carbohydrates and glucagon to treat any hypoglycemia that occurs.
 Disability
 Recommendation
 4.17 Assess for disability at the initial
 visit and for decline in function at
 each subsequent visit in people with
 diabetes. If a disability is impacting
-functional ability or capacity to man-
-age their diabetes, a referral should
+functional ability or capacity to manage their diabetes, a referral should
 be made to an appropriate health
-care professional specializing in disabil-
-ity (e.g., physical medicine and reha-
-bilitation specialist, physical therapist,
-occupational therapist, or speech-
-language pathologist). C
+care professional specializing in disability (e.g., physical medicine and rehabilitation specialist, physical therapist,
+occupational therapist, or speech-language pathologist). C
 A disability is deﬁned as a physical or
 mental impairment that substantially
 limits one or more major life activities
 of an individual (131,132). Activities of
-daily living (ADLs) and instrumental ac-
-tivities of daily living (IADLs) comprise
-basic and complex life care tasks, re-
-spectively. The capacity to accomplish
-such tasks serves as an important mea-
-sure of function. Diabetes is associated
+daily living (ADLs) and instrumental activities of daily living (IADLs) comprise
+basic and complex life care tasks, respectively. The capacity to accomplish
+such tasks serves as an important measure of function. Diabetes is associated
 with an increase in the risk of work and
 physical disability, with estimates of
 50–80% increased risk of disability for
 people with diabetes compared with
 people without diabetes (133). Reviews
 have shown that lower-body functional
-limitation was the most prevalent dis-
-ability (47–84%) among people with dia-
-betes (134,135). In a systematic review
-and meta-analysis, the presence of dia-
-betes increased the risk of mobility dis-
-ability (15 studies; odds ratio [OR] 1.71
+limitation was the most prevalent disability (47–84%) among people with dia-betes (134,135). In a systematic review
+and meta-analysis, the presence of dia-betes increased the risk of mobility disability (15 studies; odds ratio [OR] 1.71
 [95% CI 1.53–1.91]; RR 1.51 [95% CI
-1.38–1.64]), of IADL disability (10 stud-
-ies; OR 1.65 [95% CI 1.55–1.74]), and of
+1.38–1.64]), of IADL disability (10 studies; OR 1.65 [95% CI 1.55–1.74]), and of
 ADL disability (16 studies; OR 1.82 [95% CI
 1.63–2.04]; RR 1.82 [95% CI 1.40–2.36])
-(133). The mechanisms underlying disabil-
-ity are multifactorial and include obesity,
-coronary artery disease, stroke, lower ex-
-tremity complications, and physiological
+(133). The mechanisms underlying disability are multifactorial and include obesity,
+coronary artery disease, stroke, lower extremity complications, and physiological
 factors such as hyperglycemia, sarcopenia,
 inﬂammation, and insulin resistance (136).
 Diabetic peripheral neuropathy (DPN)
@@ -1810,58 +1523,42 @@ is a common complication of both type 1
 and 2 diabetes and may cause impaired
 postural balance and gait kinematics
 (137), leading to functional disability.
-DPN can be found in up to half of peo-
-ple with type 1 or type 2 diabetes, result-
-ing in physical disability, and neuropathic
+DPN can be found in up to half of people with type 1 or type 2 diabetes, resulting in physical disability, and neuropathic
 pain, resulting in a diminished quality of
-life (138). Glycemic management pre-
-vents DPN development in type 1 diabe-
-tes; in contrast, glycemic management
+life (138). Glycemic management prevents DPN development in type 1 diabetes; in contrast, glycemic management
 has modest or no beneﬁt in individuals
 with type 2 diabetes, possibly due to the
-combined effect of coexisting comorbid-
-ities (138). People with lower-extremity
+combined effect of coexisting comorbidities (138). People with lower-extremity
 involvement due to DPN have 3 times
 more risk of restricted mobility, resulting
 in people with DPN experiencing more
 physical dysfunctions and impairments
 than people who have diabetes but not
 neuropathy (139). Furthermore, DPN may
-progress to nontraumatic lower-limb am-
-putation, which signiﬁcantly impacts qual-
-ity of life (140).
+progress to nontraumatic lower-limb amputation, which signiﬁcantly impacts quality of life (140).
 In addition to complications of diabetes
 from microvascular conditions such as CKD,
 retinopathy, autonomic neuropathy, and
 peripheral neuropathy, it is important to
-recognize the disabilities caused by macro-
-vascular complications of diabetes. These
+recognize the disabilities caused by macrovascular complications of diabetes. These
 macrovascular complications, which include
-coronary heart disease, stroke, and periph-
-eral arterial disease, can lead to further im-
-pairments (134).
-An assessment of disability should be per-
-formed as necessary with referrals made
+coronary heart disease, stroke, and peripheral arterial disease, can lead to further impairments (134).
+An assessment of disability should be performed as necessary with referrals made
 to appropriate health care professionals
 specializing in disability (e.g., physical
 medicine and rehabilitation physician,
 physical therapist, occupational therapist,
 or speech-language pathologist) (133,141,
-142). Customized rehabilitation interven-
-tions for individuals with a disability from
+142). Customized rehabilitation interventions for individuals with a disability from
 diabetes can recover function, allowing for
 safe physical activity (143), and improve
 quality of life (144). Additionally, frailty is
 commonly associated with diabetes, with
 progression to disability, morbidity, and
-mortality in older adults. People with dia-
-betes as well as frailty or disability may
+mortality in older adults. People with dia-betes as well as frailty or disability may
 contend with comorbid conditions such as
-hypoglycemia, sarcopenia, falls, and cogni-
-tive dysfunction. A thorough medical eval-
-uation is imperative to identify the best
-approaches to preventative and therapeu-
-tic interventions for frailty and diabetes
+hypoglycemia, sarcopenia, falls, and cognitive dysfunction. A thorough medical evaluation is imperative to identify the best
+approaches to preventative and therapeutic interventions for frailty and diabetes
 management (145).
 To assess the impact of diabetes on an
 individual’s daily functioning, clinicians
@@ -1869,29 +1566,18 @@ should consider evaluating their ability to
 perform ADLs and IADLs, ensuring they
 can manage basic self-care and more
 complex tasks necessary for speciﬁc living
-situations, services, and supports. A psy-
-chosocial assessment should be conducted
+situations, services, and supports. A psychosocial assessment should be conducted
 to screen for behavioral health conditions
-like depression and anxiety and to under-
-stand the individual’s social support and
+like depression and anxiety and to understand the individual’s social support and
 coping mechanisms. Functional capacity
-evaluations, involving tests for physical en-
-durance and strength, are used to gauge
+evaluations, involving tests for physical endurance and strength, are used to gauge
 the ability of the person with diabetes to
-work and carry out daily activities. Addi-
-tionally, standardized disability question-
-naires and scales, such as the Diabetes
+work and carry out daily activities. Additionally, standardized disability questionnaires and scales, such as the Diabetes
 Distress Scale (DDS) and the World Health
-Organization Disability Assessment Sched-
-ule (WHODAS 2.0), are employed to mea-
-sure the emotional burden of diabetes and
-overall disability (146,147). These sug-
-gested structured assessments are particu-
-larly relevant if individuals have fallen, had
-emergency department visits, missed ap-
-pointments, made signiﬁcant errors in the
-treatment plan, or exhibit apathy and de-
-pressed mood.
+Organization Disability Assessment Schedule (WHODAS 2.0), are employed to measure the emotional burden of diabetes and
+overall disability (146,147). These suggested structured assessments are particularly relevant if individuals have fallen, had
+emergency department visits, missed appointments, made signiﬁcant errors in the
+treatment plan, or exhibit apathy and depressed mood.
 S70
 Comprehensive Medical Evaluation and Assessment of Comorbidities
 Diabetes Care Volume 48, Supplement 1, January 2025
@@ -1900,136 +1586,94 @@ Diabetes Care Volume 48, Supplement 1, January 2025
 Moreover, when treating people with
 an acquired disability from diabetes, it
 is vital to consider social determinants
-of health, race and ethnicity, and socio-
-economic status (148). Rates of diabetes-
-related major amputations are higher in
+of health, race and ethnicity, and socioeconomic status (148). Rates of diabetes-related major amputations are higher in
 individuals who are from racial and ethnic
 minoritized groups (149), live in rural
-areas, and are from regions with the low-
-est socioeconomic levels (150). Address-
-ing the complex challenges faced by
+areas, and are from regions with the lowest socioeconomic levels (150). Addressing the complex challenges faced by
 individuals with acquired disabilities from
 diabetes requires a multifaceted approach
 involving solutions from both within and
 outside the health care system. By
 focusing on social determinants of health,
 health care professionals can develop
-appropriate interventions, provide advo-
-cacy, and establish support systems that
-cater to the speciﬁc needs of this popu-
-lation. See Section 1, “Improving Care
+appropriate interventions, provide advocacy, and establish support systems that
+cater to the speciﬁc needs of this population. See Section 1, “Improving Care
 and Promoting Health in Populations.”
 Hepatitis C
-Infection with hepatitis C virus (HCV) is as-
-sociated with a higher prevalence of type 2
-diabetes, which is present in up to one-
-third of individuals with chronic HCV infec-
-tion. HCV may impair glucose metabolism
+Infection with hepatitis C virus (HCV) is associated with a higher prevalence of type 2
+diabetes, which is present in up to one-third of individuals with chronic HCV infection. HCV may impair glucose metabolism
 by several mechanisms, including directly
 via viral proteins and indirectly by altering
 proinﬂammatory cytokine levels (151). The
 use of newer direct-acting antiviral drugs
 produces a sustained virological response
-(cure) in nearly all cases and has been re-
-ported to improve glucose metabolism in
-individuals with diabetes (152). A meta-
-analysis of mostly observational studies
+(cure) in nearly all cases and has been reported to improve glucose metabolism in
+individuals with diabetes (152). A meta-analysis of mostly observational studies
 found a mean reduction in A1C levels of
 0.45% (95% CI –0.60 to –0.30) and reduced
-requirement for glucose-lowering medica-
-tion use following successful eradication of
+requirement for glucose-lowering medication use following successful eradication of
 HCV infection (153).
 Low Testosterone in Men
 Recommendation
-4.18 In men with diabetes or predi-
-abetes, inquire about sexual health
-(e.g., low libido and erectile dys-
-function [ED]). If symptoms and/or
+4.18 In men with diabetes or prediabetes, inquire about sexual health
+(e.g., low libido and erectile dysfunction [ED]). If symptoms and/or
 signs of hypogonadism are detected
-(e.g., low libido, ED, and depres-
-sion), screen with a morning serum
+(e.g., low libido, ED, and depression), screen with a morning serum
 total testosterone level. B
 Mean levels of testosterone are lower in
 men with diabetes than in age-matched
 men without diabetes, but obesity is a
 major confounder (154,155). Testosterone
-replacement in men with symptomatic hy-
-pogonadism may have beneﬁts, including
-improved sexual function, well-being, mus-
-cle mass and strength, and bone density
+replacement in men with symptomatic hypogonadism may have beneﬁts, including
+improved sexual function, well-being, muscle mass and strength, and bone density
 (156). In men with diabetes who have
-symptoms or signs of low testosterone (hy-
-pogonadism), a morning total testosterone
-level should be measured using an accu-
-rate and reliable assay (157). In men who
+symptoms or signs of low testosterone (hypogonadism), a morning total testosterone
+level should be measured using an accurate and reliable assay (157). In men who
 have total testosterone levels close to the
 lower limit, it is reasonable to determine
-free testosterone concentrations either di-
-rectly from equilibrium dialysis assays or by
+free testosterone concentrations either directly from equilibrium dialysis assays or by
 calculations that use total testosterone, sex
 hormone binding globulin, and albumin
 concentrations (157). Further tests (such
-as luteinizing hormone and follicle-
-stimulating hormone levels) may be needed
-to further evaluate the individual.Testoster-
-one replacement in older men with hypogo-
-nadism has been associated with increased
+as luteinizing hormone and folliclestimulating hormone levels) may be needed
+to further evaluate the individual.Testosterone replacement in older men with hypogonadism has been associated with increased
 coronary artery plaque volume, with no
-conclusive evidence that testosterone sup-
-plementation is associated with increased
-cardiovascular risk in all men with hypogo-
-nadism (157). Furthermore, erectile dys-
-function (ED) is also common in people
+conclusive evidence that testosterone supplementation is associated with increased
+cardiovascular risk in all men with hypogonadism (157). Furthermore, erectile dysfunction (ED) is also common in people
 with diabetes (158), and it is reasonable to
 measure and correct testosterone levels
-close to the lower limit to address the de-
-sire component that contributes to erectile
-difﬁculties (159) (see ERECTILE DYSFUNCTION, be-
-low, for more information on evaluation
+close to the lower limit to address the desire component that contributes to erectile
+difﬁculties (159) (see ERECTILE DYSFUNCTION, below, for more information on evaluation
 and further discussion).
 Erectile Dysfunction
 Recommendation
-4.19 In men with diabetes or predia-
-betes, screen for ED, particularly in
+4.19 In men with diabetes or prediabetes, screen for ED, particularly in
 those with high cardiovascular risk,
 retinopathy, cardiovascular disease,
 chronic kidney disease, peripheral or
-autonomic neuropathy, longer dura-
-tion of diabetes, depression, and hy-
-pogonadism, and in those who are
+autonomic neuropathy, longer duration of diabetes, depression, and hypogonadism, and in those who are
 not meeting glycemic goals. B
 The most common sexual dysfunction in
 men is ED, with an estimated prevalence
 of 52.5% in men with diabetes (160). The
 best predictors of ED are age (>40 years),
-CVD, diabetes, hypertension, obesity, dys-
-lipidemia, metabolic syndrome, hypogo-
-nadism, smoking, depression, and use of
+CVD, diabetes, hypertension, obesity, dyslipidemia, metabolic syndrome, hypogonadism, smoking, depression, and use of
 medications such as antidepressants and
 opioids (161,162). Because diabetes, poor
 nutrition, obesity, lack of exercise, and
 CVD are often interrelated, it may be
 challenging to identify the primary risk
-factor (159), although the most likely pri-
-mary underlying risk factor is vascular dis-
-ease (159).
+factor (159), although the most likely primary underlying risk factor is vascular disease (159).
 Men with diabetes are at increased
-risk for both CVD and ED, and ED is a pre-
-dictor of cardiovascular events in men
+risk for both CVD and ED, and ED is a predictor of cardiovascular events in men
 with diabetes (163,164) as well as in
 men without diabetes. The signiﬁcant
 factors associated with ED in men with
-diabetes are age, peripheral or auto-
-nomic neuropathy, presence of micro-
-vascular disease including retinopathy,
+diabetes are age, peripheral or autonomic neuropathy, presence of microvascular disease including retinopathy,
 CVD, duration of diabetes, poor glycemic
 management, hypogonadism, and diuretic
-therapy (165). Physical activity may be pro-
-tective. Men with diabetes and ED report
-a signiﬁcant decline in quality-of-life meas-
-ures and an increase in depressive symp-
-toms (166), and depression is a well-
-recognized risk factor for ED. Given the
+therapy (165). Physical activity may be protective. Men with diabetes and ED report
+a signiﬁcant decline in quality-of-life measures and an increase in depressive symptoms (166), and depression is a well-recognized risk factor for ED. Given the
 bidirectional relationship between ED
 and depression, treatment of either one
 can result in improvement in the other
@@ -2038,37 +1682,28 @@ CVD and ED, with prevalence rates of ED
 >75% in men on hemodialysis (167).
 Awareness and identiﬁcation of these
 characteristics, factors, and behaviors can
-guide clinicians in early screening, treat-
-ment, prevention, and counseling in all
+guide clinicians in early screening, treatment, prevention, and counseling in all
 men with diabetes and particularly those
-at higher risk for ED (165). Given the evi-
-dence that ED is strongly associated with
+at higher risk for ED (165). Given the evidence that ED is strongly associated with
 diabetes and CVD, men with ED should
-be evaluated and managed for cardiovas-
-cular and endocrine risk factors. Glycemic
-assessment in men not previously diag-
-nosed with diabetes, lipid proﬁle, and
+be evaluated and managed for cardiovascular and endocrine risk factors. Glycemic
+assessment in men not previously diagnosed with diabetes, lipid proﬁle, and
 morning total testosterone should be
 considered mandatory in all men newly
 presenting with ED (168).
 In a recent meta-analysis, testosterone
 was superior to placebo in improving
-erectile function in men with testoster-
-one deﬁciency; however, the magnitude
+erectile function in men with testosterone deﬁciency; however, the magnitude
 of the effect was lower in the presence of
 diabetes and obesity (169).
-Meta-analyses show that all phosphodi-
-esterase type 5 inhibitors (PDE5Is) are su-
-perior to placebo in treating ED, lower
+Meta-analyses show that all phosphodiesterase type 5 inhibitors (PDE5Is) are superior to placebo in treating ED, lower
 dosages had effects comparable with those
 of higher dosages, and various PDE5Is
 show comparable efﬁcacy (159). PDE5Is
 are associated with an increased risk of
 headaches, ﬂushing, and dyspepsia (159).
-First-line therapy for ED in men with diabe-
-tes is PDE5Is, but men with diabetes may
-be less responsive than men without diabe-
-tes (160). Strategies to improve response
+First-line therapy for ED in men with diabetes is PDE5Is, but men with diabetes may
+be less responsive than men without diabetes (160). Strategies to improve response
 to
 PDE5Is
 include
@@ -2081,32 +1716,23 @@ S71
 ©AmericanDiabetesAssociation
 
 optimization of comorbidities. In men with
-diabetes not respondingto PDEIs, other po-
-tentially effective treatments may include
+diabetes not respondingto PDEIs, other potentially effective treatments may include
 intracavernosal injections, intraurethral
 prostaglandin, vacuum erection devices,
 and penile prosthetic surgery (160).
 Female Sexual Dysfunction
 Recommendations
-4.20 In women with diabetes or predi-
-abetes, inquire about sexual health by
+4.20 In women with diabetes or prediabetes, inquire about sexual health by
 screening for desire (libido), arousal,
 and orgasm difﬁculties, particularly in
 those who experience depression
-and/or anxiety and those with recur-
-rent urinary tract infections. B
+and/or anxiety and those with recurrent urinary tract infections. B
 4.21 In postmenopausal women with
 diabetes or prediabetes, screen for
-symptoms and/or signs of genitouri-
-nary syndrome of menopause, includ-
-ing vaginal dryness and dyspareunia. B
+symptoms and/or signs of genitourinary syndrome of menopause, including vaginal dryness and dyspareunia. B
 Female sexual dysfunction (FSD) is common
-in women with diabetes. In an epidemio-
-logic cross-sectional study of community-
-residing middle-aged and older adults
-(57–85 years), women with diagnosed dia-
-betes were less likely than men with diag-
-nosed diabetes (adjusted OR 0.28 [95% CI
+in women with diabetes. In an epidemiologic cross-sectional study of communityresiding middle-aged and older adults
+(57–85 years), women with diagnosed dia-betes were less likely than men with diagnosed diabetes (adjusted OR 0.28 [95% CI
 0.16–0.49]) and women without diabetes
 (0.63 [0.45–0.87]) to be sexually active
 (170). Older women with diabetes are as
@@ -2114,8 +1740,7 @@ likely as men to have sexual problems but
 are signiﬁcantly less likely to have discussed
 sex with a physician (170).
 While studies showing the association
-between diabetes and FSD are less conclu-
-sive than those in men, most have reported
+between diabetes and FSD are less conclusive than those in men, most have reported
 a higher prevalence of FSD in women with
 diabetes compared with women without
 diabetes (171). A meta-analysis found that
@@ -2123,13 +1748,10 @@ sexual dysfunctions are more common in
 women with type 1 and type 2 diabetes (OR
 2.27 and 2.49, respectively) than in women
 without diabetes (172).
-Reviews report a wide range of preva-
-lence rates of sexual dysfunctions in
+Reviews report a wide range of prevalence rates of sexual dysfunctions in
 women with diabetes. In women with
 type 1 diabetes, 16–85% (vs. 0–66% in
-women without diabetes) report prob-
-lems with desire, 11–76% (vs. 0–41%) re-
-port problems with arousal, and 9–66%
+women without diabetes) report problems with desire, 11–76% (vs. 0–41%) report problems with arousal, and 9–66%
 (vs. 0–39%) report problems with orgasm;
 9–57% (vs. 0–28%) report problems with
 lubrication, and 7–61% (vs. 5–39%) report
@@ -2150,74 +1772,51 @@ The Diabetes MILES (Management and
 Impact for Long-term Empowerment and
 Success) study examined the prevalence of
 sexual dysfunction in sexually active women
-with type 1 or type 2 diabetes and the asso-
-ciations between sexual dysfunction and
-clinical and psychological variables. Over-
-all, 33% of women reported sexual dys-
-function (type 1, 36.0%; type 2, 26.2%).
-The prevalence of speciﬁc FSDs accord-
-ing to diabetes type was decreased de-
-sire (type 1, 22%; type 2, 15%), decreased
-arousal (type 1, 9%; type 2, 11%), lubrica-
-tion problems (type 1, 19%; type 2, 14%),
+with type 1 or type 2 diabetes and the associations between sexual dysfunction and
+clinical and psychological variables. Overall, 33% of women reported sexual dysfunction (type 1, 36.0%; type 2, 26.2%).
+The prevalence of speciﬁc FSDs according to diabetes type was decreased desire (type 1, 22%; type 2, 15%), decreased
+arousal (type 1, 9%; type 2, 11%), lubrication problems (type 1, 19%; type 2, 14%),
 and orgasmic dysfunction (type 1, 16%;
 type 2, 15%) (173).
-Medical comorbidities that are risk fac-
-tors for FSD include hypertension, obesity,
-metabolic syndrome, smoking, and hyper-
-lipidemia. Clinical factors for consideration
-include longer duration of diabetic retinop-
-athy and neuropathy and individuals not
+Medical comorbidities that are risk factors for FSD include hypertension, obesity,
+metabolic syndrome, smoking, and hyperlipidemia. Clinical factors for consideration
+include longer duration of diabetic retinopathy and neuropathy and individuals not
 meeting glycemic goals. The prevalence of
-FSD in women with end-stage kidney dis-
-ease is 74% (174).
-In women with diabetes, social and psy-
-chological components play a major role
+FSD in women with end-stage kidney disease is 74% (174).
+In women with diabetes, social and psychological components play a major role
 in FSD. Depression, anxiety, and emotional
 adjustments to diabetes have been found
 to be associated with sexual dysfunctions
 in women with diabetes. A study from
 Norway reported that women with type 1
 diabetes with scores on the Female Sexual
-Function Index (FSFI) (a validated instru-
-ment) indicating sexual dysfunction were
+Function Index (FSFI) (a validated instrument) indicating sexual dysfunction were
 more likely than women without sexual
-dysfunction to have diabetes distress, de-
-pression, and menopausal symptoms.They
+dysfunction to have diabetes distress, depression, and menopausal symptoms.They
 were also older and more likely to be single
 and postmenopausal (175). Another study
-also showed that women with sexual dys-
-function were signiﬁcantly more likely to
+also showed that women with sexual dysfunction were signiﬁcantly more likely to
 report impaired well-being, have elevated
 diabetes distress, have poor adjustment to
-diabetes, and have more moderate to se-
-vere anxiety than women without sexual
+diabetes, and have more moderate to severe anxiety than women without sexual
 dysfunctions (173).
 In a qualitative study exploring the
 experiences of sexual health and sexual
 challenges, women with type 1 diabetes
-reported that diabetes affected their re-
-lationship, including sex life, and had an
-impact on their partner. Challenges in-
-cluded reduced sexual desire, decline
+reported that diabetes affected their relationship, including sex life, and had an
+impact on their partner. Challenges included reduced sexual desire, decline
 in frequency, less spontaneous desire
-resulting in lack of initiation, and physi-
-cal challenges such as pain, vaginal dry-
-ness, and impaired sensitivity. Several
+resulting in lack of initiation, and physical challenges such as pain, vaginal dryness, and impaired sensitivity. Several
 women explained that vaginal dryness
-was an obstacle during sexual inter-
-course, leading to pain or even refraining
+was an obstacle during sexual intercourse, leading to pain or even refraining
 from sexual activity. Sexual challenges
 were perceived to become a source of
-disappointment to the partners and con-
-sequential guilt for the women. Women
+disappointment to the partners and consequential guilt for the women. Women
 also reported fear of hypoglycemia during
 sex, and some reported trying to maintain
 mild hyperglycemia. Technology devices,
 such as glucose monitors and insulin
-pumps, could be perceived as both a phys-
-ical and mental obstacle during sexual ac-
-tivity (176).
+pumps, could be perceived as both a physical and mental obstacle during sexual activity (176).
 Women with type 2 (25%) or type 1
 (17%) diabetes would like their health
 care professional to initiate a discussion
@@ -2229,38 +1828,29 @@ it a relief that they were not alone, that
 they should be provided with information
 when they are young, and that it would be
 difﬁcult to address the topic themselves
-(176). Unfortunately, many health care pro-
-fessionals do not actively discuss sexual
+(176). Unfortunately, many health care professionals do not actively discuss sexual
 functioning in consultations, meaning that
 when the topic is discussed it is mostly the
-person with diabetes who initiates the con-
-versation (170). This leads to a marked un-
-derdiagnosis and undertreatment of sexual
+person with diabetes who initiates the conversation (170). This leads to a marked underdiagnosis and undertreatment of sexual
 dysfunctions in people with diabetes.
-While no speciﬁc guidelines are avail-
-able for the treatment of FSD in this pop-
-ulation, women with type 1 or type 2
+While no speciﬁc guidelines are available for the treatment of FSD in this population, women with type 1 or type 2
 diabetes should be encouraged to engage
-in lifestyle interventions and, in the ab-
-sence of contraindications, may beneﬁt
+in lifestyle interventions and, in the absence of contraindications, may beneﬁt
 from already-approved treatments for
 FSD (178). The Look AHEAD (Action for
 Health in Diabetes) study on intervention
 demonstrated statistical improvements in
 the FSFI total score and all domains of
 sexual dysfunction (179). Lifestyle factors
-that enhance desire and sexual function in-
-clude nutrition (such as the Mediterranean
+that enhance desire and sexual function include nutrition (such as the Mediterranean
 eating pattern), exercise (such as walking),
 and smoking cessation. Other interventions
 include improving glycemic management
 and prevention of diabetes complications;
 diagnosis and treatment of menopausal
-symptoms with hormonal therapies; ad-
-dressing vaginal dryness and dyspareunia
+symptoms with hormonal therapies; addressing vaginal dryness and dyspareunia
 as well as urinary tract and mycotic genital
-infections; screening and addressing de-
-pression, anxiety, diabetes distress, and
+infections; screening and addressing depression, anxiety, diabetes distress, and
 S72
 Comprehensive Medical Evaluation and Assessment of Comorbidities
 Diabetes Care Volume 48, Supplement 1, January 2025
@@ -2268,28 +1858,22 @@ Diabetes Care Volume 48, Supplement 1, January 2025
 
 related psychosocial issues; and considering
 FDA-approved centrally acting medications
-for hypoactive sexual desire disorder, in-
-cluding ﬂibanserin and bremelanotide.
+for hypoactive sexual desire disorder, including ﬂibanserin and bremelanotide.
 Metabolic Dysfunction–Associated
 Steatotic Liver Disease and Metabolic
 Dysfunction–Associated Steatohepatitis
 Screening
 Recommendations
-4.22a Screen adults with type 2 diabe-
-tes or with prediabetes, particularly
-those with obesity or other cardiome-
-tabolic risk factors or established car-
-diovascular disease, for their risk of
+4.22a Screen adults with type 2 diabetes or with prediabetes, particularly
+those with obesity or other cardiometabolic risk factors or established car-diovascular disease, for their risk of
 having or developing cirrhosis related
 to metabolic dysfunction–associated
-steatohepatitis (MASH) using a calcu-
-lated ﬁbrosis-4 index (FIB-4) (derived
+steatohepatitis (MASH) using a calculated ﬁbrosis-4 index (FIB-4) (derived
 from age, ALT, AST, and platelets
 [mdcalc.com/calc/2200/ﬁbrosis4-ﬁb-4-
 index-liver-ﬁbrosis]), even if they have
 normal liver enzymes. B
-4.22b Adults with diabetes or predi-
-abetes with persistently elevated
+4.22b Adults with diabetes or prediabetes with persistently elevated
 plasma aminotransferase levels for
 >6 months and low FIB-4 should
 be evaluated for other causes of
@@ -2297,80 +1881,55 @@ liver disease. B
 4.23 Adults with type 2 diabetes or
 prediabetes with a FIB-4 $1.3 should
 have additional risk stratiﬁcation by
-liver stiffness measurement with tran-
-sient elastography, or, if unavailable,
+liver stiffness measurement with transient elastography, or, if unavailable,
 the enhanced liver ﬁbrosis (ELF) test. B
 4.24 Refer adults with type 2 diabetes
 or prediabetes at higher risk for signiﬁ-
 cant liver ﬁbrosis (i.e., as indicated by
 FIB-4, liver stiffness measurement, or
-ELF) to a gastroenterologist or hepa-
-tologist for further evaluation and
+ELF) to a gastroenterologist or hepatologist for further evaluation and
 management. B
-Metabolic dysfunction–associated stea-
-totic liver disease (MASLD) has replaced
+Metabolic dysfunction–associated steatotic liver disease (MASLD) has replaced
 the term nonalcoholic fatty liver disease
-(NAFLD) to identify steatotic liver dis-
-ease. The deﬁnition includes the pres-
-ence of steatotic liver disease and at
-least one cardiometabolic risk factor as-
-sociated with insulin resistance (e.g.,
-prediabetes, diabetes, atherogenic dysli-
-pidemia, or hypertension) without other
+(NAFLD) to identify steatotic liver disease. The deﬁnition includes the presence of steatotic liver disease and at
+least one cardiometabolic risk factor associated with insulin resistance (e.g.,
+prediabetes, diabetes, atherogenic dyslipidemia, or hypertension) without other
 identiﬁable causes of steatosis (180).
-This is in the absence of ongoing or re-
-cent consumption of signiﬁcant amounts
+This is in the absence of ongoing or recent consumption of signiﬁcant amounts
 of alcohol (deﬁned as ingestion of >21
 standard drinks per week in men and
 >14 standard drinks per week in women
-over a 2-year period preceding evalua-
-tion) or other secondary causes of he-
-patic steatosis (181). It is estimated that
+over a 2-year period preceding evaluation) or other secondary causes of hepatic steatosis (181). It is estimated that
 in adults in the U.S., the prevalence of
-MASLD is >70% of people with type 2 di-
-abetes (182–184). This is consistent with
+MASLD is >70% of people with type 2 diabetes (182–184). This is consistent with
 studies from other countries (185,186).
-The new deﬁnition of MASLD aims to re-
-move potential stigma from the term
-“fatty” when referring to steatosis, high-
-lights the role of prediabetes and type 2
-diabetes in MASLD, and provides a posi-
-tive diagnosis by using cardiometabolic
-risk factors as surrogates for insulin resis-
-tance, the main driver for the develop-
-ment of steatosis. The new deﬁnition
+The new deﬁnition of MASLD aims to remove potential stigma from the term
+“fatty” when referring to steatosis, highlights the role of prediabetes and type 2
+diabetes in MASLD, and provides a positive diagnosis by using cardiometabolic
+risk factors as surrogates for insulin resistance, the main driver for the development of steatosis. The new deﬁnition
 correlates well with the past deﬁnition
 of MASLD for people with prediabetes or
 type 2 diabetes (who already have, by
 deﬁnition, one cardiometabolic risk factor)
 (187,188). A separate category outside of
 MASLD, named metabolic dysfunction and
-alcoholic liver disease, was created for cir-
-cumstances in which alcohol intake is
+alcoholic liver disease, was created for circumstances in which alcohol intake is
 greater than that allowed for MASLD but
 less than that attributed to alcoholic liver
 disease. More research is needed to better
-characterize the predictive value for meta-
-bolic dysfunction–associated steatohepati-
-tis (MASH) of different cardiometabolic
-risk factors and the natural history of met-
-abolic dysfunction and alcoholic liver dis-
-ease or steatosis in young adults without
+characterize the predictive value for metabolic dysfunction–associated steatohepatitis (MASH) of different cardiometabolic
+risk factors and the natural history of metabolic dysfunction and alcoholic liver disease or steatosis in young adults without
 cardiometabolic risk factors.
-Diabetes is a major risk factor for de-
-veloping MASH (formerly nonalcoholic
+Diabetes is a major risk factor for developing MASH (formerly nonalcoholic
 steatohepatitis, or NASH) and worse liver
-outcomes (185,186). MASH is deﬁned his-
-tologically as having $5% hepatic steato-
-sis with inﬂammation and hepatocyte
+outcomes (185,186). MASH is deﬁned histologically as having $5% hepatic steatosis with inﬂammation and hepatocyte
 injury (hepatocyte ballooning), with or
 without evidence of liver ﬁbrosis (181).
 Steatohepatitis is estimated to affect more
 than half of people with type 2 diabetes
 with MASLD (189,190). Fibrosis stages are
 classiﬁed histologically as the following:
-F0, no ﬁbrosis; F1, mild; F2, moderate (sig-
-niﬁcant); F3, severe (advanced); and F4,
+F0, no ﬁbrosis; F1, mild; F2, moderate (signiﬁcant); F3, severe (advanced); and F4,
 cirrhosis. In the U.S., between 12% and
 20% of people with type 2 diabetes have
 “at-risk” MASH (i.e., steatohepatitis with
@@ -2379,42 +1938,32 @@ risk for cirrhosis) (182,183,189). A similar
 or higher prevalence has been observed
 worldwide (185,186,190). People with
 type 2 diabetes and at-risk MASH are at
-an increased risk of future cirrhosis, hepa-
-tocellular carcinoma (HCC) (191,192), and
+an increased risk of future cirrhosis, hepatocellular carcinoma (HCC) (191,192), and
 liver transplantation (193).The prevalence
 of MASLD in people with type 1 diabetes
 is 20% and is driven by obesity, which is
-becoming more common in this popula-
-tion (194), with a large variability across
-studies using different steatosis measure-
-ment methods (195). The prevalence of
+becoming more common in this population (194), with a large variability across
+studies using different steatosis measurement methods (195). The prevalence of
 liver steatosis in a population with type 1
 diabetes by MRI (i.e., the gold standard)
 with low prevalence of obesity was only
 8.8% compared with 68% in people with
 type 2 diabetes (196). The prevalence of
-clinically signiﬁcant ﬁbrosis ($F2) is esti-
-mated to be 5% (197), which is much
-lower than the prevalence in type 2 diabe-
-tes (182,183,189). Therefore, screening for
+clinically signiﬁcant ﬁbrosis ($F2) is estimated to be 5% (197), which is much
+lower than the prevalence in type 2 diabetes (182,183,189). Therefore, screening for
 ﬁbrosis in people with type 1 diabetes
 should only be considered in the presence
 of additional risk factors for MASLD, such as
-obesity, incidental hepatic steatosis on imag-
-ing, or elevated plasma aminotransferases.
-Clinicians underestimate the preva-
-lence of at-risk MASH and do not consis-
-tently implement appropriate screening
+obesity, incidental hepatic steatosis on imaging, or elevated plasma aminotransferases.
+Clinicians underestimate the prevalence of at-risk MASH and do not consistently implement appropriate screening
 strategies in people with prediabetes or
 type 2 diabetes, thus missing a chance to
 establish an early diagnosis (198). This
 pattern of underdiagnosis is compounded
-by sparse referral to specialists and inade-
-quate prescription of medications with
+by sparse referral to specialists and inadequate prescription of medications with
 potential efﬁcacy in MASH (199,200). The
 goal of screening for MASLD is to identify
-people with at-risk MASH to prevent fu-
-ture cirrhosis, HCC, liver transplantation,
+people with at-risk MASH to prevent future cirrhosis, HCC, liver transplantation,
 and all-cause mortality (201–204). This
 risk is higher in people who have central
 obesity and cardiometabolic risk factors or
@@ -2425,15 +1974,11 @@ aminotransferases
 and/or
 ALT
 >30 units/L for >6 months) (205,206).
-Some genetic variants that alter hepato-
-cyte triglyceride metabolism may also in-
-crease the risk of MASH progression and
+Some genetic variants that alter hepatocyte triglyceride metabolism may also increase the risk of MASH progression and
 cirrhosis (207,208), amplifying the impact
 of obesity, but the role of genetic testing
-in clinical practice remains to be estab-
-lished. Individuals with MASLD also are
-at a greater risk of developing extrahe-
-patic cancer (192), type 2 diabetes (209),
+in clinical practice remains to be established. Individuals with MASLD also are
+at a greater risk of developing extrahepatic cancer (192), type 2 diabetes (209),
 and CVD (210,211). Emerging evidence
 suggests that MASLD increases the risk
 of CKD in people with type 2 diabetes,
@@ -2442,50 +1987,38 @@ particularly when liver ﬁbrosis is present
 MASLD with diabetic retinopathy is less
 clear (214).
 The ﬁbrosis-4 index (FIB-4) is the
-most cost-effective strategy for the ini-
-tial screening of people with prediabe-
-tes and cardiometabolic risk factors or
+most cost-effective strategy for the initial screening of people with prediabetes and cardiometabolic risk factors or
 with type 2 diabetes for at-risk MASH in
 diabetesjournals.org/care
 Comprehensive Medical Evaluation and Assessment of Comorbidities
 S73
 ©AmericanDiabetesAssociation
 
-primary care and diabetes clinical set-
-tings (186,200,205,206,215–217). The
+primary care and diabetes clinical settings (186,200,205,206,215–217). The
 diagnostic algorithm for the screening
-and liver ﬁbrosis risk stratiﬁcation of peo-
-ple with prediabetes or type 2 diabetes is
+and liver ﬁbrosis risk stratiﬁcation of people with prediabetes or type 2 diabetes is
 shown in Fig. 4.2. A screening strategy
-relying on elevated plasma aminotrans-
-ferases >40 units/L would miss most in-
-dividuals with MASH in these settings, as
+relying on elevated plasma aminotransferases >40 units/L would miss most individuals with MASH in these settings, as
 at-risk MASH with clinically signiﬁcant
 ﬁbrosis ($F2) is frequently observed
 with plasma aminotransferases below the
 commonly used cutoff of 40 units/L
-(182–184,189,218,219). The American Col-
-lege of Gastroenterology considers the
+(182–184,189,218,219). The American College of Gastroenterology considers the
 upper limit of normal ALT levels to be
 29–33 units/L for male individuals and
 19–25 units/L for female individuals (220),
-as higher levels are associated with in-
-creased liver-related mortality.The FIB-4 es-
-timates the risk of hepatic cirrhosis and is
+as higher levels are associated with increased liver-related mortality.The FIB-4 estimates the risk of hepatic cirrhosis and is
 calculated from the computation of age,
 plasma aminotransferases (AST and ALT),
 and platelet count (mdcalc.com/calc/2200/
 ﬁbrosis-4-ﬁb-4-index-liver-ﬁbrosis). A value
-of <1.3 is considered low riskof having ad-
-vanced ﬁbrosis (F3–F4) and for developing
-adverse liver outcomes, while $1.3 is con-
-sidered as having a higher probability of
+of <1.3 is considered low riskof having advanced ﬁbrosis (F3–F4) and for developing
+adverse liver outcomes, while $1.3 is considered as having a higher probability of
 at-risk MASH clinically signiﬁcant ﬁbrosis
 ($F2) and increased risk of adverse liver
 outcomes. A value of >2.67 confers a high
 risk of having advanced ﬁbrosis (F3–F4),
-and referral to the liver specialist is war-
-ranted without additional testing. FIB-4
+and referral to the liver specialist is warranted without additional testing. FIB-4
 predicts changes over time in hepatic ﬁ-
 brosis (221,222) and allows risk stratiﬁ-
 cation of individuals in terms of future
@@ -2499,8 +2032,7 @@ make it the initial test of choice (Fig. 4.2).
 FIB-4 has not been validated in pediatric
 populations or in adults aged <35 years.
 In people with diabetes $65 years of age,
-higher cutoffs for FIB-4 have been recom-
-mended (1.9–2.0 rather than $1.3) (226).
+higher cutoffs for FIB-4 have been recommended (1.9–2.0 rather than $1.3) (226).
 In people with a FIB-4 $1.3, there is
 need for additional risk stratiﬁcation with
 a liver stiffness measurement (LSM) by
@@ -2509,31 +2041,22 @@ second nonproprietary diagnostic panel is
 not recommended (e.g., MASLD ﬁbrosis
 score and others), as they generally do not
 perform better than FIB-4 (181,184,224).
-Transient elastography (LSM) is the best-
-validated imaging technique for ﬁbrosis
-risk stratiﬁcation, and it predicts future cir-
-rhosis and all-cause mortality in MASLD
+Transient elastography (LSM) is the bestvalidated imaging technique for ﬁbrosis
+risk stratiﬁcation, and it predicts future cirrhosis and all-cause mortality in MASLD
 (205,206,227). An LSM value of <8.0 kPa
 has a good negative predictive value
 to exclude advanced ﬁbrosis ($F3–F4)
 (228–230) and indicates lower risk for
-clinically signiﬁcant ﬁbrosis. Such individ-
-uals with prediabetes or type 2 diabetes
+clinically signiﬁcant ﬁbrosis. Such individuals with prediabetes or type 2 diabetes
 can be followed in nonspecialty clinics
 with repeat surveillance testing every
-$2 years, although the precise time in-
-terval remains to be established. If the
+$2 years, although the precise time interval remains to be established. If the
 LSM is $8.0 kPa, the risk for advanced ﬁ-
-brosis ($F3–F4) is higher and such individ-
-uals should be referred to the hepatologist
+brosis ($F3–F4) is higher and such individuals should be referred to the hepatologist
 (181,189,205,206) within the framework
 of an interprofessional team (231–233).
-FIB-4 followed by LSM helps stratify peo-
-ple with diabetes by risk level and mini-
-mize specialty referrals (227,234–237) (Fig.
-4.2). Given the lack of widespread avail-
-ability of LSM, the ELF test is a good alter-
-native (238). Individuals with ELF <9.8 are
+FIB-4 followed by LSM helps stratify people with diabetes by risk level and minimize specialty referrals (227,234–237) (Fig.
+4.2). Given the lack of widespread availability of LSM, the ELF test is a good alternative (238). Individuals with ELF <9.8 are
 considered at low risk for adverse liver
 outcomes. Individuals with ELF $9.8 are
 considered at high risk of having MASH
@@ -2593,11 +2116,8 @@ Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
 therefore are at risk for adverse liver
-outcomes (181,217). They should be re-
-ferred to a gastroenterologist or hepa-
-tologist. The optimal cutoff for clinical
-use of ELF in primary care and endocri-
-nology settings is evolving (239–242).
+outcomes (181,217). They should be referred to a gastroenterologist or hepatologist. The optimal cutoff for clinical
+use of ELF in primary care and endocrinology settings is evolving (239–242).
 An ELF <9.8 suggests an individual is at
 low risk of advanced liver ﬁbrosis and
 may be followed in the nonspecialty
@@ -2607,40 +2127,28 @@ if ELF is between 9.2 and 9.7.
 Specialists may order additional tests
 for ﬁbrosis risk stratiﬁcation in MASH
 (180,205,206,217), including magnetic
-resonance elastography (MRE) (best over-
-all performance, particularly for early
-ﬁbrosis stages) or multiparametric iron-
-corrected T1 MRI (cT1) (243) and pat-
-ented blood-based ﬁbrosis biomarkers.
-While liver biopsy remains the gold stan-
-dard for the diagnosis of MASH, its indi-
-cation is reserved to the discretion of
+resonance elastography (MRE) (best overall performance, particularly for early
+ﬁbrosis stages) or multiparametric ironcorrected T1 MRI (cT1) (243) and patented blood-based ﬁbrosis biomarkers.
+While liver biopsy remains the gold standard for the diagnosis of MASH, its indication is reserved to the discretion of
 the specialist within an interprofessional
-team approach due to high costs and po-
-tential for morbidity associated with this
+team approach due to high costs and potential for morbidity associated with this
 procedure.
 Management
 Recommendations
 4.25 Adults with type 2 diabetes or
-prediabetes, particularly with over-
-weight or obesity, who have meta-
-bolic dysfunction–associated steatotic
-liver disease (MASLD) should be rec-
-ommended lifestyle changes using an
-interprofessional approach that pro-
-motes weight loss, ideally within a
+prediabetes, particularly with overweight or obesity, who have metabolic dysfunction–associated steatotic
+liver disease (MASLD) should be recommended lifestyle changes using an
+interprofessional approach that promotes weight loss, ideally within a
 structured nutrition plan and physical
 activity program for cardiometabolic
-beneﬁts B and histological improve-
-ment. C
+beneﬁts B and histological improvement. C
 4.26 In adults with type 2 diabetes,
 MASLD, and overweight or obesity,
 consider using a glucagon-like peptide 1
 (GLP-1) receptor agonist (RA) or a
 dual glucose-dependent insulinotropic
 polypeptide (GIP) and GLP-1 RA for
-the treatment of obesity with poten-
-tial beneﬁts in MASH as an adjunctive
+the treatment of obesity with potential beneﬁts in MASH as an adjunctive
 therapy to lifestyle interventions for
 weight loss. B
 4.27a In adults with type 2 diabetes
@@ -2651,113 +2159,84 @@ a GLP-1 RA, or a dual GIP and GLP-1 RA
 is preferred for glycemic management
 because of potential beneﬁcial effects
 on MASH. B
-4.27b Combination therapy with piogli-
-tazone plus GLP-1 RA can be considered
+4.27b Combination therapy with pioglitazone plus GLP-1 RA can be considered
 for the treatment of hyperglycemia in
-adults with type 2 diabetes with biopsy-
-proven MASH or those at high risk of
-liver ﬁbrosis (identiﬁed with noninva-
-sive tests) because of potential bene-
+adults with type 2 diabetes with biopsy-proven MASH or those at high risk of
+liver ﬁbrosis (identiﬁed with noninvasive tests) because of potential bene-
 ﬁcial effects on MASH.B
 4.28 For consideration of treatment
 with a thyroid hormone receptor-b
-agonist in adults with type 2 diabe-
-tes or prediabetes with MASLD with
+agonist in adults with type 2 diabetes or prediabetes with MASLD with
 moderate (F2) or advanced (F3) liver
-ﬁbrosis on liver histology, or by a vali-
-dated imaging-based or blood-based
+ﬁbrosis on liver histology, or by a validated imaging-based or blood-based
 test, refer to a gastroenterologist or
 hepatologist with expertise in MASLD
 management. A
-4.29 Treatment initiation and monitor-
-ing should be individualized and within
+4.29 Treatment initiation and monitoring should be individualized and within
 the context of an interprofessional
-team that includes a gastroenterolo-
-gist or hepatologist, consideration of
+team that includes a gastroenterologist or hepatologist, consideration of
 individual preferences, and a careful
-shared-decision cost-beneﬁt discus-
-sion. B
+shared-decision cost-beneﬁt discussion. B
 4.30a In adults with type 2 diabetes
 and MASLD, use of glucose-lowering
 therapies other than pioglitazone
 or GLP-1 RAs may be continued as
-clinically indicated, but these ther-
-apies lack evidence of beneﬁt in
+clinically indicated, but these therapies lack evidence of beneﬁt in
 MASH. B
-4.30b Insulin therapy is the pre-
-ferred agent for the treatment of
+4.30b Insulin therapy is the preferred agent for the treatment of
 hyperglycemia in adults with type 2
-diabetes with decompensated cir-
-rhosis. C
+diabetes with decompensated cirrhosis. C
 4.31a Adults with type 2 diabetes
-and MASLD are at increased cardio-
-vascular risk; therefore, comprehen-
-sive management of cardiovascular
+and MASLD are at increased cardiovascular risk; therefore, comprehensive management of cardiovascular
 risk factors is recommended. B
 4.31b Statin therapy is safe in adults
 with type 2 diabetes and compensated
 cirrhosis from MASLD and should be
-initiated or continued for cardiovascu-
-lar risk reduction as clinically indicated.
-B In people with decompensated cir-
-rhosis, statin therapy should be used
+initiated or continued for cardiovascular risk reduction as clinically indicated.
+B In people with decompensated cirrhosis, statin therapy should be used
 with caution, and close monitoring is
 needed, given limited safety and efﬁ-
 cacy data. B
 4.32a Consider metabolic surgery in
 appropriate candidates as an option
 to treat MASH in adults with type 2
-diabetes B and to improve cardio-
-vascular outcomes. B
+diabetes B and to improve cardiovascular outcomes. B
 4.32b Metabolic surgery should be
 used with caution in adults with type 2
 diabetes with compensated cirrhosis
-from MASLD B and is not recom-
-mended in decompensated cirrhosis. B
+from MASLD B and is not recommended in decompensated cirrhosis. B
 While steatohepatitis and cirrhosis occur in
 lean people with diabetes and are believed
-to be linked to genetic predisposition, insu-
-lin resistance, and environmental factors
+to be linked to genetic predisposition, insulin resistance, and environmental factors
 (244,245), ample evidence implicates excess
 visceral fat and overall adiposity in people
-with overweight and obesity in the patho-
-genesis of the disease (246,247). Obesity
+with overweight and obesity in the pathogenesis of the disease (246,247). Obesity
 in the setting of type 2 diabetes worsens
 insulin resistance and steatohepatitis,
 promoting the development of cirrhosis
 (248). Therefore, clinicians should enact
-evidence-based interventions (as dis-
-cussed in Section 5, “Facilitating Positive
+evidence-based interventions (as discussed in Section 5, “Facilitating Positive
 Health Behaviors and Well-being to
 Improve Health Outcomes”) to promote
 healthy lifestyle change and weight loss
 for people with overweight or obesity
 and MASLD. There is consensus that a
-minimum weight loss goal of 5%, prefer-
-ably $10%, is needed to improve liver
-histology (181,205,206,217), with ﬁbro-
-sis requiring the larger weight reduction
+minimum weight loss goal of 5%, preferably $10%, is needed to improve liver
+histology (181,205,206,217), with ﬁbrosis requiring the larger weight reduction
 to promote change (249,250). However,
 there is signiﬁcant individual variability in
-histological outcomes with weight loss. In-
-dividualized, structured weight loss and
+histological outcomes with weight loss. Individualized, structured weight loss and
 exercise programs offer greater beneﬁt
 than standard counseling in people with
 MASLD (251).
 Dietary recommendations to induce
 an energy deﬁcit are not different from
 those for people with diabetes with
-obesity without MASLD and should in-
-clude a reduction of macronutrient con-
-tent, limiting saturated fat, starch, and
+obesity without MASLD and should include a reduction of macronutrient content, limiting saturated fat, starch, and
 added sugar, with adoption of healthier
-eating patterns. The Mediterranean eat-
-ing pattern has the best evidence for im-
-proving liver and cardiometabolic health
+eating patterns. The Mediterranean eating pattern has the best evidence for improving liver and cardiometabolic health
 (205,215–217,251). Both aerobic and
-resistance training improve MASLD in pro-
-portion to treatment engagement and in-
-tensity of the program (252). Obesity
+resistance training improve MASLD in proportion to treatment engagement and intensity of the program (252). Obesity
 pharmacotherapy may assist with weight
 loss in the context of lifestyle modiﬁcation
 if not achieved by lifestyle modiﬁcation
@@ -2777,11 +2256,9 @@ higher risk of disease progression and
 liver-related mortality (185,204,253), and
 the lack of pharmacological treatments
 once cirrhosis is established (254,255),
-optimizing the pharmacological manage-
-ment of hyperglycemia and obesity in
+optimizing the pharmacological management of hyperglycemia and obesity in
 people with type 2 diabetes and MASH
-could serve the dual purpose of address-
-ing these comorbidities while treating
+could serve the dual purpose of addressing these comorbidities while treating
 the liver disease (Fig. 4.3). Therefore,
 early diagnosis and treatment of MASLD
 offers the best opportunity for cirrhosis
@@ -2791,12 +2268,10 @@ been shown to be potentially effective
 to treat steatohepatitis (205,256–259) and
 to slow ﬁbrosis progression (260–262).
 They may also decrease CVD (257), which
-is the number one cause of death in peo-
-ple with type 2 diabetes and MASLD
+is the number one cause of death in people with type 2 diabetes and MASLD
 (210). Evidence from phase 3 clinical trials
 still are not fully published (e.g., a phase
-3 study on semaglutide, The Effect of Sem-
-aglutide in Subjects With Non-cirrhotic
+3 study on semaglutide, The Effect of Semaglutide in Subjects With Non-cirrhotic
 Non- alcoholic Steatohepatitis [ESSENSE]
 trial, is predicted to be published in 2025)
 (263), and no glucose-lowering or weight
@@ -2804,62 +2279,45 @@ management medication is FDA approved for
 the treatment of MASH.The recommendation
 to treat hyperglycemia with GLP-1 RAs and/or
 pioglitazone in people with type 2 diabetes
-and MASLD is based on consistent histo-
-logical beneﬁt for steatohepatitis in sev-
-eral phase 2 RCTs with GLP-1 RAs and
+and MASLD is based on consistent histological beneﬁt for steatohepatitis in several phase 2 RCTs with GLP-1 RAs and
 with pioglitazone (264–268) compared
 with no beneﬁt with metformin or other
 glucose-lowering medications in MASH
 (181,205,206).
 Pioglitazone improves glucose and lipid
 metabolism and reverses steatohepatitis
-in people with prediabetes or type 2 dia-
-betes (261,264,265) and even in individu-
-als without diabetes (266–268) (Fig. 4.3).
+in people with prediabetes or type 2 dia-betes (261,264,265) and even in individuals without diabetes (266–268) (Fig. 4.3).
 Fibrosis also improved in some trials
 (265,267). A meta-analysis (260) concluded
-that pioglitazone treatment results in reso-
-lution of MASH and may improve ﬁbrosis.
+that pioglitazone treatment results in resolution of MASH and may improve ﬁbrosis.
 Furthermore, combination therapy with
 pioglitazone plus a GLP-1 RA has been
-reported safe and effective for the treat-
-ment of hyperglycemia in adults with
+reported safe and effective for the treatment of hyperglycemia in adults with
 type 2 diabetes (269–272) as well as in
-reducing hepatic steatosis (269,271), sug-
-gesting additive beneﬁt in individuals with
+reducing hepatic steatosis (269,271), suggesting additive beneﬁt in individuals with
 MASLD. It is important to note that these
 studies are based on phase 2 clinical trials
-and await further phase 3 evidence. How-
-ever, these plans are attractive because
+and await further phase 3 evidence. However, these plans are attractive because
 they offer potential beneﬁt compared
 with lack of histological beneﬁt (or clinical
-trial data) from other oral glucose-lower-
-ing therapies in MASLD. In the context of
+trial data) from other oral glucose-lowering therapies in MASLD. In the context of
 treating hyperglycemia in people with
 type 2 diabetes with MASLD, where the
-low cost of pioglitazone and any liver im-
-provement would be an added beneﬁt to
+low cost of pioglitazone and any liver improvement would be an added beneﬁt to
 glycemic management, these plans would
-be potentially cost-effective for the treat-
-ment of MASLD (273,274). Vitamin E may
+be potentially cost-effective for the treatment of MASLD (273,274). Vitamin E may
 be beneﬁcial for the treatment of MASH
-in people without diabetes (266). How-
-ever, in people with type 2 diabetes, vita-
-min E monotherapy was found to be
+in people without diabetes (266). However, in people with type 2 diabetes, vitamin E monotherapy was found to be
 ineffective in a small RCT (261), and it did
 not seem to enhance pioglitazone’s efﬁ-
-cacy when used in combination, as re-
-ported in an earlier trial in this population
+cacy when used in combination, as reported in an earlier trial in this population
 (265). Pioglitazone causes dose-dependent
 weight gain (15 mg/day, mean weight
 gain of 1–2%; 45 mg/day, mean weight
 gain of 3–5%), which can be blunted or
-reversed if combined with SGLT2 inhibi-
-tors or GLP-1 RAs (257,271,272,275).
+reversed if combined with SGLT2 inhibitors or GLP-1 RAs (257,271,272,275).
 Pioglitazone increases fracture risk, may
-promote heart failure if used in individu-
-als with preexisting congestive heart fail-
-ure, and may increase the risk of bladder
+promote heart failure if used in individuals with preexisting congestive heart failure, and may increase the risk of bladder
 cancer, although this remains controversial
 (181,205,206,257,258).
 GLP-1 RAs are effective at inducing
@@ -2955,20 +2413,14 @@ RCT reported that liraglutide improved
 some features of MASH and may delay
 ﬁbrosis progression (276). Subcutaneous
 semaglutide treatment in 320 people
-with MASH (62% having type 2 diabe-
-tes) led to resolution of steatohepatitis
+with MASH (62% having type 2 diabetes) led to resolution of steatohepatitis
 without worsening of ﬁbrosis in 59% of
-individuals at the higher dose (equiva-
-lent to 2.4 mg/week semaglutide) com-
-pared with 17% in the placebo group
-(P < 0.001) (262). Cumulatively, sema-
-glutide did not signiﬁcantly affect the
+individuals at the higher dose (equivalent to 2.4 mg/week semaglutide) compared with 17% in the placebo group
+(P < 0.001) (262). Cumulatively, semaglutide did not signiﬁcantly affect the
 stage of liver ﬁbrosis in this group of
 people but, over 72 weeks, slowed the
 progression of liver ﬁbrosis (4.9% with
-the GLP-1 RA at the highest dose com-
-pared with 18.8% on placebo). Tirzepa-
-tide is a dual GIP and GLP-1 RA known
+the GLP-1 RA at the highest dose compared with 18.8% on placebo). Tirzepatide is a dual GIP and GLP-1 RA known
 to reduce liver steatosis in MASLD
 (277), and a phase 2 paired-biopsy study
 of 190 adults with overweight or obesity
@@ -2976,18 +2428,14 @@ with MASH (50–60% of whom had type 2
 diabetes) recently reported that doses of 5,
 10, and 15 mg/day resulted in resolution
 of steatohepatitis without worsening of ﬁ-
-brosis in 44%, 56%, and 62% of partici-
-pants, respectively, compared with 10% of
+brosis in 44%, 56%, and 62% of participants, respectively, compared with 10% of
 participants receiving placebo (P < 0.001
-for all three comparisons) (278). Improve-
-ment of at least one ﬁbrosis stage without
+for all three comparisons) (278). Improvement of at least one ﬁbrosis stage without
 worsening of MASH occurred in 55%, 51%,
-and 61% of participants, respectively, com-
-pared with 30% of participants receiving
+and 61% of participants, respectively, compared with 30% of participants receiving
 placebo. Survodutide is a dual GLP-1 and
 glucagon RA that is in development, and a
-phase 2 paired-biopsy trial recently re-
-ported beneﬁt in MASH (279). In summary,
+phase 2 paired-biopsy trial recently reported beneﬁt in MASH (279). In summary,
 GLP-1–based therapies and/or pioglitazone is
 recommended to treat type 2 diabetes in
 adults with MASH based on histological
@@ -2997,91 +2445,62 @@ with no beneﬁt with metformin or
 other glucose-lowering or weight loss
 medications. Within the context of their
 approved indication (e.g., obesity or type 2
-diabetes), these medications are cost-
-effective to treat the comorbidity, while
-potentially improving MASH, which be-
-comes an added beneﬁt.
+diabetes), these medications are cost-effective to treat the comorbidity, while
+potentially improving MASH, which becomes an added beneﬁt.
 SGLT2 inhibitors (280–282) and insulin
-(258) reduce hepatic steatosis, but their ef-
-fects on steatohepatitis remain unknown.
+(258) reduce hepatic steatosis, but their effects on steatohepatitis remain unknown.
 The use of glucose-lowering agents other
 than pioglitazone or GLP-1 RAs may be
 continued in individuals with type 2
-diabetes and MASLD for glycemic man-
-agement, as clinically indicated. However,
-these agents have either failed to im-
-prove steatohepatitis in paired-biopsy
+diabetes and MASLD for glycemic management, as clinically indicated. However,
+these agents have either failed to improve steatohepatitis in paired-biopsy
 studies (metformin) or have no RCTs with
-liver histological end points (i.e., sulfonyl-
-ureas, glitinides, dipeptidyl peptidase 4
+liver histological end points (i.e., sulfonylureas, glitinides, dipeptidyl peptidase 4
 inhibitors, or acarbose).
-Resmetirom is a thyroid hormone re-
-ceptor-b agonist approved by the FDA
+Resmetirom is a thyroid hormone receptor-b agonist approved by the FDA
 for the treatment of adults with MASLD
 with moderate (F2) or advanced (F3)
-liver ﬁbrosis on liver histology or a vali-
-dated imaging- or blood-based test. In a
+liver ﬁbrosis on liver histology or a validated imaging- or blood-based test. In a
 phase 3 RCT, resmetirom for 52 weeks in
 966 adults at the highest dose of 100 mg
 (or placebo) met the primary end point
 of MASH resolution without worsening
-of ﬁbrosis in 29.9% of participants com-
-pared with 9.7% on placebo (P < 0.001)
+of ﬁbrosis in 29.9% of participants compared with 9.7% on placebo (P < 0.001)
 (283). Fibrosis improved in up to 25.9%
-and 14.2%, respectively (P < 0.001). Nau-
-sea, vomiting, and diarrhea occurred
-more often with resmetirom. The gastro-
-intestinal side effects are dose dependent
+and 14.2%, respectively (P < 0.001). Nausea, vomiting, and diarrhea occurred
+more often with resmetirom. The gastrointestinal side effects are dose dependent
 and improve with continued treatment.
 Resmetirom decreased free thyroxine (T4)
-levels by 20% and increased sex hor-
-mone-binding protein levels two- to three-
-fold. Although a recent review of the data
+levels by 20% and increased sex hormone-binding protein levels two- to threefold. Although a recent review of the data
 concluded that there is little concern
-about these changes, long-term postmar-
-keting data must be collected (284,285).
+about these changes, long-term postmarketing data must be collected (284,285).
 Guidance by the American Association for
 the Study of Liver Diseases (AASLD) about
-optimal individual identiﬁcation for treat-
-ment, safety, and long-term monitoring
+optimal individual identiﬁcation for treatment, safety, and long-term monitoring
 has recently been published (286). This is
-especially relevant because hypothyroid-
-ism and hypogonadism are more preva-
-lent in people with MASLD than in the
-general population (181,205), and clini-
-cians should monitor all individuals with
+especially relevant because hypothyroidism and hypogonadism are more prevalent in people with MASLD than in the
+general population (181,205), and clinicians should monitor all individuals with
 MASLD for symptoms of endocrine deﬁ-
 ciency and manage according to clinical
-practice guidelines. Per its label, candi-
-dates for resmetirom treatment are those
-with MASLD and moderate (F2) to ad-
-vanced (F3) liver ﬁbrosis but not with cir-
-rhosis or other active liver disease (i.e.,
+practice guidelines. Per its label, candidates for resmetirom treatment are those
+with MASLD and moderate (F2) to advanced (F3) liver ﬁbrosis but not with cirrhosis or other active liver disease (i.e.,
 alcohol-related liver disease, autoimmune
 hepatitis, or primary biliary cholangitis) or
-unmanaged hypothyroidism or hyperthy-
-roidism. Given complexities associated
+unmanaged hypothyroidism or hyperthyroidism. Given complexities associated
 with selection of an individual for therapy,
-drug cost, and treatment monitoring, ther-
-apy should be individualized and initiated
+drug cost, and treatment monitoring, therapy should be individualized and initiated
 by a hepatologist or gastroenterologist
-with expertise in MASH within an interpro-
-fessional team.
+with expertise in MASH within an interprofessional team.
 Insulin is the preferred glucose-lowering
 agent for the treatment of hyperglycemia
-in adults with type 2 diabetes with decom-
-pensated cirrhosis given the lack of robust
+in adults with type 2 diabetes with decompensated cirrhosis given the lack of robust
 evidence about the safety and efﬁcacy of
 oral agents and noninsulin injectables (i.e.,
 GLP-1 RAs and dual GIP and GLP-1 RAs)
 (255), although a recent 48-week study
-suggested that GLP-1 RAs are safe in indi-
-viduals with MASH and compensated cir-
-rhosis (287).
+suggested that GLP-1 RAs are safe in individuals with MASH and compensated cirrhosis (287).
 Metabolic surgery leading to sustained
-weight loss and improvement of type 2 di-
-abetes can improve MASH and cardiome-
-tabolic health, altering the natural history
+weight loss and improvement of type 2 diabetes can improve MASH and cardiometabolic health, altering the natural history
 of the disease (288). Meta-analyses report
 that 70–80% of people have improvement
 in hepatic steatosis, 50–75% of people
@@ -3094,34 +2513,25 @@ that currently metabolic surgery is not
 indicated solely for treatment of MASH.
 Given that many individuals with MASH
 have metabolic risks (type 2 diabetes
-and obesity) that are indications for met-
-abolic surgery, the improvement in liver
+and obesity) that are indications for metabolic surgery, the improvement in liver
 health is expected, but surgical indication
 should follow current practice guidelines.
 Metabolic surgery should be used with
 caution in individuals with compensated
-cirrhosis (i.e., asymptomatic stage of cir-
-rhosis without associated liver complica-
-tions), but with experienced surgeons the
+cirrhosis (i.e., asymptomatic stage of cirrhosis without associated liver complications), but with experienced surgeons the
 risk of hepatic decompensation is similar
 to that for individuals with less advanced
 liver disease. Because of the paucity of
-safety and outcome data, metabolic sur-
-gery is not recommended in individuals
-with decompensated cirrhosis (i.e., cir-
-rhosis stage with complications such as
-variceal hemorrhage, ascites, hepatic en-
-cephalopathy, or jaundice) who also have
-a much higher risk of postoperative devel-
-opment of these liver-related complica-
-tions (181,205,206).
+safety and outcome data, metabolic surgery is not recommended in individuals
+with decompensated cirrhosis (i.e., cirrhosis stage with complications such as
+variceal hemorrhage, ascites, hepatic encephalopathy, or jaundice) who also have
+a much higher risk of postoperative development of these liver-related complications (181,205,206).
 Adults with type 2 diabetes and MASLD
 are at an increased risk of CVD and
 require comprehensive management of
 cardiovascular risk factors (181,205,206).
 Within an interprofessional approach,
-statin therapy should be initiated or con-
-tinued for cardiovascular risk reduction as
+statin therapy should be initiated or continued for cardiovascular risk reduction as
 clinically indicated. Overall, its use appears
 to be safe in adults with type 2 diabetes
 and MASH, including in the presence of
@@ -3133,8 +2543,7 @@ S77
 ©AmericanDiabetesAssociation
 
 even suggest that statin use in people
-with chronic liver disease may reduce epi-
-sodes of hepatic decompensation and/or
+with chronic liver disease may reduce episodes of hepatic decompensation and/or
 overall mortality (291,292). Statin therapy
 is not recommended in decompensated
 cirrhosis given limited safety and efﬁcacy
@@ -3146,86 +2555,59 @@ cantly higher (4- to 10-fold) with obesity,
 especially with central obesity (293) (see
 Section 5, “Facilitating Positive Health
 Behaviors and Well-being to Improve
-Health Outcomes”). The prevalence of ob-
-structive sleep apnea in the population
+Health Outcomes”). The prevalence of obstructive sleep apnea in the population
 with type 2 diabetes may be as high as
-23%, and the prevalence of any sleep-di-
-sordered breathing may be as high as 58%
-(294,295). In participants with obesity en-
-rolled in the Look AHEAD trial, the preva-
-lence exceeded 80% (296). Obstructive
-sleep apnea should be evaluated in indi-
-viduals with suggestive symptoms (e.g.,
+23%, and the prevalence of any sleep-disordered breathing may be as high as 58%
+(294,295). In participants with obesity enrolled in the Look AHEAD trial, the prevalence exceeded 80% (296). Obstructive
+sleep apnea should be evaluated in individuals with suggestive symptoms (e.g.,
 excessive daytime sleepiness, snoring,
 and witnessed apnea) (297). Sleep apnea
-treatment (lifestyle modiﬁcation, continu-
-ous positive airway pressure, oral applian-
-ces, and surgery) signiﬁcantly improves
-quality of life and blood pressure man-
-agement. Recently, two phase 3 random-
-ized trials found that among adults with
-obesity and moderate-to-severe obstruc-
-tive sleep apnea but without diabetes,
+treatment (lifestyle modiﬁcation, continuous positive airway pressure, oral appliances, and surgery) signiﬁcantly improves
+quality of life and blood pressure management. Recently, two phase 3 randomized trials found that among adults with
+obesity and moderate-to-severe obstructive sleep apnea but without diabetes,
 treatment with the dual GIP and GLP-1
 RA tirzepatide substantially reduced sleep
 apnea severity (298). More research is
 needed to determine the effects of GLP-1
-and dual GIP and GLP-1 RAs on sleep ap-
-nea in people with diabetes.
+and dual GIP and GLP-1 RAs on sleep apnea in people with diabetes.
 Pancreatitis
-Diabetes is linked to diseases of the exo-
-crine pancreas, such as pancreatitis, which
+Diabetes is linked to diseases of the exocrine pancreas, such as pancreatitis, which
 may disrupt the global architecture or
 physiology of the pancreas, often resulting
-in both exocrine and endocrine dysfunc-
-tion. Up to half of individuals with diabetes
-may have some degree of impaired exo-
-crine pancreas function (299). People with
+in both exocrine and endocrine dysfunction. Up to half of individuals with diabetes
+may have some degree of impaired exocrine pancreas function (299). People with
 diabetes are at an approximately twofold
 higher risk of developing acute pancreatitis
 (300).
-Conversely, prediabetes and/or diabe-
-tes has been found to develop in approx-
-imately one-third of individuals after an
+Conversely, prediabetes and/or diabetes has been found to develop in approximately one-third of individuals after an
 episode of acute pancreatitis (301); thus,
 the relationship is likely bidirectional.
-Postpancreatitis diabetes may include ei-
-ther new-onset disease or previously
+Postpancreatitis diabetes may include either new-onset disease or previously
 unrecognized diabetes (302). Studies of
 individuals treated with incretin-based
 therapies for diabetes have also reported
-that pancreatitis may occur more fre-
-quently with these medications, but re-
-sults have been mixed and causality has
+that pancreatitis may occur more frequently with these medications, but results have been mixed and causality has
 not been established (303–306).
 Islet autotransplantation should be
 considered for individuals requiring total
 pancreatectomy for medically refractory
-chronic pancreatitis to prevent postsur-
-gical diabetes. Approximately one-third
-of individuals undergoing total pancrea-
-tectomy with islet autotransplantation
+chronic pancreatitis to prevent postsurgical diabetes. Approximately one-third
+of individuals undergoing total pancreatectomy with islet autotransplantation
 are insulin free 1 year postoperatively,
 and observational studies from different
 centers have demonstrated islet graft
 function up to a decade after the surgery
-in some individuals (307–311). Both per-
-sonal factors for the individual with dia-
-betes and disease factors should be
+in some individuals (307–311). Both personal factors for the individual with dia-betes and disease factors should be
 carefully considered when deciding the
 indications and timing of this surgery.
 Surgeries should be performed in skilled
-facilities that have demonstrated exper-
-tise in islet autotransplantation.
+facilities that have demonstrated expertise in islet autotransplantation.
 Sensory Impairment
-Hearing impairment, both in high-fre-
-quency and low- to midfrequency ranges,
+Hearing impairment, both in high-frequency and low- to midfrequency ranges,
 is more common in people with diabetes
-than in those without, with stronger as-
-sociations found in studies of younger
+than in those without, with stronger associations found in studies of younger
 people (312). Proposed pathophysiologic
-mechanisms include the combined contri-
-butions of hyperglycemia and oxidative
+mechanisms include the combined contributions of hyperglycemia and oxidative
 stress with cochlear microangiopathy and
 auditory neuropathy (313). In a National
 Health and Nutrition Examination Survey
@@ -3233,23 +2615,17 @@ Health and Nutrition Examination Survey
 was about twice as prevalent in people
 with diabetes as in those without, after
 adjusting for age and other risk factors for
-hearing impairment (314). Low HDL cho-
-lesterol, coronary heart disease, periph-
-eral neuropathy, and general poor health
+hearing impairment (314). Low HDL cholesterol, coronary heart disease, peripheral neuropathy, and general poor health
 have been reported as risk factors for
-hearing impairment for people with dia-
-betes, but an association of hearing loss
+hearing impairment for people with dia-betes, but an association of hearing loss
 with glycemia has not been consistently
 observed (315). In the DCCT/EDIC cohort,
 increases in the time-weighted mean A1C
 was associated with increased risk of
 hearing impairment when tested after
-long-term (>20 years) follow-up, with ev-
-ery 10% increase in A1C leading to 19%
-high-frequency impairment (316). Impair-
-ment in smell, but not taste, has also
-been reported in individuals with diabe-
-tes (317).
+long-term (>20 years) follow-up, with every 10% increase in A1C leading to 19%
+high-frequency impairment (316). Impairment in smell, but not taste, has also
+been reported in individuals with diabetes (317).
 References
 1. Northwood M, Shah AQ, Abeygunawardena
 C, Garnett A, Schumacher C. Care coordination of
@@ -3282,8 +2658,7 @@ N Engl J Med 1993;329:977–986
 7. Lachin JM, Genuth S, Nathan DM, Zinman B,
 Rutledge BN; DCCT/EDIC Research Group. Effect of
 glycemic exposure on the risk of microvascular
-complications in the diabetes control and comp-
-lications trial–revisited. Diabetes 2008;57:995–1001
+complications in the diabetes control and complications trial–revisited. Diabetes 2008;57:995–1001
 8. White NH, Cleary PA, Dahms W, Goldstein D,
 Malone J, Tamborlane WV. Diabetes Control
 and Complications Trial (DCCT)/Epidemiology of
@@ -3298,9 +2673,7 @@ Improving quality outcomes: the value of diabetes
 care and education specialists. Clin Diabetes 2022;
 40:356–365
 10. Nathan DM, Bayless M, Cleary P, et al.; DCCT/
-EDIC Research Group. Diabetes control and com-
-plications trial/epidemiology of diabetes inter-
-ventions and complications study at 30 years:
+EDIC Research Group. Diabetes control and complications trial/epidemiology of diabetes interventions and complications study at 30 years:
 advances and contributions. Diabetes 2013;62:
 3976–3986
 11. Anderson RM, Funnell MM. Compliance and
@@ -3310,10 +2683,8 @@ care. Diabetes Educ 2000;26:597–604
 associated with diabetes self-management across
 race/ethnicity and health literacy? Diabetes Care
 2006;29:823–829
-13. King DK, Glasgow RE, Toobert DJ, et al. Self-
-efﬁcacy, problem solving, and social-environmental
-support are associated with diabetes self-
-management behaviors. Diabetes Care 2010;33:
+13. King DK, Glasgow RE, Toobert DJ, et al. Self-efﬁcacy, problem solving, and social-environmental
+support are associated with diabetes self-management behaviors. Diabetes Care 2010;33:
 751–753
 S78
 Comprehensive Medical Evaluation and Assessment of Comorbidities
@@ -3362,9 +2733,7 @@ systematic review and meta-analysis. J Am Heart
 Assoc 2021;10:e019636
 22. Grohskopf LA, Ferdinands JM, Blanton LH,
 Broder KR, Loehr J. Prevention and control of
-seasonal inﬂuenza with vaccines: recommen-
-dations of the Advisory Committee on Immuni-
-zation Practices-United States, 2024-25 inﬂuenza
+seasonal inﬂuenza with vaccines: recommendations of the Advisory Committee on Immunization Practices-United States, 2024-25 inﬂuenza
 season. MMWR Recomm Rep 2024;73:1–25
 23. Kornum JB, Thomsen RW, Riis A, Lervang H-H,
 Schønheyder HC, Sørensen HT. Diabetes, glycemic
@@ -3397,11 +2766,9 @@ study. J Gen Intern Med 2012;27:1674–1681
 29. Nederstigt C, Uitbeijerse BS, Janssen LGM,
 Corssmit EPM, de Koning EJP, Dekkers OM.
 Associated auto-immune disease in type 1
-diabetes patients: a systematic review and meta-
-analysis. Eur J Endocrinol 2019;180:135–144
+diabetes patients: a systematic review and meta-analysis. Eur J Endocrinol 2019;180:135–144
 30. De Block CE, D, Leeuw IH, V, Gaal LF. High
-prevalence of manifestations of gastric auto-
-immunity in parietal cell antibody-positive type 1
+prevalence of manifestations of gastric autoimmunity in parietal cell antibody-positive type 1
 (insulin-dependent) diabetic patients. The Belgian
 Diabetes Registry. J Clin Endocrinol Metab 1999;
 84:4062–4067
@@ -3430,11 +2797,9 @@ practice update on diagnosis and monitoring of
 celiac disease-changing utility of serology and
 histologic measures: expert review. Gastroenterology
 2019;156:885–889
-37. Cauley JA, Hochberg MC, Lui L-Y, et al. Long-
-term risk of incident vertebral fractures. JAMA
+37. Cauley JA, Hochberg MC, Lui L-Y, et al. Long-term risk of incident vertebral fractures. JAMA
 2007;298:2761–2767
-38. Kanis JA, Johnell O, De Laet C, et al. A meta-
-analysis of previous fracture and subsequent
+38. Kanis JA, Johnell O, De Laet C, et al. A meta-analysis of previous fracture and subsequent
 fracture risk. Bone 2004;35:375–382
 39. Pedersen AB, Ehrenstein V, Szepligeti SK,
 et
@@ -3518,8 +2883,7 @@ cohort. J Clin Endocrinol Metab 2016;101:4489–
 4496
 55. Vavanikunnel J, Charlier S, Becker C, et al.
 Association between glycemic control and risk of
-fracture in diabetic patients: a nested case-
-control study. J Clin Endocrinol Metab 2019;
+fracture in diabetic patients: a nested case-control study. J Clin Endocrinol Metab 2019;
 104:1645–1654
 56. Strotmeyer ES, Cauley JA, Schwartz AV, et al.
 Nontraumatic fracture risk with diabetes mellitus and
@@ -3555,8 +2919,7 @@ Endocrinol Metab 2015;100:4059–4066
 61. Hidayat K, Du X, Wu M-J, Shi B-M. The use
 of metformin, insulin, sulphonylureas, and
 thiazolidinediones and the risk of fracture:
-systematic review and meta-analysis of obser-
-vational studies. Obes Rev 2019;20:1494–1503
+systematic review and meta-analysis of observational studies. Obes Rev 2019;20:1494–1503
 62. Piccoli A, Cannata F, Strollo R, et al. Sclerostin
 regulation,
 microarchitecture,
@@ -3667,8 +3030,7 @@ teriparatide
 on
 fracture reduction in patients with osteoporosis
 and comorbidities or risk factors for fractures:
-integrated analysis of 4 prospective obser-
-vational studies. Bone 2018;116:58–66
+integrated analysis of 4 prospective observational studies. Bone 2018;116:58–66
 81. Schwartz
 AV,
 Pavo
@@ -3697,8 +3059,7 @@ Romosozumab treatment in postmenopausal
 women with osteoporosis. N Engl J Med 2016;
 375:1532–1543
 85. Conley RB, Adib G, Adler RA, et al. Secondary
-fracture prevention: consensus clinical recom-
-mendations from a multistakeholder coalition. J
+fracture prevention: consensus clinical recommendations from a multistakeholder coalition. J
 Bone Miner Res 2020;35:36–52
 86. Hofbauer LC, Rachner TD. More DATA to
 guide sequential osteoporosis therapy. Lancet
@@ -3707,16 +3068,12 @@ guide sequential osteoporosis therapy. Lancet
 Fracture risk in diabetic elderly men: the MrOS
 study. Diabetologia 2014;57:2057–2065
 88. Hidayat K, Du X, Shi B-M. Risk of fracture
-with dipeptidyl peptidase-4 inhibitors, glucagon-
-like peptide-1 receptor agonists, or sodium-
-glucose cotransporter-2 inhibitors in real-world
+with dipeptidyl peptidase-4 inhibitors, glucagon-like peptide-1 receptor agonists, or sodium-glucose cotransporter-2 inhibitors in real-world
 use: systematic review and meta-analysis of
 observational studies. Osteoporos Int 2019;30:
 1923–1940
 89. Chai S, Liu F, Yang Z, et al. Risk of fracture
-with dipeptidyl peptidase-4 inhibitors, glucagon-
-like peptide-1 receptor agonists, or sodium-
-glucose cotransporter-2 inhibitors in patients
+with dipeptidyl peptidase-4 inhibitors, glucagon-like peptide-1 receptor agonists, or sodium-glucose cotransporter-2 inhibitors in patients
 with type 2 diabetes mellitus: a systematic
 review and network meta-analysis combining
 177 randomized controlled trials with a median
@@ -3738,10 +3095,8 @@ with type 2 diabetes mellitus. J Clin Endocrinol
 Metab 2016;101:157–166
 93. Perkovic V, Jardine MJ, Neal B, et al.;
 CREDENCE Trial Investigators. Canagliﬂozin and
-renal outcomes in type 2 diabetes and nephro-
-pathy. N Engl J Med 2019;380:2295–2306
-94. Neal B, Perkovic V, Matthews DR. Can-
-agliﬂozin and cardiovascular and renal events in
+renal outcomes in type 2 diabetes and nephropathy. N Engl J Med 2019;380:2295–2306
+94. Neal B, Perkovic V, Matthews DR. Canagliﬂozin and cardiovascular and renal events in
 type 2 diabetes. N Engl J Med 2017;377:2099
 95. Li X, Li T, Cheng Y, et al. Effects of SGLT2
 inhibitors on fractures and bone mineral density
@@ -3787,8 +3142,7 @@ community: the Hisayama study. Neurology 2011;
 106. Hanyu H. Diabetes-related dementia. Adv
 Exp Med Biol 2019;1128:147–160
 107. Gudala K, Bansal D, Schifano F, Bhansali A.
-Diabetes mellitus and risk of dementia: a meta-
-analysis of prospective observational studies. J
+Diabetes mellitus and risk of dementia: a meta-analysis of prospective observational studies. J
 Diabetes Investig 2013;4:640–650
 108. Tang X, Cardoso MA, Yang J, Zhou J-B, Simo
 R. Impact of intensive glucose control on brain
@@ -3797,8 +3151,7 @@ health: meta-analysis of cumulative data from
 Diabetes Ther 2021;12:765–779
 109. Cukierman-Yaffe T, Gerstein HC, Williamson
 JD, et al.; Action to Control Cardiovascular Risk in
-Diabetes-Memory in Diabetes (ACCORD-MIND) In-
-vestigators. Relationship between baseline glycemic
+Diabetes-Memory in Diabetes (ACCORD-MIND) Investigators. Relationship between baseline glycemic
 control and cognitive function in individuals with
 type 2 diabetes and other cardiovascular risk factors:
 S80
@@ -3819,8 +3172,7 @@ randomised open-label substudy. Lancet Neurol
 Sociodemographic,
 clinical,
 and
-treatment-
-related factors associated with hyperglycemic
+treatment-related factors associated with hyperglycemic
 crises among adults with type 1 or type 2
 diabetes in the US from 2014 to 2020. JAMA
 Netw Open 2021;4:e2123471
@@ -3852,8 +3204,7 @@ Communities (ARIC) cohort study. Diabetologia
 2018;61:1956–1965
 116. Ye M, Yang Q, Zhang L, et al. Effect of
 hypoglycemic events on cognitive function in
-individuals with type 2 diabetes mellitus: a dose-
-response meta-analysis. Front Neurol 2024;15:
+individuals with type 2 diabetes mellitus: a dose-response meta-analysis. Front Neurol 2024;15:
 1394499
 117. Mattishent
 K,
@@ -3882,8 +3233,7 @@ AS,
 El-Qaderi
 SS,
 Alkafajei A, Batayha WQ. Periodontal status of
-diabetics compared with nondiabetics: a meta-
-analysis. J Diabetes Complications 2006;20:59–68
+diabetics compared with nondiabetics: a meta-analysis. J Diabetes Complications 2006;20:59–68
 121. Casanova L, Hughes FJ, Preshaw PM.
 Diabetes and periodontal disease: a two-way
 relationship. Br Dent J 2014;217:433–437
@@ -3914,8 +3264,7 @@ Cochrane Database Syst Rev 2022;4:CD004714
 125. D’Aiuto F, Gkranias N, Bhowruth D, et al.;
 TASTE Group. Systemic effects of periodontitis
 treatment in patients with type 2 diabetes: a
-12 month, single-centre, investigator-masked, ran-
-domised trial. Lancet Diabetes Endocrinol 2018;6:
+12 month, single-centre, investigator-masked, randomised trial. Lancet Diabetes Endocrinol 2018;6:
 954–965
 126. Elangovan S, Hertzman-Miller R, Karimbux
 N, Giddon D. A framework for physician-dentist
@@ -3933,8 +3282,7 @@ J Clin Periodontol 2023;50:819–841
 periodontitis: a tale of two common interrelated
 diseases. Nat Rev Endocrinol 2011;7:738–748
 129. Christgau M, Palitzsch KD, Schmalz G,
-Kreiner U, Frenzel S. Healing response to non-
-surgical periodontal therapy in patients with
+Kreiner U, Frenzel S. Healing response to nonsurgical periodontal therapy in patients with
 diabetes mellitus: clinical, microbiological, and
 immunologic results. J Clin Periodontol 1998;25:
 112–124
@@ -3999,19 +3347,16 @@ and new treatments. Lancet Neurol 2022;21:
 922–936
 139. Selvarajah D, Kar D, Khunti K, et al. Diabetic
 peripheral neuropathy: advances in diagnosis
-and strategies for screening and early inter-
-vention. Lancet Diabetes Endocrinol 2019;7:
+and strategies for screening and early intervention. Lancet Diabetes Endocrinol 2019;7:
 938–948
 140. Fatma S, Noohu MM. Classiﬁcation of
 functionality of people with diabetic peripheral
 neuropathy based on international classiﬁcation
-of functioning, disability and health core set (ICF-
-CS) of diabetes mellitus. J Diabetes Metab Disord
+of functioning, disability and health core set (ICFCS) of diabetes mellitus. J Diabetes Metab Disord
 2020;19:213–221
 141. Zhang Y, Lazzarini PA, McPhail SM, van
 Netten JJ, Armstrong DG, Pacella RE. Global
-disability burdens of diabetes-related lower-
-extremity complications in 1990 and 2016.
+disability burdens of diabetes-related lower-extremity complications in 1990 and 2016.
 Diabetes Care 2020;43:964–974
 142. Tsai Y-H, Chuang L-L, Lee Y-J, Chiu C-J. How
 does diabetes accelerate normal aging? An
@@ -4036,8 +3381,7 @@ Schedule
 2.0).
 Accessed 26 September 2024. Available from
 https://www.who.int/standards/classiﬁcations/
-international-classiﬁcation-of-functioning-disability-
-and-health/who-disability-assessment-schedule
+international-classiﬁcation-of-functioning-disabilityand-health/who-disability-assessment-schedule
 147. Diabetes Distress Assessment and Resource
 Center. Diabetes Distress Scale (DDS). Accessed 26
 September 2024. Available from https://
@@ -4075,8 +3419,7 @@ virus on glyco-metabolic control in diabetic
 patients: a systematic review and meta-analysis.
 Acta Diabetol 2019;56:341–354
 154. Dhindsa S, Miller MG, McWhirter CL, et al.
-Testosterone concentrations in diabetic and non-
-diabetic obese men. Diabetes Care 2010;33:
+Testosterone concentrations in diabetic and non-diabetic obese men. Diabetes Care 2010;33:
 1186–1192
 diabetesjournals.org/care
 Comprehensive Medical Evaluation and Assessment of Comorbidities
@@ -4103,8 +3446,7 @@ et al., Eds. South Dartmouth, MA, MDText.com,
 2000. Available from https://www.ncbi.nlm.nih
 .gov/pubmed/25905163
 159. Allen MS, Walter EE. Erectile dysfunction:
-an umbrella review of meta-analyses of risk-
-factors, treatment, and prevalence outcomes. J
+an umbrella review of meta-analyses of riskfactors, treatment, and prevalence outcomes. J
 Sex Med 2019;16:531–541
 160. Kouidrat Y, Pizzol D, Cosco T, et al. High
 prevalence of erectile dysfunction in diabetes: a
@@ -4197,8 +3539,7 @@ diabetes: results from Diabetes MILES - Flanders.
 Diabet Med 2022;39:e14676
 174. Pyrgidis N, Mykoniatis I, Tishukov M, et al.
 Sexual dysfunction in women with end-stage
-renal disease: a systematic review and meta-
-analysis. J Sex Med 2021;18:936–945
+renal disease: a systematic review and meta-analysis. J Sex Med 2021;18:936–945
 175. Haugstvedt A, Jørgensen J, Strandberg RB,
 et al. Sexual dysfunction in women with type 1
 diabetes in Norway: a cross-sectional study on
@@ -4269,12 +3610,10 @@ e54–e56
 Alqahtani S, Henry L. Clinical proﬁles and mortality
 rates are similar
 for metabolic
-dysfunction-
-associated steatotic liver disease and non-alcoholic
+dysfunction-associated steatotic liver disease and non-alcoholic
 fatty liver disease. J Hepatol 2024;80:694–701
 189. Harrison SA, Gawrieh S, Roberts K, et al.
-Prospective evaluation of the prevalence of non-
-alcoholic fatty liver disease and steatohepatitis in
+Prospective evaluation of the prevalence of non-alcoholic fatty liver disease and steatohepatitis in
 a large middle-aged US cohort. J Hepatol 2021;
 75:284–291
 190. Castera L, Laouenan C, Vallet-Pichard A,
@@ -4307,15 +3646,13 @@ de Valk HW. Prevalence of nonalcoholic fatty liver
 disease (NAFLD) in patients with type 1 diabetes
 mellitus: a systematic review and meta-analysis. J
 Clin Endocrinol Metab 2020;105:3842–3853
-196. Cusi K, Sanyal AJ, Zhang S, et al. Non-
-alcoholic fatty liver disease (NAFLD) prevalence
+196. Cusi K, Sanyal AJ, Zhang S, et al. Non-alcoholic fatty liver disease (NAFLD) prevalence
 and its metabolic associations in patients with
 type 1 diabetes and type 2 diabetes. Diabetes
 Obes Metab 2017;19:1630–1634
 197. Ciardullo S, Perseghin G. Prevalence of
 elevated liver stiffness in patients with type 1 and
-type 2 diabetes: a systematic review and meta-
-analysis. Diabetes Res Clin Pract 2022;190:109981
+type 2 diabetes: a systematic review and meta-analysis. Diabetes Res Clin Pract 2022;190:109981
 198. Cusi K. Nonalcoholic fatty liver disease in
 diabetes: a call to action. Diabetes Spectr 2024;
 37:5–7
@@ -4334,18 +3671,15 @@ Preparing for the NASH epidemic: a call to action.
 Diabetes Care 2021;44:2162–2172
 201. Angulo P, Kleiner DE, Dam-Larsen S, et al. Liver
 ﬁbrosis, but no other histologic features, is associated
-with long-term outcomes of patients with non-
-alcoholic fatty liver disease. Gastroenterology 2015;
+with long-term outcomes of patients with non-alcoholic fatty liver disease. Gastroenterology 2015;
 149:389–397.e310
 202. Ekstedt M, Hagstr€om H, Nasr P, et al. Fibrosis
 stage is the strongest predictor for disease-speciﬁc
-mortality in NAFLD after up to 33 years of follow-
-up. Hepatology 2015;61:1547–1554
+mortality in NAFLD after up to 33 years of follow-up. Hepatology 2015;61:1547–1554
 203. Taylor RS, Taylor RJ, Bayliss S, et al.
 Association between ﬁbrosis stage and outcomes
 of patients with nonalcoholic fatty liver disease:
-a systematic review and meta-analysis. Gas-
-troenterology 2020;158:1611–1625.e1612
+a systematic review and meta-analysis. Gastroenterology 2020;158:1611–1625.e1612
 204. Sanyal AJ,Van Natta ML, Clark J, et al.; NASH
 Clinical Research Network (CRN). Prospective
 study of outcomes in adults with nonalcoholic fatty
@@ -4356,8 +3690,7 @@ of
 Clinical
 Endocrinology
 clinical
-practice guideline for the diagnosis and man-
-agement of nonalcoholic fatty liver disease in
+practice guideline for the diagnosis and management of nonalcoholic fatty liver disease in
 primary care and endocrinology clinical settings:
 co-sponsored by the American Association for the
 Study of Liver Diseases (AASLD). Endocr Pract
@@ -4371,8 +3704,7 @@ fatty liver disease. Gastroenterology 2021;161:
 Smith G, Nordestgaard BG, Tybjaerg-Hansen A,
 Stender S. Combined effect of PNPLA3, TM6SF2,
 and HSD17B13 variants on risk of cirrhosis and
-hepatocellular carcinoma in the general po-
-pulation. Hepatology 2020;72:845–856
+hepatocellular carcinoma in the general population. Hepatology 2020;72:845–856
 208. Stender S, Kozlitina J, Nordestgaard BG,
 Tybjærg-Hansen
 A,
@@ -4390,8 +3722,7 @@ Care 2018;41:372–382
 210. Duell PB,Welty FK, Miller M, et al.; American
 Heart Association Council on Arteriosclerosis,
 Thrombosis and Vascular Biology; Council on
-Hypertension; Council on the Kidney in Car-
-diovascular Disease; Council on Lifestyle and
+Hypertension; Council on the Kidney in Car-diovascular Disease; Council on Lifestyle and
 Cardiometabolic Health; and Council on Peripheral
 Vascular Disease. Nonalcoholic fatty liver disease
 and cardiovascular risk: a scientiﬁc statement from
@@ -4479,8 +3810,7 @@ and
 advanced ﬁbrosis in patients with type 2 diabetes.
 Diabetes Care 2020;43:290–297
 226. McPherson S, Hardy T, Dufour J-F, et al. Age
-as a confounding factor for the accurate non-
-invasive diagnosis of advanced NAFLD ﬁbrosis.
+as a confounding factor for the accurate non-invasive diagnosis of advanced NAFLD ﬁbrosis.
 Am J Gastroenterol 2017;112:740–751
 227. Castera L, Friedrich-Rust M, Loomba R.
 Noninvasive assessment of liver disease in
@@ -4553,8 +3883,7 @@ outcomes in the general population. JHEP Rep
 et al. Using the ELF test, FIB-4 and NAFLD ﬁbrosis
 score to screen the population for liver disease. J
 Hepatol 2023;79:277–286
-242. Zoncape M, Liguori A, Tsochatzis EA. Non-
-invasive testing and risk-stratiﬁcation in patients
+242. Zoncape M, Liguori A, Tsochatzis EA. Non-invasive testing and risk-stratiﬁcation in patients
 with MASLD. Eur J Intern Med 2024;122:11–19
 243. Andersson A, Kelly M, Imajo K, et al. Clinical
 utility of magnetic resonance imaging biomarkers
@@ -4576,13 +3905,11 @@ expert review. Gastroenterology 2022;163:764–
 nonobese patients: not so different after all.
 Hepatology 2017;65:4–7
 246. Loomba R, Friedman SL, Shulman GI.
-Mechanisms and disease consequences of non-
-alcoholic fatty liver disease. Cell 2021;184:2537–
+Mechanisms and disease consequences of non-alcoholic fatty liver disease. Cell 2021;184:2537–
 2564
 247. Cusi K. Role of obesity and lipotoxicity in
 the development of nonalcoholic steatohepatitis:
-pathophysiology and clinical implications. Gas-
-troenterology 2012;142:711–725.e716
+pathophysiology and clinical implications. Gastroenterology 2012;142:711–725.e716
 248. Schuppan
 D,
 Surabattula
@@ -4594,8 +3921,7 @@ in NASH. J Hepatol 2018;68:238–250
 Randomized controlled trial testing the effects of
 weight loss on nonalcoholic steatohepatitis.
 Hepatology 2010;51:121–129
-250. Vilar-Gomez E, Martinez-Perez Y, Calzadilla-
-Bertot L, et al. Weight loss through lifestyle
+250. Vilar-Gomez E, Martinez-Perez Y, CalzadillaBertot L, et al. Weight loss through lifestyle
 modiﬁcation signiﬁcantly reduces features of
 nonalcoholic steatohepatitis. Gastroenterology
 2015;149:367–378.e365
@@ -4685,10 +4011,8 @@ nonalcoholic steatohepatitis. N Engl J Med 2010;
 362:1675–1685
 267. Aithal GP, Thomas JA, Kaye PV, et al.
 Randomized, placebo-controlled trial of pioglitazone
-in nondiabetic subjects with nonalcoholic steato-
-hepatitis. Gastroenterology 2008;135:1176–1184
-268. Huang J-F, Dai C-Y, Huang C-F, et al. First-in-
-Asian double-blind randomized trial to assess the
+in nondiabetic subjects with nonalcoholic steatohepatitis. Gastroenterology 2008;135:1176–1184
+268. Huang J-F, Dai C-Y, Huang C-F, et al. First-inAsian double-blind randomized trial to assess the
 efﬁcacy and safety of insulin sensitizer in
 nonalcoholic steatohepatitis patients. Hepatol Int
 2021;15:1136–1147
@@ -4705,8 +4029,7 @@ pioglitazone/exenatide
 improves
 beta-cell function and produces superior glycaemic
 control compared with basal/bolus insulin in
-poorly controlled type 2 diabetes: a 3-year follow-
-up of the Qatar study. Diabetes Obes Metab
+poorly controlled type 2 diabetes: a 3-year follow-up of the Qatar study. Diabetes Obes Metab
 2020;22:2287–2294
 271. Lavynenko O, Abdul-Ghani M, Alatrach M,
 et al. Combination therapy with pioglitazone/
@@ -4725,33 +4048,28 @@ Diabetes Endocrinol 2017;5:341–354
 273. Noureddin M, Jones C, Alkhouri N, Gomez
 EV, Dieterich DT, Rinella ME; NASHNET. Screening
 for nonalcoholic fatty liver disease in persons
-with type 2 diabetes in the United States is cost-
-effective: a comprehensive cost-utility analysis.
+with type 2 diabetes in the United States is cost-effective: a comprehensive cost-utility analysis.
 Gastroenterology 2020;159:1985–1987.e1984
 274. Mahady SE, Wong G, Craig JC, George J.
 Pioglitazone and vitamin E for nonalcoholic
 steatohepatitis: a cost utility analysis. Hepatology
 2012;56:2172–2179
-275. Kovacs CS, Seshiah V, Swallow R, et al.; EMPA-
-REG PIO Trial Investigators. Empagliﬂozin improves
+275. Kovacs CS, Seshiah V, Swallow R, et al.; EMPA-REG PIO Trial Investigators. Empagliﬂozin improves
 glycaemic and weight control as add-on therapy to
 pioglitazone or pioglitazone plus metformin in
-patients with type 2 diabetes: a 24-week, ran-
-domized, placebo-controlled trial. Diabetes Obes
+patients with type 2 diabetes: a 24-week, randomized, placebo-controlled trial. Diabetes Obes
 Metab 2014;16:147–158
 276. Armstrong MJ, Gaunt P, Aithal GP, et al.;
 LEAN Trial Team. Liraglutide safety and efﬁcacy in
 patients with non-alcoholic steatohepatitis (LEAN):
-a multicentre, double-blind, randomised, placebo-
-controlled phase 2 study. Lancet 2016;387:679–
+a multicentre, double-blind, randomised, placebo-controlled phase 2 study. Lancet 2016;387:679–
 690
 277. Gastaldelli A, Cusi K, Fernandez Lando L,
 Bray R, Brouwers B, Rodrıguez A. Effect of
 tirzepatide versus insulin degludec on liver fat
 content and abdominal adipose tissue in people
 with type 2 diabetes (SURPASS-3 MRI): a
-substudy of the randomised, open-label, parallel-
-group, phase 3 SURPASS-3 trial. Lancet Diabetes
+substudy of the randomised, open-label, parallel-group, phase 3 SURPASS-3 trial. Lancet Diabetes
 Endocrinol 2022;10:393–406
 278. Loomba R, Hartman ML, Lawitz EJ, et al.;
 SYNERGY-NASH
@@ -4783,8 +4101,7 @@ placebo-controlled
 study with 8-week treatment in type 2 diabetes
 patients. Diabetes Care 2019;42:931–937
 283. Harrison SA, Bedossa P, Guy CD, et al.;
-MAESTRO-NASH Investigators. A phase 3, ran-
-domized, controlled trial of resmetirom in NASH
+MAESTRO-NASH Investigators. A phase 3, randomized, controlled trial of resmetirom in NASH
 with liver ﬁbrosis. N Engl J Med 2024;390:497–509
 284. Cusi
 K.
@@ -4802,8 +4119,7 @@ moderate to noncirrhotic advanced ﬁbrosis. Clin
 Gastroenterol Hepatol. 20 July 2024 [Epub ahead
 of print]. DOI: 10.1016/j.cgh.2024.07.003
 286. Chen VL, Morgan TR, Rotman Y, et al.
-Resmetirom therapy for metabolic dysfunction-
-associated steatotic liver disease: October 2024
+Resmetirom therapy for metabolic dysfunction-associated steatotic liver disease: October 2024
 updates to AASLD Practice Guidance. Hepatology.
 18 October 2024 [Epub ahead of print]. DOI:
 10.1097/HEP.0000000000001112
@@ -4811,8 +4127,7 @@ updates to AASLD Practice Guidance. Hepatology.
 et al.; NN9931-4492 Investigators. Semaglutide 2.4
 mg once weekly in patients with non-alcoholic
 steatohepatitis-related cirrhosis: a randomised,
-placebo-controlled phase 2 trial. Lancet Gas-
-troenterol Hepatol 2023;8:511–522
+placebo-controlled phase 2 trial. Lancet Gastroenterol Hepatol 2023;8:511–522
 288. Aminian A, Al-Kurd A, Wilson R, et al.
 Association of bariatric surgery with major adverse
 liver and cardiovascular outcomes in patients with
@@ -4831,8 +4146,7 @@ Schwitalla
 T,
 Muradova E, Gonzalvo JP, Murr MM. Bariatric
 surgery improves nonalcoholic fatty liver disease:
-a contemporary systematic review and meta-
-analysis. Surg Obes Relat Dis 2019;15:502–511
+a contemporary systematic review and meta-analysis. Surg Obes Relat Dis 2019;15:502–511
 290. Ramai D, Singh J, Lester J, et al. Systematic
 review with meta-analysis: bariatric surgery
 reduces the incidence of hepatocellular carcinoma.
@@ -4928,12 +4242,10 @@ auto
 transplantation
 following
 total
-pan-
-createctomy: a long-term assessment of graft
+pancreatectomy: a long-term assessment of graft
 function. Pancreas 2008;37:282–287
 311. Wu Q, Zhang M, Qin Y, et al. Systematic
-review and meta-analysis of islet autotrans-
-plantation after total pancreatectomy in chronic
+review and meta-analysis of islet autotransplantation after total pancreatectomy in chronic
 pancreatitis patients. Endocr J 2015;62:227–234
 312. Baiduc RR, Helzner EP. Epidemiology of
 diabetes and hearing loss. Semin Hear 2019;40:
@@ -4985,8 +4297,7 @@ vaccine (PPSV23). MMWR Morb Mortal Wkly Rep
 2010;59:1102–1106
 320. Falkenhorst G, Remschmidt C, Harder T,
 Hummers-Pradier E, Wichmann O, Bogdan C.
-Effectiveness of the 23-valent pneumococcal poly-
-saccharide vaccine (PPV23) against pneumococcal
+Effectiveness of the 23-valent pneumococcal polysaccharide vaccine (PPV23) against pneumococcal
 disease in the elderly: systematic review and
 meta-analysis. PLoS One 2017;12:e0169368
 321. Kobayashi M, Farrar JL, Gierke R, et al. Use

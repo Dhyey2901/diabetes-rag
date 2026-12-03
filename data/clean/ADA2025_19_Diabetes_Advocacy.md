@@ -3,10 +3,8 @@ of Care in Diabetes—2025
 Diabetes Care 2025;48(Suppl. 1):S335–S336 | https://doi.org/10.2337/dc25-S017
 American Diabetes Association
 Professional Practice Committee*
-The American Diabetes Association (ADA) “Standards of Care in Diabetes” in-
-cludes the ADA’s current clinical practice recommendations and is intended to
-provide the components of diabetes care, general treatment goals and guide-
-lines, and tools to evaluate quality of care. Members of the ADA Professional
+The American Diabetes Association (ADA) “Standards of Care in Diabetes” includes the ADA’s current clinical practice recommendations and is intended to
+provide the components of diabetes care, general treatment goals and guidelines, and tools to evaluate quality of care. Members of the ADA Professional
 Practice Committee, an interprofessional expert committee, are responsible for
 updating the Standards of Care annually, or more frequently as warranted. For a
 detailed description of ADA standards, statements, and reports, as well as the
@@ -15,9 +13,7 @@ list of Professional Practice Committee members, please refer to Introduction
 and Methodology. Readers who wish to comment on the Standards of Care are
 invited to do so at professional.diabetes.org/SOC.
 Managing the daily health demands of diabetes can be challenging. People living
-with diabetes should not have to face discrimination due to diabetes. By advocat-
-ing for the rights of those with diabetes at all levels, the American Diabetes Associ-
-ation (ADA) can help to ensure that they live a healthy and productive life. A
+with diabetes should not have to face discrimination due to diabetes. By advocating for the rights of those with diabetes at all levels, the American Diabetes Association (ADA) can help to ensure that they live a healthy and productive life. A
 strategic goal of the ADA is for more children and adults with diabetes to live free
 from the burden of discrimination. The ADA is also focused on making sure cost is
 not a barrier to successful diabetes management.
@@ -26,21 +22,18 @@ of Care through advocacy-oriented statements. The ADA publishes evidence-based,
 peer-reviewed statements on topics such as diabetes and employment, diabetes
 and driving, insulin access and affordability, and diabetes management in certain
 settings such as schools, childcare programs, and detention facilities. In addition to
-the ADA’s clinical documents, these advocacy statements are important tools in ed-
-ucating schools, employers, licensing agencies, policymakers, and others about the
+the ADA’s clinical documents, these advocacy statements are important tools in educating schools, employers, licensing agencies, policymakers, and others about the
 intersection of diabetes management and the law and for providing scientiﬁcally
 supported policy recommendations.
 ADVOCACY STATEMENTS
 The following is a partial list of advocacy statements ordered by publication date, with
-the most recent statement appearing ﬁrst. A comprehensive list of advocacy state-
-ments is available at professional.diabetes.org/content/key-statements-and-reports.
+the most recent statement appearing ﬁrst. A comprehensive list of advocacy statements is available at professional.diabetes.org/content/key-statements-and-reports.
 Diabetes Care in the School Setting
 A sizable portion of a child’s day is spent in school, so close communication with
 and training and cooperation of school personnel are essential to optimize diabetes
 management, safety, and access to all school-sponsored opportunities. Additionally,
 the updated statement further details optimal use of technologies, management of
-diabetes, behavioral health considerations, and guidance for diabetes care in spe-
-cial situations (e.g., emergency situations or clinical trial participation). Refer to the
+diabetes, behavioral health considerations, and guidance for diabetes care in special situations (e.g., emergency situations or clinical trial participation). Refer to the
 *A complete list of members of the American
 Diabetes Association Professional Practice Committee
 can be found at https://doi.org/10.2337/dc25-SINT.
@@ -63,17 +56,14 @@ S335
 
 published ADA statement for diabetes
 management information for students
-with diabetes in elementary and sec-
-ondary school settings (1).
+with diabetes in elementary and secondary school settings (1).
 Diabetes and Driving
-People with diabetes who wish to oper-
-ate on-road motor vehicles are subject to
+People with diabetes who wish to operate on-road motor vehicles are subject to
 various licensing requirements applied by
 both state and federal jurisdictions. For
 an overview of existing licensing rules for
 people with diabetes, factors that impact
-driving for this population, diabetes tech-
-nology use, and general guidelines for
+driving for this population, diabetes technology use, and general guidelines for
 assessing driver ﬁtness and determining
 appropriate licensing restrictions, refer
 to the published ADA statement (2).
@@ -82,14 +72,11 @@ Facilities
 People with diabetes who are in detention
 facilities deserve equitable care that meets
 national standards. As many facilities differ
-and have unique challenges, written poli-
-cies and procedures are essential to create
-a solid foundation and infrastructure for di-
-abetes management and the training of
+and have unique challenges, written policies and procedures are essential to create
+a solid foundation and infrastructure for diabetes management and the training of
 medical and security staff. Policies should
 address considerations such as security
-needs, transfers, access to medical person-
-nel, needed supplies and equipment, and
+needs, transfers, access to medical personnel, needed supplies and equipment, and
 empowering diabetes self-management.
 For a comprehensive discussion on these
 considerations, refer to the published ADA
@@ -99,23 +86,18 @@ Diabetes in the Childcare and
 Community Setting
 Very young children (aged <5 years) with
 diabetes have legal protections and can
-be safely cared for by childcare professio-
-nals with appropriate training, access to
+be safely cared for by childcare professionals with appropriate training, access to
 resources, and a communication system
 with parents or guardians and the child’s
 diabetes health care professional. Refer
-to the published ADA advocacy state-
-ment for information on young children
-aged <5 years in settings such as child-
-care centers, preschools, camps, and other
+to the published ADA advocacy statement for information on young children
+aged <5 years in settings such as childcare centers, preschools, camps, and other
 programs (4).
 Insulin Access and Affordability
 The ADA’s Insulin Access and Affordability
-Working Group compiled public informa-
-tion and convened a series of meetings
+Working Group compiled public information and convened a series of meetings
 with stakeholders throughout the insulin
-supply chain to learn how each entity af-
-fects the cost of insulin for the consumer.
+supply chain to learn how each entity affects the cost of insulin for the consumer.
 Their conclusions and recommendations
 are published in an ADA statement (5).
 Diabetes and Employment
@@ -123,15 +105,13 @@ Any person with diabetes, whether insulin
 treated or noninsulin treated, should be
 eligible for any employment for which
 they are otherwise qualiﬁed. Employment
-decisions should never be based on gen-
-eralizations or stereotypes regarding the
+decisions should never be based on generalizations or stereotypes regarding the
 effects of diabetes. For a general set of
 guidelines for evaluating individuals with
 diabetes for employment, including how
 an assessment should be performed and
 what changes (accommodations) in the
-workplace may be needed for an individ-
-ual with diabetes, refer to the published
+workplace may be needed for an individual with diabetes, refer to the published
 ADA statement (6).
 References
 1. Cogen F, Rodriguez H, March CA, et al.
@@ -282,8 +262,7 @@ None
 Esperion,* Bayer,
 Eli Lilly
 None
-Justin B. Echouffo-
-Tcheugui
+Justin B. Echouffo-Tcheugui
 Johns Hopkins
 University School
 of Medicine
@@ -386,8 +365,7 @@ Pharmaceuticals,
 Novartis, Novo
 Nordisk,* Pﬁzer,
 Roche, Sanoﬁ,
-Servier,* Daiichi-
-Sankyo, Pﬁzer
+Servier,* Daiichi-Sankyo, Pﬁzer
 None
 Amgen, AstraZeneca,*
 Bayer, Berlin-Chemie
@@ -814,8 +792,7 @@ Regeneron, Kodiak
 Biosciences
 None
 Monica Girotra
-Memorial Sloan-
-Kettering Cancer Center,
+Memorial SloanKettering Cancer Center,
 Weill Cornell Medical
 College
 None
@@ -869,8 +846,7 @@ Nordisk, Sanoﬁ
 None
 Mikhail N. Kosiborod Saint Luke’s Mid
 America Heart Institute,
-University of Missouri-
-Kansas City School of
+University of MissouriKansas City School of
 Medicine
 American College of
 Cardiology
@@ -1137,8 +1113,7 @@ Educators;
 American Diabetes
 Association Board
 of Directors
-Monica Verduzco-
-Gutierrez
+Monica Verduzco-Gutierrez
 University of Texas
 Health Science Center
 at San Antonio
@@ -1200,8 +1175,7 @@ Ipsen, Novo Nordisk,
 Madrigal
 Pharmaceuticals*
 None
-*$$10,000 per year from company to individual. #Grant or contract is to university or other employer. §Nuha A. ElSayed and Raveendhara R. Bannuru are also part of the Ameri-
-can Diabetes Association Scientiﬁc Team. †Robert A. Gabbay is former American Diabetes Association staff. ‡Roeland J.W. Middelbeek is now employed by Novo Nordisk, and all of
+*$$10,000 per year from company to individual. #Grant or contract is to university or other employer. §Nuha A. ElSayed and Raveendhara R. Bannuru are also part of the American Diabetes Association Scientiﬁc Team. †Robert A. Gabbay is former American Diabetes Association staff. ‡Roeland J.W. Middelbeek is now employed by Novo Nordisk, and all of
 his work on the guidelines was completed prior to his position start date.
 diabetesjournals.org/care
 Disclosures
@@ -1437,10 +1411,8 @@ cardiac function testing, S297–S298
 cardiovascular disease, S10–S11, S207–S238
 antiplatelet agents, S220–S222
 cardiac testing, S223–S224
-hypertension/blood pressure manage-
-ment, S209–S214
-lifestyle and pharmacologic interven-
-tions, S225–S226
+hypertension/blood pressure management, S209–S214
+lifestyle and pharmacologic interventions, S225–S226
 lipid management, S214–S215
 prevention of heart failure, S226
 screening, S222, S224–S225
@@ -1608,8 +1580,7 @@ real-time, S9, S138, S149, S150, S152,
 S176, S276, S289, S290, S294, S309,
 S310
 side effects, S153
-substances and factors affecting accu-
-racy, S153
+substances and factors affecting accuracy, S153
 with insulin pump therapy, S154, S155,
 S156, S157
 continuous subcutaneous insulin infusion (CSII),
@@ -1670,9 +1641,7 @@ devices. see technology.
 Diabetes Control and Complications Trial (DCCT),
 S28, S29, S69, S78, S131, S133, D135, D137,
 S182, S243, S269, S289, S292
-Diabetes Control and Complications Trial/Epide-
-miology of Diabetes Interventions and Com-
-plications (DCCT/EDIC), S69, S78, S135, S137,
+Diabetes Control and Complications Trial/Epidemiology of Diabetes Interventions and Complications (DCCT/EDIC), S69, S78, S135, S137,
 S269
 diabetes distress, S8, S16, S20, S63, S72, S106,
 S107–S110, S111, S151, S182, S267, S287–S288,
@@ -1686,8 +1655,7 @@ Diabetes Prevention Program Outcomes Study
 (DPPOS), S38, S51, S54, S55, S95
 Diabetes Prevention Recognition Program (DPRP),
 S53
-diabetes self-management education and sup-
-port (DSMES), S8, S15, S16, S18, S21, S22,
+diabetes self-management education and support (DSMES), S8, S15, S16, S18, S21, S22,
 S60, S87–S89, S96, S109, S112, S188, S190,
 S192, S286, S294
 diabetes technology. see technology, diabetes.
@@ -2036,8 +2004,7 @@ in pregnancy, S306, S307, S308–S310,
 S316
 in older adults, S269, S270, S271, S272,
 S273, S275, S277, S278
-Hyperglycemia and Adverse Pregnancy Out-
-come (HAPO) study, S43, S44, S309
+Hyperglycemia and Adverse Pregnancy Outcome (HAPO) study, S43, S44, S309
 hyperglycemic crises, S9, S139–S141
 hyperglycemic hyperosmolar state, S9, S12, S27,
 S69, S100, S138, S139, S294, S295, S324,
@@ -2233,8 +2200,7 @@ macular edema, diabetic, S253, S254–S255, S273
 Malnutrition Universal Screening Tool (MUST),
 S99, S174
 marijuana. see cannabis.
-maternal history, in screening children/adoles-
-cents, S35
+maternal history, in screening children/adolescents, S35
 maturity-onset diabetes of the young (MODY),
 S32, S40–S42
 meal planning, S89, S90, S91–S92, S93, S97,
@@ -2255,12 +2221,10 @@ erectile dysfunction, S71
 female sexual dysfunction, S72–S73
 immunizations, S61–S63, S66
 low testosterone in men, S71
-metabolic dysfunction associated steato-
-hepatitis (MASH), S7, S10, S65,
+metabolic dysfunction associated steatohepatitis (MASH), S7, S10, S65,
 S73–S77, S169, S171, S175,
 S187–S188, S189, S190, S191, S194
-metabolic dysfunction associated stea-
-totic liver disease (MASLD), S7, S10,
+metabolic dysfunction associated steatotic liver disease (MASLD), S7, S10,
 S65, S73–S77, S169, S171, S189, S190,
 S191, S194
 obstructive sleep apnea, S78
@@ -2394,8 +2358,7 @@ metabolic surgery, S8, S10, S62, S65, S67,
 S75, S77, S90, S96, S99–S100, S102,
 S107, S167, S168, S171, S175–S177,
 S188, S194, S257, S286, S287
-nutrition, physical activity, and behav-
-ioral therapy, S169–S170
+nutrition, physical activity, and behavioral therapy, S169–S170
 pharmacotherapy, S170–S174
 obstructive sleep apnea, S64, S78, S103, S113,
 S214, S171, S224, S285, S297
@@ -2558,21 +2521,18 @@ prediabetes, S7, S8, S9, S12, S22, S28, S34–S39,
 S42, S43, S44, S71, S72, S79
 criteria deﬁning, S28
 diagnosis, S35–S36
-lifestyle changes for prevention of diabe-
-tes, S52–S53
+lifestyle changes for prevention of diabetes, S52–S53
 nutrition therapy recommendations for, S90
 person-centered care goals in, S55
 pharmacologic interventions, S53–S54
-prevention of vascular disease and mor-
-tality, S54–S55
+prevention of vascular disease and mortality, S54–S55
 prevention or delay of diabetes in,
 S50–S51
 risk of MASH and MASLD in, S73–S75
 screening in adults, S35
 screening in children and adolescents,
 S38–S39
-predictive low-glucose suspend (PGLS) technol-
-ogy, S312
+predictive low-glucose suspend (PGLS) technology, S312
 preeclampsia, S12, S42, S43, S211, S212, S219,
 S306, S307, S309, S310, S313, S315,
 aspirin and, S314
@@ -2815,8 +2775,7 @@ S19, S20, S22, S88, S106, S191, S12, S13,
 S14–S15, S16, S79, S92, S166
 sodium channel blockers, S257, S258
 sodium intake, S94, S212
-sodium–glucose cotransporter 2 (SGLT2) inhibi-
-tors, S10, S11, S68, S76, S77, S93, S98, S100,
+sodium–glucose cotransporter 2 (SGLT2) inhibitors, S10, S11, S68, S76, S77, S93, S98, S100,
 S113, S133, S134, S135, S139, S140, S186,
 S187, S191, S193–S194, S195, S198, S200,
 S208, S222–S223, S226–S230, S240, S242,
@@ -2848,8 +2807,7 @@ S153, S169, S170, S176, S308
 surgery, in patients with diabetes, S327
 surgical treatment, for type 1 diabetes, S186
 surveillance
-behavioral risk factor surveillance sys-
-tem, S110
+behavioral risk factor surveillance system, S110
 BGM system, S148
 for foot problems, S259, S260
 for hypoglycemia, S326
@@ -2984,8 +2942,7 @@ S186
 type 2 diabetes, S6, S7, S8, S9, S10, S11, S12,
 S15, S16, S19, S30
 ADA risk test for, S37
-beneﬁts of continuous glucose monitor-
-ing in, S130, S131, S151
+beneﬁts of continuous glucose monitoring in, S130, S131, S151
 bone health with, S64–S69
 classiﬁcation, S31–S32
 combination therapy, S189, S193
@@ -3009,8 +2966,7 @@ physical activity and, S100–S104
 pregnancy in women with preexisting,
 S307–S314
 prevention or delay, S50–S58
-preventing vascular disease and mortal-
-ity in, S54–S55
+preventing vascular disease and mortality in, S54–S55
 psychosocial concerns in, S109
 retinopathy in, S253
 screening in asymptomatic adults, S35,

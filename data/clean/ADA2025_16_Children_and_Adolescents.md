@@ -11,8 +11,7 @@ evaluate quality of care. Members of the ADA Professional Practice Committee, an
 interprofessional expert committee, are responsible for updating the Standards of
 Care annually, or more frequently as warranted. For a detailed description of ADA
 standards, statements, and reports, as well as the evidence-grading system for
-ADA’s clinical practice recommendations and a full list of Professional Practice Com-
-mittee members, please refer to Introduction and Methodology. Readers who wish
+ADA’s clinical practice recommendations and a full list of Professional Practice Committee members, please refer to Introduction and Methodology. Readers who wish
 to comment on the Standards of Care are invited to do so at professional.diabetes
 .org/SOC.
 The management of diabetes in children and adolescents (individuals <18 years of
@@ -24,13 +23,11 @@ diabetes, type 2 diabetes, and other forms of diabetes. This section is divided 
 two major parts: the ﬁrst part addresses care for children and adolescents with type 1
 diabetes, and the second part addresses care for children and adolescents with type 2
 diabetes. Monogenic diabetes (neonatal diabetes and maturity-onset diabetes of the
-young) and cystic ﬁbrosis-related diabetes, which are often present in youth, are dis-
-cussed in Section 2, “Diagnosis and Classiﬁcation of Diabetes.” Table 14.1A and Table
+young) and cystic ﬁbrosis-related diabetes, which are often present in youth, are discussed in Section 2, “Diagnosis and Classiﬁcation of Diabetes.” Table 14.1A and Table
 14.1B provide an overview of the recommendations for screening and treatment of
 complications and related conditions in pediatric type 1 diabetes and type 2 diabetes,
 respectively. In addition to comprehensive diabetes care, youth with diabetes should
-receive age-appropriate and developmentally appropriate pediatric care, including im-
-munizations as recommended by the Centers for Disease Control and Prevention (CDC)
+receive age-appropriate and developmentally appropriate pediatric care, including immunizations as recommended by the Centers for Disease Control and Prevention (CDC)
 (1). To ensure continuity of care as a person with diabetes becomes an adult, guidance
 is provided at the end of this section on the transition from pediatric to adult diabetes
 care.
@@ -320,8 +317,7 @@ years, $130/80 mmHg)
 Optimize glycemia
 and blood pressure;
 ACE inhibitor* if
-albumin-to-
-creatinine ratio is
+albumin-to-creatinine ratio is
 elevated in two of
 three samples over 6
 months
@@ -365,70 +361,50 @@ S285
 TYPE 1 DIABETES
 Type 1 diabetes is the most common
 form of diabetes in youth (4), although
-there are more adults living with and di-
-agnosed with type 1 diabetes (5). The
+there are more adults living with and diagnosed with type 1 diabetes (5). The
 health care professional must consider
-the unique aspects of care and manage-
-ment of children and adolescents with
-type 1 diabetes, such as changes in insu-
-lin sensitivity related to physical growth
+the unique aspects of care and management of children and adolescents with
+type 1 diabetes, such as changes in insulin sensitivity related to physical growth
 and sexual maturation, ability to provide
 self-care, supervision in the childcare and
-school environment, neurological vulnera-
-bility to hypoglycemia and hyperglycemia
+school environment, neurological vulnerability to hypoglycemia and hyperglycemia
 in young children, and possible adverse
-neurocognitive effects of diabetic keto-
-acidosis (DKA) (6,7). Attention to family
+neurocognitive effects of diabetic ketoacidosis (DKA) (6,7). Attention to family
 dynamics, developmental stages, and
 physiologic differences related to sexual
 maturity is essential in developing and
-implementing an optimal diabetes treat-
-ment plan (8). Additionally, more people
+implementing an optimal diabetes treatment plan (8). Additionally, more people
 (adults and youth) with type 1 diabetes
 are experiencing obesity than in the past,
 which adds to the complexity of living
 with and managing type 1 diabetes (9).
 An interprofessional team trained in
-pediatric diabetes management and sen-
-sitive to the challenges of children and
+pediatric diabetes management and sensitive to the challenges of children and
 adolescents with type 1 diabetes and
-their families should provide diabetes-
-speciﬁc care for this population. It is
+their families should provide diabetes-speciﬁc care for this population. It is
 essential that diabetes self-management
 education and support (DSMES), medical
-nutrition therapy (MNT), and psychoso-
-cial and behavioral support be provided
+nutrition therapy (MNT), and psychosocial and behavioral support be provided
 at diagnosis and routinely (e.g., at each
-follow-up visit) thereafter in a develop-
-mentally appropriate format that builds
+follow-up visit) thereafter in a developmentally appropriate format that builds
 on prior knowledge by a team of health
 care professionals experienced with the
-biological, educational, nutritional, behav-
-ioral, and emotional needs of the growing
-child and family. The diabetes team, con-
-sidering the youth’s developmental and
+biological, educational, nutritional, behavioral, and emotional needs of the growing
+child and family. The diabetes team, considering the youth’s developmental and
 psychosocial needs, should ask about and
-discuss diabetes management responsi-
-bilities with youth and parents or care-
-givers on an ongoing basis.
+discuss diabetes management responsibilities with youth and parents or caregivers on an ongoing basis.
 Diabetes Self-Management Education
 and Support
 Recommendation
 14.1 Youth with type 1 diabetes and
-their parents or caregivers (for individ-
-uals aged <18 years) should receive
-culturally sensitive and developmen-
-tally appropriate individualized diabe-
-tes self-management education and
+their parents or caregivers (for individuals aged <18 years) should receive
+culturally sensitive and developmentally appropriate individualized diabetes self-management education and
 support (DSMES) according to national
 standards at diagnosis and routinely
 thereafter. B
-Self-management in pediatric diabetes in-
-volves both the youth and their parents
+Self-management in pediatric diabetes involves both the youth and their parents
 or adult caregivers. No matter how sound
-the medical plan is, it will only be effec-
-tive if the family and/or affected individu-
-als can implement it. Family involvement
+the medical plan is, it will only be effective if the family and/or affected individuals can implement it. Family involvement
 is a vital component of optimal diabetes
 management throughout childhood and
 adolescence. As parents or caregivers are
@@ -439,8 +415,7 @@ caregivers at the center of the care model.
 The pediatric diabetes care team must be
 capable of evaluating the educational,
 behavioral, emotional, and psychosocial
-factors that impact treatment plan im-
-plementation and must work with the
+factors that impact treatment plan implementation and must work with the
 youth and family to overcome barriers
 or redeﬁne goals as appropriate. As the
 youth grows, develops, and acquires the
@@ -448,12 +423,9 @@ need and desire for greater independent
 self-care skills, DSMES requires periodic
 and routine (e.g., at each follow-up visit)
 reassessment.The pediatric diabetes team
-should work with the youth and their pa-
-rents or caregivers to ensure there is not a
+should work with the youth and their parents or caregivers to ensure there is not a
 premature transfer of self-management
-tasks to the youth during this time. In addi-
-tion, it is important to assess the educa-
-tional needs and skills of, and provide
+tasks to the youth during this time. In addition, it is important to assess the educational needs and skills of, and provide
 training to, daycare workers, school nurses,
 and school personnel who are responsible
 for the care and supervision of the child
@@ -462,65 +434,47 @@ Nutrition Therapy
 Recommendations
 14.2 Individualized medical nutrition
 therapy (MNT) is recommended for
-youth with type 1 diabetes as an es-
-sential component of the overall treat-
-ment plan. A
+youth with type 1 diabetes as an essential component of the overall treatment plan. A
 14.3 Monitoring carbohydrate intake,
 whether by carbohydrate counting or
 experience-based estimation, is a key
 component to optimizing glycemic
 management. B
-14.4 Advise youth with type 1 diabe-
-tes and their caregivers to strive for
-an eating pattern emphasizing key nu-
-trition principles (including nonstarchy
+14.4 Advise youth with type 1 diabetes and their caregivers to strive for
+an eating pattern emphasizing key nutrition principles (including nonstarchy
 vegetables, whole fruits, legumes, ﬁsh
 and other lean protein, whole grains,
 nuts and seeds, and low-fat dairy
-products, and minimize consump-
-tion of red meat, sugar-sweetened
+products, and minimize consumption of red meat, sugar-sweetened
 beverages, sweets, reﬁned grains, and
 processed foods). B
-14.5 Meal composition impacts post-
-prandial glucose excursions. Educa-
-tion on the impact of high-fat and
-high-protein meals and the adjust-
-ment of insulin dosing is necessary. A
+14.5 Meal composition impacts postprandial glucose excursions. Education on the impact of high-fat and
+high-protein meals and the adjustment of insulin dosing is necessary. A
 14.6 Strongly advise comprehensive
 nutrition education at diagnosis, and
 at least annually as needed, by an
-experienced registered dietitian nutri-
-tionist to assess the eating pattern in
-relation to weight status, age-appro-
-priate growth, and cardiovascular dis-
-ease risk factors. E
-Nutrition management should be indi-
-vidualized: family habits, food preferen-
-ces, religious or cultural needs, ﬁnances,
+experienced registered dietitian nutritionist to assess the eating pattern in
+relation to weight status, age-appropriate growth, and cardiovascular disease risk factors. E
+Nutrition management should be individualized: family habits, food preferences, religious or cultural needs, ﬁnances,
 schedules, physical activity, and the youth’s
 and family’s abilities in numeracy, literacy,
-and self-management should be consid-
-ered.Visits with a registered dietitian nutri-
-tionist, preferably experienced in working
+and self-management should be considered.Visits with a registered dietitian nutritionist, preferably experienced in working
 with pediatric populations with diabetes,
 should include assessment for changes in
 food preferences over time, access to food,
 growth and development, weight status,
-cardiovascular risk, and potential for dis-
-ordered eating. Following recommended
+cardiovascular risk, and potential for disordered eating. Following recommended
 eating patterns is associated with better
 glycemic outcomes in youth with type 1
 diabetes (12).
 Although carbohydrate content is the
-primary variable for calculation of meal-
-time insulin doses, meals with higher fat
+primary variable for calculation of meal-time insulin doses, meals with higher fat
 and protein content can cause early
 hypoglycemia and delayed postprandial
 glucose excursions. Some adjustments in
 insulin dosing, including an increase in
 the calculated dose and a split dose, will
-improve postprandial glucose manage-
-ment (13–17).
+improve postprandial glucose management (13–17).
 Physical Activity and Exercise
 Recommendations
 14.7 Physical activity is recommended
@@ -530,60 +484,43 @@ vigorous-intensity aerobic activity daily,
 with vigorous muscle-strengthening and
 bone-strengthening activities at least
 3 days per week. C
-14.8 Advise frequent glucose monitor-
-ing before, during, and after exercise,
+14.8 Advise frequent glucose monitoring before, during, and after exercise,
 S286
 Children and Adolescents
 Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
-via blood glucose meter and/or con-
-tinuous glucose monitoring (CGM), to
-prevent, detect, and treat hypoglyce-
-mia
+via blood glucose meter and/or continuous glucose monitoring (CGM), to
+prevent, detect, and treat hypoglycemia
 and
 hyperglycemia
 associated
 with exercise. C
 14.9 Youth and their parents or
 caregivers should receive education
-on goals and management of glyce-
-mia before, during, and after physi-
-cal activity, individualized according
+on goals and management of glycemia before, during, and after physical activity, individualized according
 to the type and intensity of the
 planned physical activity. C
-14.10 Youth and their parents or care-
-givers should be educated on strate-
-gies to prevent hypoglycemia during,
+14.10 Youth and their parents or caregivers should be educated on strategies to prevent hypoglycemia during,
 after, and overnight following physical
 activity and exercise. Treatment for
 hypoglycemia should be accessible
 before, during, and after engaging in
 activity. C
 Physical activity and structured exercise
-positively impact metabolic and psycho-
-logical health in children with type 1 dia-
-betes (18). While it can have positive
-effects on insulin sensitivity, physical ﬁt-
-ness, strength building, cardiorespiratory
-ﬁtness, weight management, social inter-
-action, mood, self-esteem building, and
-the creation of healthful habits for adult-
-hood, it also has the potential to cause
+positively impact metabolic and psychological health in children with type 1 dia-betes (18). While it can have positive
+effects on insulin sensitivity, physical ﬁtness, strength building, cardiorespiratory
+ﬁtness, weight management, social interaction, mood, self-esteem building, and
+the creation of healthful habits for adulthood, it also has the potential to cause
 both hypoglycemia and hyperglycemia.
 See below for strategies to mitigate
-hypoglycemia risk and minimize hypergly-
-cemia associated with exercise. For an
-in-depth discussion, see previously pub-
-lished reviews and guidelines (19–23).
+hypoglycemia risk and minimize hyperglycemia associated with exercise. For an
+in-depth discussion, see previously published reviews and guidelines (19–23).
 Overall, it is recommended that all
-youth participate in 60 min of moderate-
-intensity (e.g., brisk walking and dancing)
+youth participate in 60 min of moderate-intensity (e.g., brisk walking and dancing)
 to vigorous-intensity (e.g., running and
-jumping rope) aerobic activity daily, in-
-cluding resistance and ﬂexibility training
-(24). Although uncommon in the pediat-
-ric population, youth should be medically
+jumping rope) aerobic activity daily, including resistance and ﬂexibility training
+(24). Although uncommon in the pediatric population, youth should be medically
 evaluated for comorbid conditions or
 diabetes complications that may restrict
 participation in an exercise program. As
@@ -592,62 +529,45 @@ and after physical activity, it is important
 to ensure the elevated glucose level is
 not related to insulin deﬁciency, as that
 can lead to worsening hyperglycemia
-with exercise and ketosis risk. Intense ac-
-tivity should be postponed with marked
+with exercise and ketosis risk. Intense activity should be postponed with marked
 hyperglycemia (glucose $350 mg/dL
 [$19.4 mmol/L]), moderate to large urine
 ketones, and/or b-hydroxybutyrate (B-OHB)
 >1.5 mmol/L. Caution may be needed
 when B-OHB levels are $0.6 mmol/L
 (12,19).
-Prevention and treatment of hypogly-
-cemia associated with physical activity
+Prevention and treatment of hypoglycemia associated with physical activity
 includes decreasing prandial insulin for
 the meal or snack before exercise and/or
 increasing food intake. Youth on insulin
 pumps without automated insulin delivery
 (AID) can lower basal rates by 10–50%
-or more or suspend for 1–2 h during ex-
-ercise (25). Decreasing basal rates or
+or more or suspend for 1–2 h during exercise (25). Decreasing basal rates or
 long-acting insulin doses by 20% after
-exercise may reduce delayed exercise-
-induced hypoglycemia (26). Accessible
+exercise may reduce delayed exercise-induced hypoglycemia (26). Accessible
 rapid-acting carbohydrates and frequent
 blood glucose monitoring before, during,
-and after exercise, with or without contin-
-uous glucose monitoring (CGM), maxi-
-mize safety with exercise. Using AID
+and after exercise, with or without continuous glucose monitoring (CGM), maximize safety with exercise. Using AID
 systems may improve time in range (TIR)
 (70–180 mg/dL) during exercise, and
 youth can use brand-speciﬁc settings that
-are more conservative or increase the gly-
-cemic goal to prevent hypoglycemia (27).
+are more conservative or increase the glycemic goal to prevent hypoglycemia (27).
 Blood glucose goals prior to physical
 activity and exercise are 126–180 mg/dL
-(7.0–10.0 mmol/L) but should be individu-
-alized based on the type, intensity, and
+(7.0–10.0 mmol/L) but should be individualized based on the type, intensity, and
 duration of activity (19,21). The accuracy
 of CGM systems varies depending on the
-type of exercise (28–30). Consider addi-
-tional carbohydrate intake during and/or
+type of exercise (28–30). Consider additional carbohydrate intake during and/or
 after exercise, depending on duration and
 intensity of physical activity, to prevent
-hypoglycemia. For low- to moderate-
-intensity aerobic activities (30–60 min),
-and if the youth is fasting, 10–15 g of car-
-bohydrate may prevent hypoglycemia (21).
-After insulin boluses (relative hyperinsuli-
-nemia), consider 0.5–1.0 g of carbohy-
-drates/kg per hour of exercise (30–60 g),
+hypoglycemia. For low- to moderate-intensity aerobic activities (30–60 min),
+and if the youth is fasting, 10–15 g of carbohydrate may prevent hypoglycemia (21).
+After insulin boluses (relative hyperinsulinemia), consider 0.5–1.0 g of carbohydrates/kg per hour of exercise (30–60 g),
 similar to carbohydrate requirements for
-optimizing performance in athletes with-
-out type 1 diabetes (31,32).
+optimizing performance in athletes without type 1 diabetes (31,32).
 For children and adolescents with
-type 1 diabetes and obesity, physical ac-
-tivity and exercise are key components
-of diabetes care. Obesity is equally com-
-mon in youth with or without type 1 dia-
-betes. Having obesity is associated with
+type 1 diabetes and obesity, physical activity and exercise are key components
+of diabetes care. Obesity is equally common in youth with or without type 1 dia-betes. Having obesity is associated with
 a higher frequency of cardiovascular risk
 factors, and it disproportionately affects
 youth from racial and ethnic minoritized
@@ -664,58 +584,39 @@ School and Child Care
 As a large portion of a youth’s day is
 spent in school and/or daycare, training
 of school or daycare personnel to provide
-care in accordance with the child’s indi-
-vidualized diabetes medical management
+care in accordance with the child’s individualized diabetes medical management
 plan is essential for optimal diabetes
 management and safe access to all
-school- or daycare–sponsored opportuni-
-ties (11,37,38). In addition, federal and
-state laws require schools, daycare facili-
-ties, and other entities to provide needed
+school- or daycare–sponsored opportunities (11,37,38). In addition, federal and
+state laws require schools, daycare facilities, and other entities to provide needed
 diabetes care to enable the child to
-safely access the school or daycare envi-
-ronment. Refer to the ADA position
+safely access the school or daycare environment. Refer to the ADA position
 statements “Diabetes Care in the School
-Setting” (11) and “Care of Young Chil-
-dren With Diabetes in the Childcare and
+Setting” (11) and “Care of Young Children With Diabetes in the Childcare and
 Community Setting” (38) and the ADA’s
 Safe at School website (diabetes.org/
-resources/know-your-rights/safe-at-school-
-state-laws) for additional details.
+resources/know-your-rights/safe-at-school-state-laws) for additional details.
 Psychosocial Care
 Recommendations
-14.11 At diagnosis and during rou-
-tine follow-up care, screen youth
+14.11 At diagnosis and during routine follow-up care, screen youth
 with type 1 diabetes for psychosocial
-concerns (e.g., diabetes distress, depres-
-sive symptoms, and disordered eating),
+concerns (e.g., diabetes distress, depressive symptoms, and disordered eating),
 family factors, and behavioral health
 concerns that could impact diabetes
 management with age-appropriate
 standardized and validated tools. Refer
-to a qualiﬁed behavioral health profes-
-sional, preferably experienced in child-
-hood diabetes, when indicated. B
-14.12 Behavioral health professio-
-nals should be considered integral
+to a qualiﬁed behavioral health professional, preferably experienced in childhood diabetes, when indicated. B
+14.12 Behavioral health professionals should be considered integral
 members of the pediatric diabetes
 interprofessional team. E
-14.13 Encourage developmentally ap-
-propriate family involvement in dia-
-betes management tasks for children
-and adolescents, recognizing that pre-
-mature or unsupportive transfer of di-
-abetes care responsibility to the youth
+14.13 Encourage developmentally appropriate family involvement in dia-betes management tasks for children
+and adolescents, recognizing that premature or unsupportive transfer of diabetes care responsibility to the youth
 can contribute to diabetes distress,
-lower engagement in diabetes self-
-management behaviors, and deterio-
-ration in glycemia. A
+lower engagement in diabetes self-management behaviors, and deterioration in glycemia. A
 14.14 Health care professionals should
-screen for food security, housing stabil-
-ity, health literacy, ﬁnancial barriers,
+screen for food security, housing stability, health literacy, ﬁnancial barriers,
 and social or community support and
-apply that information to treatment de-
-cisions. E
+apply that information to treatment decisions. E
 14.15 Health care professionals should
 consider asking youth and their parents
 diabetesjournals.org/care
@@ -724,183 +625,119 @@ S287
 ©AmericanDiabetesAssociation
 
 or caregivers about social adjustment
-(peer relationships) and school perfor-
-mance to determine whether further
+(peer relationships) and school performance to determine whether further
 intervention is needed. B
-14.16 Offer adolescents time by them-
-selves with their health care professio-
-nal(s) at a developmentally appropriate
+14.16 Offer adolescents time by themselves with their health care professional(s) at a developmentally appropriate
 age. E
-14.17 Starting at puberty, precon-
-ception counseling should be incor-
-porated into routine diabetes care
-for all individuals of childbearing po-
-tential. A
-Rapid and dynamic cognitive, develop-
-mental, and emotional changes occur dur-
-ing childhood, adolescence, and emerging
+14.17 Starting at puberty, preconception counseling should be incorporated into routine diabetes care
+for all individuals of childbearing potential. A
+Rapid and dynamic cognitive, developmental, and emotional changes occur during childhood, adolescence, and emerging
 adulthood. Diabetes management during
-childhood and adolescence places sub-
-stantial burdens on the youth and family,
-necessitating ongoing assessment of psy-
-chosocial status, social determinants of
+childhood and adolescence places substantial burdens on the youth and family,
+necessitating ongoing assessment of psychosocial status, social determinants of
 health, and diabetes distress in the youth
-and the parents or caregivers during rou-
-tine diabetes visits (39–41). It is important
+and the parents or caregivers during routine diabetes visits (39–41). It is important
 to consider the impact of diabetes on
 quality of life as well as the development
 of behavioral health problems related to
-diabetes distress, symptoms of depres-
-sion, symptoms of anxiety, fear of hypo-
-glycemia (and hyperglycemia), disordered
+diabetes distress, symptoms of depression, symptoms of anxiety, fear of hypoglycemia (and hyperglycemia), disordered
 eating behaviors, and eating disorders
 (39,42).
 Consider screening youth for diabetes
 distress, generally starting at 7 or 8 years of
 age (42), using validated tools for youth
 and their parents or caregivers (43). The
-U.S. Preventive Services Task Force recom-
-mends screening for depression in youth
+U.S. Preventive Services Task Force recommends screening for depression in youth
 aged 12–18 years (44). Additional times to
 consider screening for depression include
 when youth are not meeting treatment
 goals or when there are signiﬁcant changes
 in medical status or life circumstances. The
-U.S. Preventive Services Task Force also rec-
-ommends screening for anxiety in youth
+U.S. Preventive Services Task Force also recommends screening for anxiety in youth
 aged 8–18 years (45). Parents or caregivers
 and youth at risk for hypoglycemia or fear
-of hypoglycemia, especially if they have ex-
-perienced severe and/or frequent hypogly-
-cemic events, should be screened for fear
+of hypoglycemia, especially if they have experienced severe and/or frequent hypoglycemic events, should be screened for fear
 of hypoglycemia; youth as young as 6 years
 old can provide reliable self-reports for fear
 of hypoglycemia (46). Lastly, health care
 professionals should consider screening for
 disordered eating behaviors when signs
 and symptoms (e.g., unexplained weight
-loss, hyperglycemia, and DKA) and/or be-
-havioral and emotional indicators (e.g.,
-secrecy around eating and excessive con-
-cern about weight) are present using avail-
-able screening tools (47).Youth with type 1
-diabetes have an increased risk of disor-
-dered eating behavior as well as clinical eat-
-ing disorders, with serious short-term and
-long-term negative effects on diabetes out-
-comes and health in general. It is important
-to recognize the unique and dangerous dis-
-ordered eating behavior of insulin omission
+loss, hyperglycemia, and DKA) and/or behavioral and emotional indicators (e.g.,
+secrecy around eating and excessive concern about weight) are present using available screening tools (47).Youth with type 1
+diabetes have an increased risk of disordered eating behavior as well as clinical eating disorders, with serious short-term and
+long-term negative effects on diabetes outcomes and health in general. It is important
+to recognize the unique and dangerous disordered eating behavior of insulin omission
 for weight management in type 1 diabetes
 (48).
 Given the complexity of psychosocial
-concerns in the management of type 1 di-
-abetes in youth, collaboration between
-the diabetes health care team and a be-
-havioral health professional, ideally with
+concerns in the management of type 1 diabetes in youth, collaboration between
+the diabetes health care team and a behavioral health professional, ideally with
 expertise in diabetes, is recommended.
-Early detection of diabetes distress, de-
-pression, anxiety, fear of hypoglycemia,
-and disordered eating can facilitate effec-
-tive treatment options and help minimize
+Early detection of diabetes distress, depression, anxiety, fear of hypoglycemia,
+and disordered eating can facilitate effective treatment options and help minimize
 adverse effects on diabetes management
 and disease outcomes (39,42). When
 psychological symptoms are identiﬁed,
-referral to a behavioral health profes-
-sional, ideally with experience in pediat-
-ric diabetes, may be warranted. Such
+referral to a behavioral health professional, ideally with experience in pediatric diabetes, may be warranted. Such
 professionals can provide individualized,
 evidence-based behavioral health care
 services, including cognitive-behavioral,
-mindfulness-based, and other interven-
-tions (49), to improve psychosocial func-
-tioning in youth with type 1 diabetes
+mindfulness-based, and other interventions (49), to improve psychosocial functioning in youth with type 1 diabetes
 (50–52).
-The complexities of diabetes manage-
-ment require ongoing parental involve-
-ment in care throughout childhood and
+The complexities of diabetes management require ongoing parental involvement in care throughout childhood and
 adolescence. Developmentally appropriate,
 supportive family teamwork between the
 growing youth and parent(s) can help
 maintain engagement in self-management
 behaviors and reduce deterioration in
-glycemia (53,54). It is appropriate to in-
-quire about diabetes-speciﬁc family rela-
-tionships, including family teamwork and
-conﬂict, during visits; health care profes-
-sionals can both help families negotiate a
+glycemia (53,54). It is appropriate to inquire about diabetes-speciﬁc family relationships, including family teamwork and
+conﬂict, during visits; health care professionals can both help families negotiate a
 plan and refer to an appropriate behavioral
-health professional for more in-depth sup-
-port (55). Such professionals can conduct
-further assessment and deliver evidence-
-based behavioral interventions to support
-developmentally appropriate, collabora-
-tive family involvement in diabetes self-
-management (50,52). Monitoring of social
+health professional for more in-depth support (55). Such professionals can conduct
+further assessment and deliver evidence-based behavioral interventions to support
+developmentally appropriate, collaborative family involvement in diabetes self-management (50,52). Monitoring of social
 adjustment (peer relationships) and school
 performance can facilitate both well-being
-and academic achievement (56,57). Diabe-
-tes management and glycemic levels may
-be related to academic progress and stu-
-dents’ functioning in the school setting,
+and academic achievement (56,57). Diabetes management and glycemic levels may
+be related to academic progress and students’ functioning in the school setting,
 which highlights the need for appropriate
-accommodations and access to diabetes-
-related support in school (58).
-Shared decision-making with youth re-
-garding the adoption of management plan
-components and self-management behav-
-iors can improve diabetes self-efﬁcacy,
-participation in diabetes care, and glyce-
-mic outcomes (9,59). For example, well-
-designed decision aids can engage youth
+accommodations and access to diabetes-related support in school (58).
+Shared decision-making with youth regarding the adoption of management plan
+components and self-management behaviors can improve diabetes self-efﬁcacy,
+participation in diabetes care, and glycemic outcomes (9,59). For example, well-designed decision aids can engage youth
 in comprehensive, unbiased conversations
-with their diabetes care team about treat-
-ment options (60). Other examples in-
-clude creating self-care contracts (61)
+with their diabetes care team about treatment options (60). Other examples include creating self-care contracts (61)
 and technology-integrated care that uses
 blood glucose records shared with the
-care team to facilitate shared decision-
-making (62). Importantly, health care pro-
-fessionals working with youth who are
+care team to facilitate shared decision-making (62). Importantly, health care professionals working with youth who are
 not yet able to provide legal consent must
 balance clinical oversight with promoting
 developmentally appropriate independence.
-Recommendations include providing educa-
-tion tailored to the developmental stage,
-encouraging gradual responsibility with self-
-care, guiding parental involvement as
-responsibilities change, teaching self-
-advocacy to prepare for transitions in
-care, and incorporating psychosocial sup-
-port at all stages (57,63). Although cogni-
-tive abilities vary, the ethical position
+Recommendations include providing education tailored to the developmental stage,
+encouraging gradual responsibility with self-care, guiding parental involvement as
+responsibilities change, teaching selfadvocacy to prepare for transitions in
+care, and incorporating psychosocial support at all stages (57,63). Although cognitive abilities vary, the ethical position
 often adopted is the “mature minor rule,”
 whereby children after age 12 or 13 years
 who appear to be mature have the right
 to consent or withhold consent to general
 medical treatment, except in cases in
-which refusal would signiﬁcantly endan-
-ger health (64).
+which refusal would signiﬁcantly endanger health (64).
 Beginning at the onset of puberty or
 at diagnosis of diabetes, all individuals
-with childbearing potential should re-
-ceive education about the effective use
+with childbearing potential should receive education about the effective use
 of contraception to prevent unplanned
-pregnancy, as risks of fetal malforma-
-tions are associated with elevated A1C.
-Preconception counseling using devel-
-opmentally appropriate educational and
+pregnancy, as risks of fetal malformations are associated with elevated A1C.
+Preconception counseling using developmentally appropriate educational and
 behavioral strategies enables individuals
-of childbearing potential to make well-
-informed decisions (65). Preconception
-counseling resources tailored for adoles-
-cents are available at no cost through
+of childbearing potential to make well-informed decisions (65). Preconception
+counseling resources tailored for adolescents are available at no cost through
 the ADA (66). Refer to the ADA position
 statement “Psychosocial Care for People
 With Diabetes” for further details (42).
 The presence of a behavioral health
-professional on pediatric interprofes-
-sional teams highlights the importance
+professional on pediatric interprofessional teams highlights the importance
 S288
 Children and Adolescents
 Diabetes Care Volume 48, Supplement 1, January 2025
@@ -916,80 +753,59 @@ Glycemic Monitoring, Insulin
 Delivery, and Goals
 Recommendations
 14.18 All youth with type 1 diabetes
-should monitor glucose levels multi-
-ple times daily (up to 10 times/day
-by blood glucose meter or CGM), in-
-cluding prior to meals and snacks, at
+should monitor glucose levels multiple times daily (up to 10 times/day
+by blood glucose meter or CGM), including prior to meals and snacks, at
 bedtime, and as needed for safety in
 speciﬁc situations such as physical
 activity, driving, or the presence of
 symptoms of hypoglycemia. B
-14.19 Real-time CGM A or intermit-
-tently scanned CGM C should be offered
+14.19 Real-time CGM A or intermittently scanned CGM C should be offered
 for diabetes management at diagnosis
-or as soon as possible in youth with dia-
-betes on multiple daily injections or in-
-sulin pump therapy who are capable of
-using the device safely (either by them-
-selves or with caregivers). The choice of
-device should be made based on the in-
-dividual’s and family’s circumstances,
+or as soon as possible in youth with dia-betes on multiple daily injections or insulin pump therapy who are capable of
+using the device safely (either by themselves or with caregivers). The choice of
+device should be made based on the individual’s and family’s circumstances,
 desires, and needs.
 14.20 Automated insulin delivery
-(AID) systems should be offered for di-
-abetes management to youth with
-type 1 diabetes who are capable of us-
-ing the device safely (either by them-
-selves or with caregivers). The choice
+(AID) systems should be offered for diabetes management to youth with
+type 1 diabetes who are capable of using the device safely (either by themselves or with caregivers). The choice
 of device should be made based on
-the individual’s and family’s circum-
-stances, desires, and needs. A
+the individual’s and family’s circumstances, desires, and needs. A
 14.21 Insulin pump therapy alone
-should be offered for diabetes man-
-agement to youth on multiple daily
+should be offered for diabetes management to youth on multiple daily
 injections with type 1 diabetes who
 are capable of using the device
 safely (either by themselves or with
-caregivers) if unable to use AID sys-
-tems. The choice of device should
+caregivers) if unable to use AID systems. The choice of device should
 be made based on the individual’s
 and family’s circumstances, desires,
 and needs. A
 14.22 Students must be supported at
-school in the use of diabetes technol-
-ogy, including CGM, insulin pumps,
-connected insulin pens, and AID sys-
-tems, as prescribed by their diabetes
+school in the use of diabetes technology, including CGM, insulin pumps,
+connected insulin pens, and AID systems, as prescribed by their diabetes
 care team. E
-14.23 A1C goals must be individual-
-ized and reassessed over time. An
+14.23 A1C goals must be individualized and reassessed over time. An
 A1C of <7% (<53 mmol/mol) is
 appropriate for many children and
 adolescents. B
 14.24 Less stringent A1C goals (such
 as <7.5% [<58 mmol/mol]) may be
-appropriate for youth who cannot ar-
-ticulate symptoms of hypoglycemia;
+appropriate for youth who cannot articulate symptoms of hypoglycemia;
 have hypoglycemia unawareness; lack
 advanced insulin delivery technology
-and/or CGM; cannot check blood glu-
-cose regularly; or have nonglycemic
+and/or CGM; cannot check blood glucose regularly; or have nonglycemic
 factors that increase A1C (e.g., high
 glycators). B
 14.25 Even less stringent A1C goals
 (such as <8% [<64 mmol/mol]) may
 be appropriate for individuals with a
-history of severe hypoglycemia or lim-
-ited life expectancy or where the
+history of severe hypoglycemia or limited life expectancy or where the
 harms of treatment are greater than
 the beneﬁts. B
 14.26 Health care professionals may
 reasonably suggest more stringent A1C
 goals (such as <6.5% [<48 mmol/
 mol]) for selected individuals if they
-can be achieved without signiﬁcant hy-
-poglycemia, excessive weight gain, neg-
-ative impacts on well-being, or undue
+can be achieved without signiﬁcant hypoglycemia, excessive weight gain, negative impacts on well-being, or undue
 burden of care or in those who have
 nonglycemic factors that decrease
 A1C (e.g., lower erythrocyte life span).
@@ -997,25 +813,19 @@ Lower goals may also be appropriate
 during the honeymoon phase. B
 14.27 CGM metrics derived from CGM
 use over the most recent 14 days (or
-longer for youth with more glycemic var-
-iability), including time in range (70–180
+longer for youth with more glycemic variability), including time in range (70–180
 mg/dL [3.9–10.0 mmol/L]), time below
 range (<70 mg/dL [<3.9 mmol/L] and
 <54 mg/dL [<3.0 mmol/L]), and time
 above range (>180 mg/dL [>10.0
 mmol/L] and >250 mg/dL [>13.9
 mmol/L]), are recommended to be used
-in conjunction with A1C whenever possi-
-ble. E
-Current standards for diabetes manage-
-ment reﬂect the need to minimize hy-
-perglycemia as safely as possible. The
+in conjunction with A1C whenever possible. E
+Current standards for diabetes management reﬂect the need to minimize hyperglycemia as safely as possible. The
 Diabetes Control and Complications Trial
 (DCCT), which did not enroll children
 <13 years of age, demonstrated that
-near normalization of blood glucose lev-
-els was more difﬁcult to achieve in ado-
-lescents than in adults. Nevertheless,
+near normalization of blood glucose levels was more difﬁcult to achieve in adolescents than in adults. Nevertheless,
 the increased use of basal-bolus plans,
 insulin pumps, frequent blood glucose
 monitoring, CGM, AID systems, goal
@@ -1026,45 +836,32 @@ glucose goals recommended by the
 ADA (67,68), particularly in families in
 which the parents or caregivers as well
 as the child with diabetes participate
-jointly to perform the required diabe-
-tes-related tasks.
+jointly to perform the required diabetes-related tasks.
 Lower A1C in adolescence and young
 adulthood is associated with a lower risk
-and rate of microvascular and macrovas-
-cular complications (69–71) and demon-
-strates the effects of metabolic memory
+and rate of microvascular and macrovascular complications (69–71) and demonstrates the effects of metabolic memory
 (72–75).
-In addition, type 1 diabetes can be as-
-sociated with adverse effects on cognition
+In addition, type 1 diabetes can be associated with adverse effects on cognition
 during childhood and adolescence (6,76),
 and neurocognitive imaging differences
-related to hyperglycemia in children pro-
-vide another motivation for achieving
-glycemic goals (6). Several factors, in-
-cluding young age, severe hypoglycemia
-at <6 years of age, DKA, and chronic hy-
-perglycemia (76,77), contribute to ad-
-verse effects on brain development and
+related to hyperglycemia in children provide another motivation for achieving
+glycemic goals (6). Several factors, including young age, severe hypoglycemia
+at <6 years of age, DKA, and chronic hyperglycemia (76,77), contribute to adverse effects on brain development and
 function. However, meticulous use of
 therapeutic modalities such as rapid- and
 long-acting insulin analogs, technological
 advances (e.g., CGM, sensor-augmented
-pump therapy, and AID systems), and in-
-tensive self-management education now
+pump therapy, and AID systems), and intensive self-management education now
 make it more feasible to achieve glycemic
-goals while reducing the incidence of se-
-vere hypoglycemia (78–99). Please refer to
+goals while reducing the incidence of severe hypoglycemia (78–99). Please refer to
 Section 7, “Diabetes Technology,” for more
-information on technology to support peo-
-ple with diabetes.
+information on technology to support people with diabetes.
 Recent data with newer devices and
-insulins indicate that the risk of hypogly-
-cemia with lower A1C is less than it was
+insulins indicate that the risk of hypoglycemia with lower A1C is less than it was
 before (100–108). In addition, achieving
 lower A1C levels is likely facilitated by
 setting lower A1C goals (109). Lower
-goals may be possible during the honey-
-moon phase of type 1 diabetes. Special
+goals may be possible during the honeymoon phase of type 1 diabetes. Special
 consideration should be given to the
 risk of hypoglycemia in young children
 (aged <6 years) who are often unable
@@ -1075,41 +872,33 @@ achieved in children, including those
 aged <6 years, without increased risk
 of severe hypoglycemia (101). Recent
 data have demonstrated that the use of
-real-time CGM lowered A1C and in-
-creased TIR in adolescents and young
+real-time CGM lowered A1C and increased TIR in adolescents and young
 adults and was associated with a lower
 risk of hypoglycemia (110). Please refer
-to Section 6, “Glycemic Goals and Hypo-
-glycemia,” for more information on glyce-
-mic assessment.
+to Section 6, “Glycemic Goals and Hypoglycemia,” for more information on glycemic assessment.
 diabetesjournals.org/care
 Children and Adolescents
 S289
 ©AmericanDiabetesAssociation
 
 A strong relationship exists between
-the frequency of blood glucose monitor-
-ing and glycemic management (97–99,
+the frequency of blood glucose monitoring and glycemic management (97–99,
 111,112). Glucose levels for all children
 and adolescents with type 1 diabetes
 should be monitored multiple times daily
 by blood glucose monitoring and/or CGM.
-Recent data on children and adults sug-
-gest that use of CGM soon after type 1
+Recent data on children and adults suggest that use of CGM soon after type 1
 diabetes diagnosis is associated with
 improved A1C (84,85,113). In the U.S.,
-real-time CGM is approved for nonad-
-junctive use in children aged 2 years
+real-time CGM is approved for nonadjunctive use in children aged 2 years
 and older, and intermittently scanned
 CGM is approved for nonadjunctive use
-in children aged 4 years and older. Pa-
-rents, caregivers, and youth should be
+in children aged 4 years and older. Parents, caregivers, and youth should be
 offered initial and ongoing education
 and support for CGM use. Behavioral
 support may further improve ongoing
 CGM use (114). Metrics derived from
-CGM include percent TIR, time below tar-
-get range, and time above target range
+CGM include percent TIR, time below target range, and time above target range
 (115). While studies indicate a relationship
 between TIR and A1C (116,117), it is still
 uncertain
@@ -1119,10 +908,8 @@ ideal
 goal
 TIR
 should be for children, and further
-studies are needed. Please refer to Sec-
-tion 7, “Diabetes Technology,” for more
-information on the use of blood glu-
-cose meters, CGM, and insulin pumps.
+studies are needed. Please refer to Section 7, “Diabetes Technology,” for more
+information on the use of blood glucose meters, CGM, and insulin pumps.
 More information on insulin injection
 technique can be found in Section 9,
 “Pharmacologic Approaches to Glycemic
@@ -1137,70 +924,48 @@ or hypoglycemia unawareness.
 • Postprandial blood glucose values
 should be measured when there is a
 discrepancy between preprandial blood
-glucose values and A1C levels and to as-
-sess preprandial insulin doses in those
+glucose values and A1C levels and to assess preprandial insulin doses in those
 on basal-bolus or pump plans.
 Autoimmune Conditions
 Recommendation
-14.28 Assess for additional autoim-
-mune conditions soon after the di-
-agnosis of type 1 diabetes and if
+14.28 Assess for additional autoimmune conditions soon after the diagnosis of type 1 diabetes and if
 clinically relevant. B
 Because of the increased frequency of
 other autoimmune diseases in type 1
-diabetes, screening for thyroid dysfunc-
-tion and celiac disease should be consid-
-ered (118–122). Periodic screening in
-asymptomatic individuals has been rec-
-ommended, but the optimal frequency
+diabetes, screening for thyroid dysfunction and celiac disease should be considered (118–122). Periodic screening in
+asymptomatic individuals has been recommended, but the optimal frequency
 of screening is unclear.
-Although much less common than thy-
-roid dysfunction and celiac disease, other
+Although much less common than thyroid dysfunction and celiac disease, other
 autoimmune conditions, such as Addison
 disease (primary adrenal insufﬁciency),
-autoimmune hepatitis, autoimmune gas-
-tritis, dermatomyositis, and myasthenia
-gravis, occur more commonly in the popu-
-lation with type 1 diabetes than in the
+autoimmune hepatitis, autoimmune gastritis, dermatomyositis, and myasthenia
+gravis, occur more commonly in the population with type 1 diabetes than in the
 general pediatric population and should
-be assessed and monitored as clinically in-
-dicated. In addition, relatives of youth
+be assessed and monitored as clinically indicated. In addition, relatives of youth
 with type 1 diabetes should be offered
-testing for islet autoantibodies through re-
-search studies (e.g., TrialNet) and national
+testing for islet autoantibodies through research studies (e.g., TrialNet) and national
 programs for early diagnosis of preclinical
 type 1 diabetes (stages 1 and 2).
 Thyroid Disease
 Recommendations
 14.29 Consider testing children with
-type 1 diabetes for antithyroid per-
-oxidase and antithyroglobulin anti-
-bodies soon after diagnosis. B
+type 1 diabetes for antithyroid peroxidase and antithyroglobulin antibodies soon after diagnosis. B
 14.30 Measure thyroid-stimulating
 hormone concentrations at diagnosis
-when clinically stable or soon after op-
-timizing glycemia. If normal, suggest
+when clinically stable or soon after optimizing glycemia. If normal, suggest
 rechecking every 1–2 years or sooner
-if the youth has positive thyroid anti-
-bodies or develops symptoms or signs
-suggestive of thyroid dysfunction, thy-
-romegaly, an abnormal growth rate, or
+if the youth has positive thyroid antibodies or develops symptoms or signs
+suggestive of thyroid dysfunction, thyromegaly, an abnormal growth rate, or
 unexplained glycemic variability. B
 Autoimmune thyroid disease is the most
 common autoimmune disorder associated
-with diabetes, occurring in 17–30% of indi-
-viduals with type 1 diabetes (119,123,124).
+with diabetes, occurring in 17–30% of individuals with type 1 diabetes (119,123,124).
 At the time of diagnosis, 25% of children
-with type 1 diabetes have thyroid autoan-
-tibodies (125), the presence of which is
+with type 1 diabetes have thyroid autoantibodies (125), the presence of which is
 predictive of thyroid dysfunction—most
-commonly hypothyroidism, although hy-
-perthyroidism occurs in 0.5% of people
-with type 1 diabetes (126,127). For thy-
-roid autoantibodies, a study from Sweden
-indicated that antithyroid peroxidase anti-
-bodies were more predictive than antith-
-yroglobulin
+commonly hypothyroidism, although hyperthyroidism occurs in 0.5% of people
+with type 1 diabetes (126,127). For thyroid autoantibodies, a study from Sweden
+indicated that antithyroid peroxidase antibodies were more predictive than antithyroglobulin
 antibodies
 in
 multivariate
@@ -1215,55 +980,38 @@ should be repeated soon after a period of
 metabolic stability and achievement of
 glycemic goals. Subclinical hypothyroidism
 may be associated with an increased risk
-of symptomatic hypoglycemia and dyslipi-
-demia (129,130) and a reduced linear
-growth rate. Hyperthyroidism alters glu-
-cose metabolism and usually causes dete-
-rioration of glycemia.
+of symptomatic hypoglycemia and dyslipidemia (129,130) and a reduced linear
+growth rate. Hyperthyroidism alters glucose metabolism and usually causes deterioration of glycemia.
 Celiac Disease
 Recommendations
-14.31 Screen youth with type 1 diabe-
-tes for celiac disease by measuring IgA
-tissue transglutaminase (tTG) antibod-
-ies, with documentation of normal to-
-tal serum IgA levels, soon after the
+14.31 Screen youth with type 1 diabetes for celiac disease by measuring IgA
+tissue transglutaminase (tTG) antibodies, with documentation of normal total serum IgA levels, soon after the
 diagnosis of diabetes, or IgG tTG and
 deamidated gliadin antibodies if IgA is
 deﬁcient. B
-14.32 Repeat screening for celiac dis-
-ease within 2 years of diabetes diagno-
-sis and then again after 5 years and
+14.32 Repeat screening for celiac disease within 2 years of diabetes diagnosis and then again after 5 years and
 consider more frequent screening in
-youth who have symptoms or a ﬁrst-
-degree relative with celiac disease. B
-14.33 Individuals with conﬁrmed ce-
-liac disease should be placed on a
+youth who have symptoms or a ﬁrstdegree relative with celiac disease. B
+14.33 Individuals with conﬁrmed celiac disease should be placed on a
 gluten-free diet for treatment and to
 avoid complications. Youth and their
-caregivers should also have a consul-
-tation with a registered dietitian nu-
-tritionist experienced in managing
+caregivers should also have a consultation with a registered dietitian nutritionist experienced in managing
 both diabetes and celiac disease. B
-Celiac disease is an immune-mediated dis-
-order that occurs with increased frequency
+Celiac disease is an immune-mediated disorder that occurs with increased frequency
 in people with type 1 diabetes (1.6–16.4%
 of individuals compared with 0.3–1% in
 the general population) (118,121,122,
 131–134). Screening people with type 1
 diabetes for celiac disease is further justi-
 ﬁed by its association with osteoporosis,
-iron deﬁciency, growth failure, and po-
-tential increased risk of retinopathy and
+iron deﬁciency, growth failure, and potential increased risk of retinopathy and
 albuminuria (135–137).
 Screening for celiac disease includes
 measuring serum levels of IgA and tissue
 transglutaminase (tTG) IgA antibodies,
-or, with IgA deﬁciency, screening can in-
-clude measuring tTG IgG antibodies or
-deamidated gliadin peptide IgG antibod-
-ies. Because most cases of celiac disease
-are diagnosed within the ﬁrst 5 years af-
-ter the diagnosis of type 1 diabetes,
+or, with IgA deﬁciency, screening can include measuring tTG IgG antibodies or
+deamidated gliadin peptide IgG antibodies. Because most cases of celiac disease
+are diagnosed within the ﬁrst 5 years after the diagnosis of type 1 diabetes,
 screening should be considered at the
 S290
 Children and Adolescents
@@ -1272,22 +1020,15 @@ Diabetes Care Volume 48, Supplement 1, January 2025
 
 time of diagnosis and repeated at 2 and
 then 5 years (132) or if clinical symptoms
-indicate, such as poor growth or in-
-creased hypoglycemia (135).
-Although celiac disease can be diag-
-nosed more than 10 years after diabe-
-tes diagnosis, there are insufﬁcient data
+indicate, such as poor growth or increased hypoglycemia (135).
+Although celiac disease can be diagnosed more than 10 years after diabetes diagnosis, there are insufﬁcient data
 after 5 years to determine the optimal
 screening frequency. Measurement of
 tTG antibody should be considered at
 other times in individuals with symptoms
-suggestive of celiac disease (132). Moni-
-toring for symptoms should include an as-
-sessment of linear growth and weight gain
-(135). A small-bowel biopsy in antibody-
-positive children is recommended to con-
-ﬁrm the diagnosis (138). European guide-
-lines on screening for celiac disease in
+suggestive of celiac disease (132). Monitoring for symptoms should include an assessment of linear growth and weight gain
+(135). A small-bowel biopsy in antibody-positive children is recommended to con-
+ﬁrm the diagnosis (138). European guidelines on screening for celiac disease in
 children (not speciﬁc to children with
 type 1 diabetes) suggest that biopsy may
 not be necessary in symptomatic children
@@ -1296,74 +1037,54 @@ the upper limit of normal) provided that
 further testing is performed (veriﬁcation
 of endomysial antibody positivity on a
 separate blood sample). Whether this
-approach may be appropriate for asymp-
-tomatic children in high-risk groups re-
-mains an open question, though evidence
+approach may be appropriate for asymptomatic children in high-risk groups remains an open question, though evidence
 is emerging (139). It is also advisable to
 check for celiac disease–associated HLA
 types in individuals who are diagnosed
-without a small intestinal biopsy. In symp-
-tomatic children with type 1 diabetes and
+without a small intestinal biopsy. In symptomatic children with type 1 diabetes and
 conﬁrmed celiac disease, gluten-free diets
-reduce symptoms and rates of hypoglyce-
-mia (140). The challenging eating plan
+reduce symptoms and rates of hypoglycemia (140). The challenging eating plan
 restrictions associated with having both
 type 1 diabetes and celiac disease place a
-signiﬁcant burden on individuals. There-
-fore, a biopsy to conﬁrm the diagnosis of
+signiﬁcant burden on individuals. Therefore, a biopsy to conﬁrm the diagnosis of
 celiac disease is recommended, especially
-in asymptomatic children, before estab-
-lishing a diagnosis of celiac disease and
+in asymptomatic children, before establishing a diagnosis of celiac disease and
 endorsing signiﬁcant eating plan changes.
 Management of Cardiovascular Risk
 Factors
 Hypertension Screening
 Recommendation
-14.34 Blood pressure should be mea-
-sured at every routine visit. In youth
-with high blood pressure (blood pres-
-sure $90th percentile for age, sex,
+14.34 Blood pressure should be measured at every routine visit. In youth
+with high blood pressure (blood pressure $90th percentile for age, sex,
 and height or, in adolescents aged
 $13 years, blood pressure $120/80
-mmHg) on three separate measure-
-ments, ambulatory blood pressure mon-
-itoring should be strongly considered. B
+mmHg) on three separate measurements, ambulatory blood pressure monitoring should be strongly considered. B
 Hypertension Treatment
 Recommendations
 14.35 Treatment of elevated blood
 pressure (deﬁned as 90th to <95th
 percentile for age, sex, and height or, in
 adolescents aged $13 years, 120–129/
-<80 mmHg) is lifestyle modiﬁcation fo-
-cused on healthy nutrition, physical ac-
-tivity, sleep, and, if appropriate, weight
+<80 mmHg) is lifestyle modiﬁcation focused on healthy nutrition, physical activity, sleep, and, if appropriate, weight
 management. C
 14.36 After excluding other causes, in
 addition to lifestyle modiﬁcation, ACE
-inhibitors or angiotensin receptor block-
-ers should be started for treatment
+inhibitors or angiotensin receptor blockers should be started for treatment
 of conﬁrmed hypertension (deﬁned as
-blood pressure consistently $95th per-
-centile for age, sex, and height or, in
+blood pressure consistently $95th percentile for age, sex, and height or, in
 adolescents aged $13 years, $130/80
-mmHg). Due to the potential terato-
-genic effects, individuals of childbear-
-ing age should receive reproductive
-counseling, and ACE inhibitors and an-
-giotensin receptor blockers should be
+mmHg). Due to the potential teratogenic effects, individuals of childbearing age should receive reproductive
+counseling, and ACE inhibitors and angiotensin receptor blockers should be
 avoided in individuals of childbearing
-age who are not using reliable contra-
-ception. B
+age who are not using reliable contraception. B
 14.37 The goal of treatment is blood
 pressure <90th percentile for age, sex,
 and height or, in adolescents aged
 $13 years, <130/80 mmHg. C
 Blood pressure measurements should be
 performed using the appropriate size cuff
-with the youth seated and relaxed. Ele-
-vated blood pressure should be conﬁrmed
-on at least three separate days, and ambu-
-latory blood pressure monitoring should
+with the youth seated and relaxed. Elevated blood pressure should be conﬁrmed
+on at least three separate days, and ambulatory blood pressure monitoring should
 be considered. Evaluation should proceed
 as clinically indicated (141,142). Treatment
 is generally initiated with an ACE inhibitor,
@@ -1373,12 +1094,9 @@ used if the ACE inhibitor is not tolerated
 Dyslipidemia Screening
 Recommendations
 14.38 Initial lipid proﬁle should be
-performed soon after diagnosis, prefer-
-ably after glycemia has improved and
-age is $2 years. If initial LDL choles-
-terol is #100 mg/dL (#2.6 mmol/L),
-subsequent testing should be per-
-formed at 9–11 years of age. B Initial
+performed soon after diagnosis, preferably after glycemia has improved and
+age is $2 years. If initial LDL cholesterol is #100 mg/dL (#2.6 mmol/L),
+subsequent testing should be performed at 9–11 years of age. B Initial
 testing may be done with a nonfasting
 lipid level with conﬁrmatory testing
 with a fasting lipid panel.
@@ -1391,53 +1109,39 @@ Recommendations
 14.40 If lipids are abnormal, initial
 therapy should consist of optimizing
 glycemia and MNT to limit the amount
-of calories from fat to 25–30% and sat-
-urated fat to <7%, limit cholesterol to
+of calories from fat to 25–30% and saturated fat to <7%, limit cholesterol to
 <200 mg/day, avoid trans fats, and
-aim for 10% calories from monoun-
-saturated fats. A
+aim for 10% calories from monounsaturated fats. A
 14.41 Consider age-approved statins,
 in addition to
 MNT
 and lifestyle
 changes, for youth with type 1 diabetes
 who have LDL cholesterol $130 mg/dL
-($3.4 mmol/L). E Individuals of child-
-bearing age should receive reproductive
-counseling, and lipid-lowering medica-
-tions should be avoided in most individ-
-uals of childbearing age who are not
+($3.4 mmol/L). E Individuals of child-bearing age should receive reproductive
+counseling, and lipid-lowering medications should be avoided in most individuals of childbearing age who are not
 using reliable contraception. B
 14.42 The goal of therapy is an
 LDL cholesterol value <100 mg/dL
 (<2.6 mmol/L). E
 Population-based studies estimate that
 14–45% of children with type 1 diabetes
-have two or more atherosclerotic cardio-
-vascular disease risk factors (144–146),
-and the prevalence of cardiovascular dis-
-ease (CVD) risk factors increase with age
-(146) and among racial and ethnic mi-
-noritized groups (33), with girls having a
+have two or more atherosclerotic cardiovascular disease risk factors (144–146),
+and the prevalence of cardiovascular disease (CVD) risk factors increase with age
+(146) and among racial and ethnic minoritized groups (33), with girls having a
 higher risk burden than boys (145).
-Pathophysiology. The atherosclerotic pro-
-cess begins in childhood, and although ath-
-erosclerotic cardiovascular disease events
-are not expected to occur during child-
-hood, observations using a variety of meth-
-odologies show that youth with type 1
+Pathophysiology. The atherosclerotic process begins in childhood, and although atherosclerotic cardiovascular disease events
+are not expected to occur during childhood, observations using a variety of methodologies show that youth with type 1
 diabetes may have subclinical CVD within
 the ﬁrst decade of diagnosis (147–149).
 Studies of carotid intima media thickness
 have yielded inconsistent results (142,143).
-Screening. Diabetes predisposes the indi-
-vidual to the development of accelerated
+Screening. Diabetes predisposes the individual to the development of accelerated
 arteriosclerosis. Lipid evaluation for these
 individuals contributes to risk assessment
 and identiﬁes an important proportion of
 those with dyslipidemia. Therefore, initial
-screening should be done soon after di-
-agnosis. If the initial screen is normal,
+screening should be done soon after diagnosis. If the initial screen is normal,
 subsequent screening may be done at
 9–11 years of age, which is a stable time
 diabetesjournals.org/care
@@ -1453,17 +1157,11 @@ cholesterol level has been identiﬁed as
 a signiﬁcant predictor of the presence
 of atherosclerosis—as powerful as any
 other lipoprotein cholesterol measure in
-children and adolescents. For both chil-
-dren and adults, non-HDL cholesterol
-level seems to be more predictive of per-
-sistent dyslipidemia and, therefore, ath-
-erosclerosis and future events than total
-cholesterol, LDL cholesterol, or HDL cho-
-lesterol level alone. A major advantage
+children and adolescents. For both children and adults, non-HDL cholesterol
+level seems to be more predictive of persistent dyslipidemia and, therefore, atherosclerosis and future events than total
+cholesterol, LDL cholesterol, or HDL cholesterol level alone. A major advantage
 (151) of non-HDL cholesterol is that it
-can be accurately calculated in a nonfast-
-ing state and therefore is practical to ob-
-tain in clinical practice as a screening test
+can be accurately calculated in a nonfasting state and therefore is practical to obtain in clinical practice as a screening test
 (152). Youth with type 1 diabetes have
 a high prevalence of lipid abnormalities
 (144,151). Even if normal, screening
@@ -1471,10 +1169,8 @@ should be repeated within 3 years, as A1C
 and other cardiovascular risk factors can
 change dramatically during adolescence
 (153).
-Treatment. Pediatric lipid guidelines pro-
-vide some guidance relevant to children
-with type 1 diabetes and secondary dysli-
-pidemia (142,154,155); however, there
+Treatment. Pediatric lipid guidelines provide some guidance relevant to children
+with type 1 diabetes and secondary dyslipidemia (142,154,155); however, there
 are few studies on modifying lipid levels
 in children with type 1 diabetes. A 6-month
 trial of nutritional counseling produced a
@@ -1483,18 +1179,12 @@ signiﬁcant improvement in lipid levels
 with 6 months of exercise in adolescents
 demonstrated improvement in lipid levels
 (157). Data from the SEARCH for Diabetes
-in Youth (SEARCH) study show that im-
-proved glucose over a 2-year period is asso-
-ciated with a more favorable lipid proﬁle;
+in Youth (SEARCH) study show that improved glucose over a 2-year period is associated with a more favorable lipid proﬁle;
 however, improved glycemia alone will not
-normalize lipids in youth with type 1 diabe-
-tes and dyslipidemia (158).
+normalize lipids in youth with type 1 diabetes and dyslipidemia (158).
 Although intervention data are sparse,
-the American Heart Association catego-
-rizes children with type 1 diabetes in the
-highest tier for cardiovascular risk and rec-
-ommends both lifestyle and pharmaco-
-logic treatment for those with elevated
+the American Heart Association categorizes children with type 1 diabetes in the
+highest tier for cardiovascular risk and recommends both lifestyle and pharmacologic treatment for those with elevated
 LDL cholesterol levels (159,160). Initial
 therapy should include a nutrition plan
 that restricts saturated fat to 7% of total
@@ -1506,71 +1196,49 @@ and does not interfere with normal growth
 and development.
 Long-term safety and cardiovascular
 outcome efﬁcacy of statin therapy have
-been established for children with famil-
-ial hypercholesterolemia (161). At the
-time of this writing, rosuvastatin is indi-
-cated for children as young as 6 years
+been established for children with familial hypercholesterolemia (161). At the
+time of this writing, rosuvastatin is indicated for children as young as 6 years
 old (162). Statins should be avoided in
 individuals of childbearing age who are
 not using reliable contraception (see
 Section 15, “Management of Diabetes
 in Pregnancy,” for more information).
-The multicenter, randomized, placebo-
-controlled Adolescent Type 1 Diabetes
+The multicenter, randomized, placebo-controlled Adolescent Type 1 Diabetes
 Cardio-Renal Intervention Trial (AdDIT)
 provides safety data on pharmacologic
 treatment with an ACE inhibitor and
-statin in adolescents with type 1 diabe-
-tes (142).
+statin in adolescents with type 1 diabetes (142).
 Microvascular Complications
 Nephropathy Screening
 Recommendation
-14.43 Annual screening for albumin-
-uria with a random (morning sample
-preferred to avoid effects of exer-
-cise) spot urine sample for albumin-
-to-creatinine ratio should be consid-
-ered at puberty or at age >10 years,
+14.43 Annual screening for albuminuria with a random (morning sample
+preferred to avoid effects of exercise) spot urine sample for albumin-to-creatinine ratio should be considered at puberty or at age >10 years,
 whichever is earlier, once the youth
 has had diabetes for 5 years. B
 Nephropathy Treatment
 Recommendation
-14.44 An ACE inhibitor or an angioten-
-sin receptor blocker, titrated to nor-
-malization of albumin excretion, may
+14.44 An ACE inhibitor or an angiotensin receptor blocker, titrated to normalization of albumin excretion, may
 be considered when elevated urinary
 albumin-to-creatinine ratio (>30 mg/g)
 is documented (two of three urine
-samples obtained over a 6-month inter-
-val following efforts to improve glyce-
-mia and normalize blood pressure). E
-Due to the potential teratogenic ef-
-fects, individuals of childbearing age
+samples obtained over a 6-month interval following efforts to improve glycemia and normalize blood pressure). E
+Due to the potential teratogenic effects, individuals of childbearing age
 should receive reproductive counseling,
-and ACE inhibitors and angiotensin re-
-ceptor blockers should be avoided in in-
-dividuals of childbearing age who are
+and ACE inhibitors and angiotensin receptor blockers should be avoided in individuals of childbearing age who are
 not using reliable contraception. B
 Data from 7,549 participants <20 years
-of age in the T1D Exchange clinic regis-
-try emphasize the importance of meet-
-ing glycemic and blood pressure goals,
+of age in the T1D Exchange clinic registry emphasize the importance of meeting glycemic and blood pressure goals,
 particularly as diabetes duration increases,
-to reduce the risk of diabetic kidney dis-
-ease. The
+to reduce the risk of diabetic kidney disease. The
 data
 also
 underscore
 the
 importance of routine screening to ensure
-early diagnosis and timely treatment of al-
-buminuria (163). An estimation of glomer-
-ular ﬁltration rate (GFR), calculated with
-GFR-estimating equations using serum cre-
-atinine, height, age, and sex (164), should
+early diagnosis and timely treatment of albuminuria (163). An estimation of glomerular ﬁltration rate (GFR), calculated with
+GFR-estimating equations using serum creatinine, height, age, and sex (164), should
 be considered at baseline and repeated as
-indicated based on clinical status, age, dia-
-betes duration, and therapies. Improved
+indicated based on clinical status, age, dia-betes duration, and therapies. Improved
 methods are needed to screen for early
 GFR loss, since estimated GFR is inaccurate
 at GFR >60 mL/min/1.73 m2 (164,165).
@@ -1581,43 +1249,32 @@ not change the albumin-to-creatinine ratio
 over the course of the study (142).
 Retinopathy
 Recommendations
-14.45 An initial dilated and compre-
-hensive eye examination is recom-
-mended once youth have had type 1
+14.45 An initial dilated and comprehensive eye examination is recommended once youth have had type 1
 diabetes for 3–5 years, provided they
 are aged $11 years or puberty has
 started, whichever is earlier. B
-14.46 After the initial examination, re-
-peat dilated and comprehensive eye
-examination every 2 years. Less fre-
-quent examinations, every 4 years,
+14.46 After the initial examination, repeat dilated and comprehensive eye
+examination every 2 years. Less frequent examinations, every 4 years,
 may be acceptable on the advice of an
 eye care professional and based on
-risk factor assessment, including a his-
-tory of A1C <8% (<64 mmol/mol). B
-14.47 Programs that use retinal pho-
-tography (with remote reading or use
-of a validated assessment tool) to im-
-prove access to diabetic retinopathy
+risk factor assessment, including a history of A1C <8% (<64 mmol/mol). B
+14.47 Programs that use retinal photography (with remote reading or use
+of a validated assessment tool) to improve access to diabetic retinopathy
 screening can be appropriate screening
 strategies for diabetic retinopathy. Such
 programs need to provide pathways for
 timely referral for a comprehensive eye
 examination when indicated. B
-Retinopathy (like albuminuria) most com-
-monly occurs after the onset of puberty
+Retinopathy (like albuminuria) most commonly occurs after the onset of puberty
 and after 5–10 years of diabetes duration
 (166). It is currently recognized that there
-is a low risk of development of vision-
-threatening retinal lesions prior to 12 years
+is a low risk of development of vision-threatening retinal lesions prior to 12 years
 of age (167,168). A 2019 publication based
 on the follow-up of the DCCT adolescent
 cohort supports a lower frequency of
-eye examinations than previously recom-
-mended, particularly in adolescents with
+eye examinations than previously recommended, particularly in adolescents with
 A1C closer to the goal range (169,170).
-Autonomous artiﬁcial intelligence screen-
-ing for diabetic retinopathy has been
+Autonomous artiﬁcial intelligence screening for diabetic retinopathy has been
 shown to increase access to this routine
 S292
 Children and Adolescents
@@ -1625,25 +1282,19 @@ Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
 health maintenance (171). Referrals should
-be made to eye care professionals with ex-
-pertise in diabetic retinopathy and experi-
-ence in counseling pediatric individuals
-and families on the importance of preven-
-tion, early detection, and intervention.
+be made to eye care professionals with expertise in diabetic retinopathy and experience in counseling pediatric individuals
+and families on the importance of prevention, early detection, and intervention.
 Neuropathy
 Recommendation
-14.48 Consider an annual comprehen-
-sive foot exam at the start of puberty or
+14.48 Consider an annual comprehensive foot exam at the start of puberty or
 at age $10 years, whichever is earlier,
 once the youth has had type 1 diabetes
 for 5 years. The examination should
 include inspection, assessment of foot
 pulses, pinprick, and 10-g monoﬁlament
-sensation tests, testing of vibration sen-
-sation using a 128-Hz tuning fork, and
+sensation tests, testing of vibration sensation using a 128-Hz tuning fork, and
 ankle reﬂex tests. B
-Diabetic neuropathy rarely occurs in pre-
-pubertal children or after only 1–2 years of
+Diabetic neuropathy rarely occurs in prepubertal children or after only 1–2 years of
 diabetes (166), although data suggest a
 prevalence of distal peripheral neuropathy
 of 7% in 1,734 youth with type 1 diabetes
@@ -1651,11 +1302,9 @@ and association with the presence of CVD
 risk factors (172,173). A comprehensive
 foot exam, including inspection, palpation
 of dorsalis pedis and posterior tibial pulses,
-and determination of proprioception, vi-
-bration, and monoﬁlament sensation,
+and determination of proprioception, vibration, and monoﬁlament sensation,
 should be performed annually along with
-an assessment of symptoms of neuro-
-pathic pain (173). Foot inspection can be
+an assessment of symptoms of neuropathic pain (173). Foot inspection can be
 performed at each visit to educate youth
 regarding the importance of foot care (see
 Section 12, “Retinopathy, Neuropathy, and
@@ -1671,12 +1320,10 @@ and Management of Youth-Onset Type 2
 Diabetes” (3).
 The prevalence of type 2 diabetes in
 youth has continued to increase over the
-past 20 years (4).The CDC published pro-
-jections for type 2 diabetes prevalence
+past 20 years (4).The CDC published projections for type 2 diabetes prevalence
 using the SEARCH database. Assuming a
 2.3% annual increase, the prevalence in
-those under 20 years of age will quadru-
-ple in 40 years (174,175).
+those under 20 years of age will quadruple in 40 years (174,175).
 Evidence suggests that type 2 diabetes
 in youth is different not only from type 1
 diabetes but also from type 2 diabetes in
@@ -1684,8 +1331,7 @@ adults and has unique features, such as a
 more rapidly progressive decline in b-cell
 function and accelerated development of
 diabetes complications (3,176). Long-term
-follow-up data from the Treatment Op-
-tions for Type 2 Diabetes in Adolescents
+follow-up data from the Treatment Options for Type 2 Diabetes in Adolescents
 and Youth (TODAY) study reported most
 individuals with type 2 diabetes diagnosed
 as youth had microvascular complications
@@ -1698,101 +1344,69 @@ difﬁcult to implement and sustain healthy
 lifestyle changes and self-management
 behaviors (9,178–181). Additional risk
 factors associated with type 2 diabetes
-in youth include obesity and excess adi-
-posity (182), family history of diabetes
+in youth include obesity and excess adiposity (182), family history of diabetes
 possibly mediated by shared genetics,
 lifestyle, and environmental factors (183),
 female sex, maternal gestational diabetes
-mellitus (184), and adverse social determi-
-nants of health (176).
+mellitus (184), and adverse social determinants of health (176).
 As with type 1 diabetes, youth with
 type 2 diabetes spend much of the day
-in school. Therefore, close communica-
-tion with and the cooperation of school
-personnel are essential for optimal dia-
-betes management and safety and max-
-imal academic opportunities.
+in school. Therefore, close communication with and the cooperation of school
+personnel are essential for optimal dia-betes management and safety and maximal academic opportunities.
 Screening and Diagnosis
 Recommendations
-14.49 Risk-based screening for predia-
-betes and/or type 2 diabetes should
-be considered after the onset of pu-
-berty or $10 years of age, whichever
-occurs earlier, in youth with over-
-weight (BMI $85th percentile) or obe-
-sity (BMI $95th percentile) and who
-have one or more additional risk fac-
-tors for diabetes (see Table 2.5 for evi-
-dence grading of other risk factors).
+14.49 Risk-based screening for prediabetes and/or type 2 diabetes should
+be considered after the onset of puberty or $10 years of age, whichever
+occurs earlier, in youth with overweight (BMI $85th percentile) or obesity (BMI $95th percentile) and who
+have one or more additional risk factors for diabetes (see Table 2.5 for evidence grading of other risk factors).
 14.50 If screening is normal, repeat
-screening at a minimum of 2-year in-
-tervals E or more frequently if BMI is
+screening at a minimum of 2-year intervals E or more frequently if BMI is
 increasing. C
 14.51 Fasting plasma glucose, 2-h
-plasma glucose during a 75-g oral glu-
-cose tolerance test, and A1C can be
-used to test for prediabetes or diabe-
-tes in children and adolescents. B
+plasma glucose during a 75-g oral glucose tolerance test, and A1C can be
+used to test for prediabetes or diabetes in children and adolescents. B
 14.52 Children and adolescents with
 overweight or obesity in whom the
 diagnosis of type 2 diabetes is being
 considered should have a panel of
-pancreatic autoantibodies tested to ex-
-clude the possibility of autoimmune
+pancreatic autoantibodies tested to exclude the possibility of autoimmune
 type 1 diabetes. B
 In recent years, incidence and prevalence
-of type 2 diabetes in adolescents have in-
-creased dramatically, especially in histori-
-cally marginalized communities (185). A
+of type 2 diabetes in adolescents have increased dramatically, especially in historically marginalized communities (185). A
 few studies suggest oral glucose tolerance
 tests or fasting plasma glucose values as
 more suitable diagnostic tests than A1C in
 the pediatric population, especially among
-certain ethnicities (186), while fasting glu-
-cose alone may overdiagnose diabetes in
+certain ethnicities (186), while fasting glucose alone may overdiagnose diabetes in
 children (187,188). In addition, many of
-these studies do not recognize that diabe-
-tes diagnostic criteria are based on long-
-term health outcomes, and validations
+these studies do not recognize that diabetes diagnostic criteria are based on long-term health outcomes, and validations
 are not currently available in the pediatric
 population (189). An analysis of National
 Health and Nutrition Examination Survey
 (NHANES) data suggests using A1C for
 screening of high-risk youth (190). The
-ADA acknowledges the limited data sup-
-porting A1C for diagnosing type 2 diabetes
+ADA acknowledges the limited data supporting A1C for diagnosing type 2 diabetes
 in children and adolescents. Although A1C
-is not recommended for diagnosis of dia-
-betes in children with cystic ﬁbrosis or
+is not recommended for diagnosis of dia-betes in children with cystic ﬁbrosis or
 symptoms suggestive of acute onset of
-type 1 diabetes, and only A1C assays with-
-out interference are appropriate for chil-
-dren with hemoglobinopathies, the ADA
-continues to recommend A1C for diagno-
-sis of type 2 diabetes in this population
+type 1 diabetes, and only A1C assays without interference are appropriate for children with hemoglobinopathies, the ADA
+continues to recommend A1C for diagnosis of type 2 diabetes in this population
 (186).
 Diagnostic Challenges
-Given the current obesity epidemic, dis-
-tinguishing between type 1 and type 2
+Given the current obesity epidemic, distinguishing between type 1 and type 2
 diabetes in children can be difﬁcult.
 Overweight and obesity are common in
 children with type 1 diabetes (34), and
 diabetes-associated autoantibodies and
-ketosis may be present in pediatric indi-
-viduals with clinical features of type 2 dia-
-betes (including obesity and acanthosis
+ketosis may be present in pediatric individuals with clinical features of type 2 dia-betes (including obesity and acanthosis
 nigricans) (187). The presence of islet
 autoantibodies has been associated with
 faster progression to insulin deﬁciency
-(187). At the onset of diabetes, DKA oc-
-curs in 11% of youth aged 10–19 years
-with type 2 diabetes (191). Although un-
-common, type 2 diabetes has been ob-
-served in prepubertal children under the
+(187). At the onset of diabetes, DKA occurs in 11% of youth aged 10–19 years
+with type 2 diabetes (191). Although uncommon, type 2 diabetes has been observed in prepubertal children under the
 age of 10 years, thus it should be part of
 the differential in children with suggestive
-symptoms (192). Finally, obesity contrib-
-utes to the development of type 1 diabetes
+symptoms (192). Finally, obesity contributes to the development of type 1 diabetes
 in some individuals (193), which further
 diabetesjournals.org/care
 Children and Adolescents
@@ -1803,8 +1417,7 @@ blurs the lines between diabetes types.We
 must acknowledge that people with type 1
 diabetes can also experience weight gain
 and insulin resistance. However, accurate
-diagnosis is critical, as treatment plans, ed-
-ucational approaches, nutrition advice,
+diagnosis is critical, as treatment plans, educational approaches, nutrition advice,
 and outcomes differ markedly between
 individuals with predominantly insulin
 resistance and absolute insulinopenia
@@ -1812,31 +1425,23 @@ phenotypes. The signiﬁcant diagnostic dif-
 ﬁculties posed by maturity-onset diabetes
 of the young are discussed in Section 2,
 “Diagnosis and Classiﬁcation of Diabetes.”
-In addition, there are rare and atypical dia-
-betes cases that represent a challenge for
+In addition, there are rare and atypical dia-betes cases that represent a challenge for
 clinicians and researchers.
 Management
 Lifestyle Management
 Recommendations
-14.53 All youth with type 2 diabe-
-tes and their families should receive
-comprehensive DSMES that is spe-
-ciﬁc to youth with type 2 diabetes
+14.53 All youth with type 2 diabetes and their families should receive
+comprehensive DSMES that is speciﬁc to youth with type 2 diabetes
 and is culturally appropriate. B
 14.54 Youth with overweight or obesity
 and type 2 diabetes and their families
-should be provided with developmen-
-tally and culturally appropriate com-
-prehensive lifestyle programs that are
+should be provided with developmentally and culturally appropriate comprehensive lifestyle programs that are
 integrated with diabetes management
 to achieve at least a 7–10% decrease
 in excess weight. B
-14.55 Given the necessity of long-
-term weight management for youth
-with type 2 diabetes, lifestyle interven-
-tion should be based on a chronic care
-model and offered in the context of di-
-abetes care. E
+14.55 Given the necessity of long-term weight management for youth
+with type 2 diabetes, lifestyle intervention should be based on a chronic care
+model and offered in the context of diabetes care. E
 14.56 Youth with prediabetes and
 type 2 diabetes, like all children and
 adolescents, should be encouraged
@@ -1846,15 +1451,13 @@ daily (with muscle and bone strength
 training at least 3 days/week) B and to
 decrease sedentary recreational screen
 time. C
-14.57 Nutrition for youth with predi-
-abetes and type 2 diabetes, like for
+14.57 Nutrition for youth with prediabetes and type 2 diabetes, like for
 all children and adolescents, should
 focus on key nutrition principles (i.e.,
 eat more nonstarchy vegetables,
 whole fruits, legumes, whole grains,
 nuts and seeds, and low-fat dairy
-products and eat less meat, sugar-
-sweetened beverages, sweets, reﬁned
+products and eat less meat, sugar-sweetened beverages, sweets, reﬁned
 grains, and processed or ultraprocessed
 foods). B
 Glycemic Goals
@@ -1862,70 +1465,52 @@ Recommendations
 14.58 Real-time CGM or intermittently
 scanned CGM should be offered for
 diabetes management in youth with
-type 2 diabetes on multiple daily injec-
-tions or insulin pumps who are capable
+type 2 diabetes on multiple daily injections or insulin pumps who are capable
 of using the device safely (either by
 themselves or with a caregiver). The
 choice of device should be made based
-on an individual’s and family’s circum-
-stances, desires, and needs. E
-14.59 Glycemic status should be as-
-sessed at least every 3 months. E
+on an individual’s and family’s circumstances, desires, and needs. E
+14.59 Glycemic status should be assessed at least every 3 months. E
 14.60 Consider setting an A1C goal
 of <6.5% (<48 mmol/mol) for most
 children and adolescents with type 2
-diabetes who have a low risk of hy-
-poglycemia. For those at higher risk
+diabetes who have a low risk of hypoglycemia. For those at higher risk
 of hypoglycemia, A1C goals should
-be individualized as clinically appro-
-priate. C
+be individualized as clinically appropriate. C
 Pharmacologic Management
 Recommendations
 14.61 Initiate pharmacologic therapy,
 in addition to behavioral counseling
-for healthful nutrition and physical ac-
-tivity changes, at diagnosis of type 2
+for healthful nutrition and physical activity changes, at diagnosis of type 2
 diabetes. A
 14.62 In individuals with incidentally
-diagnosed or metabolically stable dia-
-betes (A1C <8.5% [<69 mmol/mol]
+diagnosed or metabolically stable dia-betes (A1C <8.5% [<69 mmol/mol]
 and asymptomatic), metformin is the
 initial
 pharmacologic
 treatment
 of
 choice if kidney function is normal. A
-14.63 Youth with marked hyperglyce-
-mia (blood glucose $250 mg/dL [$13.9
+14.63 Youth with marked hyperglycemia (blood glucose $250 mg/dL [$13.9
 mmol/L], A1C $8.5% [$69 mmol/mol])
 without acidosis at diagnosis who are
 symptomatic with polyuria, polydipsia,
 nocturia, and/or weight loss should be
 treated initially with long-acting insulin
-while metformin is initiated and ti-
-trated. B
-14.64 Initiate subcutaneous or in-
-travenous insulin treatment in indi-
-viduals with ketoacidosis to rapidly
+while metformin is initiated and titrated. B
+14.64 Initiate subcutaneous or intravenous insulin treatment in individuals with ketoacidosis to rapidly
 correct the hyperglycemia and the
-metabolic derangement. Once aci-
-dosis is resolved, metformin should
-be initiated while subcutaneous in-
-sulin therapy is continued. A
+metabolic derangement. Once acidosis is resolved, metformin should
+be initiated while subcutaneous insulin therapy is continued. A
 14.65 In individuals presenting with
 severe hyperglycemia (blood glucose
 $600 mg/dL [$33.3 mmol/L]), consider
-assessment for hyperglycemic hyperos-
-molar state. A
-14.66 If glycemic goals are no lon-
-ger met with metformin (with or
-without long-acting insulin), gluca-
-gon-like peptide 1 (GLP-1) receptor
-agonist therapy and/or empagliﬂo-
-zin should be considered in children
+assessment for hyperglycemic hyperosmolar state. A
+14.66 If glycemic goals are no longer met with metformin (with or
+without long-acting insulin), glucagon-like peptide 1 (GLP-1) receptor
+agonist therapy and/or empagliﬂozin should be considered in children
 10 years of age or older. A
-14.67 When choosing glucose-lower-
-ing or other medications for youth
+14.67 When choosing glucose-lowering or other medications for youth
 with overweight or obesity and type 2
 diabetes, consider medication-taking
 behavior and the medications’ effect
@@ -1933,15 +1518,13 @@ on weight. E
 14.68 For youth not meeting glycemic
 goals, consider maximizing noninsulin
 therapies (metformin, a GLP-1 receptor
-agonist, and empagliﬂozin) before initi-
-ating and/or the intensifying insulin
+agonist, and empagliﬂozin) before initiating and/or the intensifying insulin
 therapy plan. E
 14.69 In individuals initially treated
 with insulin and metformin and/or
 other glucose-lowering medications who
 are meeting glucose goals based on
-blood glucose monitoring or CGM, insu-
-lin can be tapered over 2–6 weeks by
+blood glucose monitoring or CGM, insulin can be tapered over 2–6 weeks by
 decreasing the insulin dose 10–30%
 every few days. B
 Treatment of youth-onset type 2 diabetes
@@ -1949,29 +1532,21 @@ should
 include
 lifestyle
 management,
-DSMES, and pharmacologic treatment. Ini-
-tial treatment of youth with obesity and
+DSMES, and pharmacologic treatment. Initial treatment of youth with obesity and
 diabetes must consider that diabetes type
 is often uncertain in the ﬁrst few weeks of
 treatment due to overlap in presentation
 and that a substantial percentage of youth
-with type 2 diabetes will present with clini-
-cally signiﬁcant ketoacidosis (194). There-
-fore, initial therapy should address the
+with type 2 diabetes will present with clinically signiﬁcant ketoacidosis (194). Therefore, initial therapy should address the
 hyperglycemia and associated metabolic
-derangements irrespective of ultimate dia-
-betes type, with adjustment of therapy
+derangements irrespective of ultimate dia-betes type, with adjustment of therapy
 once metabolic compensation has been
 established and subsequent information,
-such as islet autoantibody results, be-
-comes available. Figure 14.1 provides an
-approach to the initial treatment of new-
-onset diabetes in youth with overweight
+such as islet autoantibody results, becomes available. Figure 14.1 provides an
+approach to the initial treatment of new-onset diabetes in youth with overweight
 or obesity with clinical suspicion of type 2
 diabetes.
-Glycemic goals should be individual-
-ized, taking into consideration the long-
-term health beneﬁts of more stringent
+Glycemic goals should be individualized, taking into consideration the long-term health beneﬁts of more stringent
 goals and risk for adverse effects, such
 as hypoglycemia. A lower A1C goal of
 <6.5% in youth with type 2 diabetes
@@ -1983,28 +1558,22 @@ Children and Adolescents
 Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
-complications in youth with type 2 dia-
-betes (177,195–199).
+complications in youth with type 2 dia-betes (177,195–199).
 Self-management in pediatric diabetes
 involves both the youth and their parents
 or adult caregivers. Individuals and their
-families should receive education and sup-
-port for healthful nutrition and physical
+families should receive education and support for healthful nutrition and physical
 activity, such as a balanced meal plan,
 achieving and maintaining a healthy
 weight, and regular physical activity.
 Physical activity should include aerobic,
-muscle-strengthening, and bone-strength-
-ening activities (24). A family-centered
+muscle-strengthening, and bone-strengthening activities (24). A family-centered
 approach to nutrition and lifestyle modiﬁ-
-cation is essential in children and adoles-
-cents with type 2 diabetes, and nutrition
-recommendations should be culturally ap-
-propriate and sensitive to family resources
+cation is essential in children and adolescents with type 2 diabetes, and nutrition
+recommendations should be culturally appropriate and sensitive to family resources
 (see Section 5, “Facilitating Positive Health
 Behaviors and Well-being to Improve
-Health Outcomes”). Given the complex so-
-cial and environmental context surrounding
+Health Outcomes”). Given the complex social and environmental context surrounding
 youth with type 2 diabetes, individual-level
 lifestyle interventions may not be sufﬁcient
 to address the complex interplay of family
@@ -2015,40 +1584,28 @@ An interprofessional diabetes team,
 including a physician, diabetes care and
 education specialist (CDCES), registered
 dietitian nutritionist, and behavioral health
-specialist or social worker, is essential. In ad-
-dition to achieving glycemic goals and
+specialist or social worker, is essential. In addition to achieving glycemic goals and
 self-management education (200–202),
-initial treatment must include manage-
-ment of comorbidities such as obesity,
-dyslipidemia, hypertension, and micro-
-vascular complications.
+initial treatment must include management of comorbidities such as obesity,
+dyslipidemia, hypertension, and microvascular complications.
 Current pharmacologic treatment options
-for youth-onset type 2 diabetes are lim-
-ited to four approved drug classes: insulin,
+for youth-onset type 2 diabetes are limited to four approved drug classes: insulin,
 metformin, glucagon-like peptide 1 (GLP-1)
 receptor agonists, and sodium–glucose
 cotransporter 2 inhibitors. Presentation
-with ketoacidosis or marked ketosis re-
-quires a period of insulin therapy until
+with ketoacidosis or marked ketosis requires a period of insulin therapy until
 fasting and postprandial glycemia have
 been restored to normal or near-normal
-levels. Insulin pump therapy may be con-
-sidered as an option for those on long-
-term multiple daily injections who are able
-to safely manage the device. Initial treat-
-ment should also be with insulin when the
+levels. Insulin pump therapy may be considered as an option for those on long-term multiple daily injections who are able
+to safely manage the device. Initial treatment should also be with insulin when the
 distinction between type 1 diabetes and
 type 2 diabetes is unclear and in individuals
-who have random blood glucose concen-
-trations $250 mg/dL ($13.9 mmol/L)
+who have random blood glucose concentrations $250 mg/dL ($13.9 mmol/L)
 and/or A1C $8.5% ($69 mmol/mol)
 (203). Metformin therapy should be added
 after resolution of ketosis or ketoacidosis.
-When initial insulin treatment is not re-
-quired, initiation of metformin is recom-
-mended as ﬁrst-line therapy. The TODAY
-study found that metformin alone pro-
-vided durable glycemic management (A1C
+When initial insulin treatment is not required, initiation of metformin is recommended as ﬁrst-line therapy. The TODAY
+study found that metformin alone provided durable glycemic management (A1C
 For new-onset diabetes in youth with overweight or obesity with clinical suspicion of
 type 2 diabetes, initiate lifestyle management and diabetes education 
 • Metformin
@@ -2107,32 +1664,23 @@ To date, the TODAY study is the only
 trial combining lifestyle and metformin
 therapy in youth with type 2 diabetes; the
 combination did not perform better than
-metformin alone in achieving durable gly-
-cemic levels (204).
+metformin alone in achieving durable glycemic levels (204).
 Randomized controlled trials in youth
 have shown that GLP-1 receptor agonists
 are safe and effective for decreasing A1C
 (206–210) and promoting weight loss at
 higher doses approved for obesity (211).
-Use of GLP-1 receptor agonists can in-
-crease the frequency of gastrointestinal
-side effects and should not be used in in-
-dividuals with a family history of medul-
-lary thyroid cancer.
+Use of GLP-1 receptor agonists can increase the frequency of gastrointestinal
+side effects and should not be used in individuals with a family history of medullary thyroid cancer.
 In addition to GLP-1 receptor agonists,
 sodium–glucose cotransporter-2 inhibitors
 are well-studied drugs in adults with type 2
-diabetes, and empagliﬂozin is now ap-
-proved for use in youth with type 2 diabe-
-tes. In a recent multicenter double-blind,
+diabetes, and empagliﬂozin is now approved for use in youth with type 2 diabetes. In a recent multicenter double-blind,
 placebo-controlled trial, 158 children with
 type 2 diabetes aged between 10 and
-17 years were randomized to 10 mg empa-
-gliﬂozin, 5 mg linagliptin, or placebo. Partic-
-ipants in the empagliﬂozin group who did
+17 years were randomized to 10 mg empagliﬂozin, 5 mg linagliptin, or placebo. Participants in the empagliﬂozin group who did
 not have A1C below 7.0% by week 12
-underwent a second double-blinded ran-
-domization at week 14 to either remain on
+underwent a second double-blinded randomization at week 14 to either remain on
 10 mg of empagliﬂozin or increase their
 dose to 25 mg. In the empagliﬂozin pooled
 group compared with the placebo group,
@@ -2141,31 +1689,25 @@ there was a signiﬁcant reduction in A1C of
 of severe hypoglycemia during the study
 (212).
 Blood glucose monitoring plans should
-be individualized, taking into consider-
-ation the pharmacologic treatment of the
+be individualized, taking into consideration the pharmacologic treatment of the
 person. Although data on CGM in youth
 with type 2 diabetes are sparse (213,214),
 CGM could be considered in individuals
-requiring frequent blood glucose monitor-
-ing for diabetes management.
+requiring frequent blood glucose monitoring for diabetes management.
 Metabolic Surgery
 Recommendations
-14.70 Metabolic surgery may be con-
-sidered for the treatment of adolescents
+14.70 Metabolic surgery may be considered for the treatment of adolescents
 with type 2 diabetes who have class 2
 obesity or higher (BMI >35 kg/m2 or
 >120% of 95th percentile for age and
 sex, whichever is lower) and who have
-elevated A1C and/or serious comorbid-
-ities despite lifestyle and pharmacologic
+elevated A1C and/or serious comorbidities despite lifestyle and pharmacologic
 intervention. A
 14.71 Metabolic surgery should be
-performed only by an experienced sur-
-geon working as part of a well-organized
+performed only by an experienced surgeon working as part of a well-organized
 and engaged interprofessional team,
 including a surgeon, endocrinologist,
-registered dietitian nutritionist, behav-
-ioral health specialist, and nurse. A
+registered dietitian nutritionist, behavioral health specialist, and nurse. A
 The results of weight loss and lifestyle
 interventions for obesity in children and
 adolescents have been disappointing, and
@@ -2173,37 +1715,27 @@ treatment options as adjuncts to lifestyle
 therapy are limited. Recent U.S. Food and
 Drug Administration–approved medications
 for youth ages 12 years and older include
-phentermine and topiramate extended-
-release capsules and GLP-1 receptor ago-
-nists (211,215–217). Over the last decade,
+phentermine and topiramate extended-release capsules and GLP-1 receptor agonists (211,215–217). Over the last decade,
 weight loss surgery has been increasingly
 performed in adolescents with obesity.
-Small retrospective analyses and a prospec-
-tive multicenter, nonrandomized study sug-
-gest that bariatric or metabolic surgery
+Small retrospective analyses and a prospective multicenter, nonrandomized study suggest that bariatric or metabolic surgery
 have beneﬁts in adolescents with obesity
 and type 2 diabetes like those observed in
 adults. Early follow-up studies indicate that
 adolescents experience similar degrees of
 weight loss compared with adults and even
-higher rates of type 2 diabetes and hyper-
-tension remission (218). A secondary data
-analysis from the Teen-Longitudinal Assess-
-ment of Bariatric Surgery (Teen-LABS) and
+higher rates of type 2 diabetes and hypertension remission (218). A secondary data
+analysis from the Teen-Longitudinal Assessment of Bariatric Surgery (Teen-LABS) and
 TODAY studies suggests surgical treatment
 of adolescents with severe obesity and
 type 2 diabetes is associated with improved
 glycemia compared with the agents used in
-the TODAY study (219); however, no ran-
-domized trials have compared the effective-
-ness and safety of surgery with those of
-conventional treatment options in adoles-
-cents and particularly with the vertical
+the TODAY study (219); however, no randomized trials have compared the effectiveness and safety of surgery with those of
+conventional treatment options in adolescents and particularly with the vertical
 sleeve gastrectomy, which is the most
 widely performed metabolic surgery in
 adolescents (220). The guidelines used as
-an indication for metabolic surgery in ado-
-lescents generally include class 2 obesity
+an indication for metabolic surgery in adolescents generally include class 2 obesity
 or higher (BMI >35 kg/m2 or >120% of
 95th percentile for age and sex, whichever
 is lower, with comorbidities) or BMI
@@ -2211,47 +1743,32 @@ is lower, with comorbidities) or BMI
 (221–227). A number of groups, including
 the Pediatric Bariatric Study Group and
 Teen-LABS study, have demonstrated the
-effectiveness of metabolic surgery in ado-
-lescents (221–225). However, long-term
-data on the rates of complications, reopera-
-tions, nutritional deﬁciencies, and diabetes
+effectiveness of metabolic surgery in adolescents (221–225). However, long-term
+data on the rates of complications, reoperations, nutritional deﬁciencies, and diabetes
 recurrence are still needed.
 Prevention and Management of
 Diabetes Complications
 Hypertension
 Recommendations
-14.72 Blood pressure should be mea-
-sured at every clinic visit. In youth with
+14.72 Blood pressure should be measured at every clinic visit. In youth with
 high blood pressure (blood pressure
 $ 90th percentile for age, sex, and
 height or, in adolescents aged $13 years,
 $120/80 mmHg) on three separate
-measurements, ambulatory blood pres-
-sure monitoring should be strongly con-
-sidered. B
-14.73 After excluding secondary hyper-
-tension, treatment of elevated blood
-pressure (deﬁned as 90th to <95th per-
-centile for age, sex, and height or, in
+measurements, ambulatory blood pressure monitoring should be strongly considered. B
+14.73 After excluding secondary hypertension, treatment of elevated blood
+pressure (deﬁned as 90th to <95th percentile for age, sex, and height or, in
 adolescents aged $13 years, 120–129/
-<80 mmHg) is lifestyle modiﬁcation fo-
-cused on healthy nutrition, physical ac-
-tivity, sleep, and, if appropriate, weight
+<80 mmHg) is lifestyle modiﬁcation focused on healthy nutrition, physical activity, sleep, and, if appropriate, weight
 management. C
-14.74 In addition to lifestyle modiﬁca-
-tion, ACE inhibitors or angiotensin re-
-ceptor blockers should be started for
+14.74 In addition to lifestyle modiﬁcation, ACE inhibitors or angiotensin receptor blockers should be started for
 treatment of conﬁrmed hypertension
-(deﬁned as blood pressure consis-
-tently $95th percentile for age, sex,
+(deﬁned as blood pressure consistently $95th percentile for age, sex,
 and height or, in adolescents aged
 $13 years, $130/80 mmHg). Due to
-the potential teratogenic effects, indi-
-viduals of childbearing age should
+the potential teratogenic effects, individuals of childbearing age should
 receive reproductive counseling, and
-ACE inhibitors and angiotensin recep-
-tor blockers should be avoided in indi-
-viduals of childbearing age who are
+ACE inhibitors and angiotensin receptor blockers should be avoided in individuals of childbearing age who are
 not using reliable contraception. B
 14.75 The goal of treatment is blood
 pressure <90th percentile for age, sex,
@@ -2259,8 +1776,7 @@ and height or, in adolescents aged
 $13 years, <130/80 mmHg. C
 Nephropathy
 Recommendations
-14.76 Urine albumin-to-creatinine ra-
-tio should be obtained at the time of
+14.76 Urine albumin-to-creatinine ratio should be obtained at the time of
 diagnosis and annually thereafter. An
 elevated urine albumin-to-creatinine
 ratio (>30 mg/g creatinine) should be
@@ -2274,44 +1790,32 @@ Diabetes Care Volume 48, Supplement 1, January 2025
 rate (GFR) should be determined at
 the time of diagnosis and annually
 thereafter. E
-14.78 In youth with diabetes and hy-
-pertension, either an ACE inhibitor or
-an angiotensin receptor blocker is rec-
-ommended for those with modestly
+14.78 In youth with diabetes and hypertension, either an ACE inhibitor or
+an angiotensin receptor blocker is recommended for those with modestly
 elevated urinary albumin-to-creatinine
 ratio (30–299 mg/g creatinine) and
 should be considered for those with
 urinary
 albumin-to-creatinine
 ratio
->300 mg/g creatinine and/or esti-
-mated GFR <60 mL/min/1.73 m2. E
-Due to the potential teratogenic ef-
-fects, individuals of childbearing age
-should receive reproductive counsel-
-ing, and ACE inhibitors and angiotensin
+>300 mg/g creatinine and/or estimated GFR <60 mL/min/1.73 m2. E
+Due to the potential teratogenic effects, individuals of childbearing age
+should receive reproductive counseling, and ACE inhibitors and angiotensin
 receptor blockers should be avoided
 in individuals of childbearing age
-who are not using reliable contracep-
-tion. B
+who are not using reliable contraception. B
 14.79 For youth with nephropathy,
 continue monitoring (yearly and/or
-as indicated by urinary albumin-to-
-creatinine ratio and estimated GFR)
+as indicated by urinary albumin-to-creatinine ratio and estimated GFR)
 to detect disease progression. E
-14.80 Referral to nephrology is rec-
-ommended in case of uncertainty of
-etiology, worsening urinary albumin-
-to-creatinine ratio, or decrease in esti-
-mated GFR. E
+14.80 Referral to nephrology is recommended in case of uncertainty of
+etiology, worsening urinary albumin-to-creatinine ratio, or decrease in estimated GFR. E
 Neuropathy
 Recommendations
 14.81 Youth with type 2 diabetes
 should be screened for the presence
 of neuropathy by foot examination at
-diagnosis and annually. The examina-
-tion should include inspection, assess-
-ment of foot pulses, pinprick and 10-g
+diagnosis and annually. The examination should include inspection, assessment of foot pulses, pinprick and 10-g
 monoﬁlament sensation tests, testing
 of vibration sensation using a 128-Hz
 tuning fork, and ankle reﬂex tests. C
@@ -2327,8 +1831,7 @@ Recommendations
 be performed by dilated fundoscopy at
 or soon after diagnosis and annually
 thereafter. C
-14.84 Optimizing glycemia is recom-
-mended to decrease the risk or slow
+14.84 Optimizing glycemia is recommended to decrease the risk or slow
 the progression of retinopathy. B
 14.85
 Less
@@ -2337,15 +1840,10 @@ examination
 (every 2 years) may be considered if
 achieving glycemic goals and a normal
 eye exam. C
-14.86 Programs that use retinal pho-
-tography (with remote reading or use
-of a validated assessment tool) to im-
-prove access to diabetic retinopathy
-screening can be appropriate screen-
-ing strategies for diabetic retinopathy.
-Such programs need to provide path-
-ways for timely referral for a com-
-prehensive eye examination when
+14.86 Programs that use retinal photography (with remote reading or use
+of a validated assessment tool) to improve access to diabetic retinopathy
+screening can be appropriate screening strategies for diabetic retinopathy.
+Such programs need to provide pathways for timely referral for a comprehensive eye examination when
 indicated. E
 Metabolic Dysfunction–Associated
 Steatotic Liver Disease Recommendations
@@ -2357,14 +1855,12 @@ measuring AST and ALT) should be done
 at diagnosis and annually thereafter. B
 14.88 Referral to gastroenterology
 should be considered for persistently
-elevated or worsening transami-
-nases. B
+elevated or worsening transaminases. B
 Obstructive Sleep Apnea
 Recommendation
 14.89 Screening for symptoms of
 sleep apnea should be done at
-each visit, and referral to a pediat-
-ric sleep specialist for evaluation
+each visit, and referral to a pediatric sleep specialist for evaluation
 and a polysomnogram, if indicated,
 is recommended. Obstructive sleep
 apnea should be treated when
@@ -2375,50 +1871,36 @@ Recommendations
 syndrome in female adolescents with
 type 2 diabetes, including laboratory
 studies, when indicated. B
-14.91 Metformin, in addition to life-
-style modiﬁcation, is likely to improve
-the menstrual cyclicity and hyperan-
-drogenism in female individuals with
+14.91 Metformin, in addition to life-style modiﬁcation, is likely to improve
+the menstrual cyclicity and hyperandrogenism in female individuals with
 type 2 diabetes. E
 Cardiovascular Disease
 Recommendation
 14.92 Intensive lifestyle interventions
 focusing on weight loss, dyslipidemia,
-hypertension, and dysglycemia are im-
-portant to prevent overt macrovascu-
-lar disease in early adulthood. E
+hypertension, and dysglycemia are important to prevent overt macrovascular disease in early adulthood. E
 Dyslipidemia
 Recommendations
-14.93 Lipid screening should be per-
-formed initially after optimizing gly-
-cemia and annually thereafter. B
-14.94 Optimal goals are LDL choles-
-terol <100 mg/dL (<2.6 mmol/L),
+14.93 Lipid screening should be performed initially after optimizing glycemia and annually thereafter. B
+14.94 Optimal goals are LDL cholesterol <100 mg/dL (<2.6 mmol/L),
 HDL cholesterol >35 mg/dL (>0.91
 mmol/L), and triglycerides <150 mg/dL
 (<1.7 mmol/L). E
 14.95 If lipids are abnormal, initial
 therapy should consist of optimizing
-glycemia and medical nutritional ther-
-apy to limit the amount of calories from
+glycemia and medical nutritional therapy to limit the amount of calories from
 fat to 25–30% and saturated fat to
 <7%, limit cholesterol to <200 mg/day,
-avoid trans fats, and aim for 10% cal-
-ories from monounsaturated fats for el-
-evated LDL. For elevated triglycerides,
+avoid trans fats, and aim for 10% calories from monounsaturated fats for elevated LDL. For elevated triglycerides,
 MNT should also focus on decreasing
-carbohydrate intake and increasing die-
-tary n-3 fatty acids in addition to the
+carbohydrate intake and increasing dietary n-3 fatty acids in addition to the
 above changes. A
 14.96 If LDL cholesterol remains
 >130 mg/dL (>3.4 mmol/L) after
-6 months of dietary intervention, ini-
-tiate therapy with statin, with a goal
+6 months of dietary intervention, initiate therapy with statin, with a goal
 of LDL <100 mg/dL (<2.6 mmol/L).
-Due to the potential teratogenic ef-
-fects, individuals of childbearing age
-should receive reproductive counsel-
-ing, and statins should be avoided in
+Due to the potential teratogenic effects, individuals of childbearing age
+should receive reproductive counseling, and statins should be avoided in
 individuals of childbearing age who
 are not using reliable contraception. B
 14.97 If triglycerides are >400 mg/dL
@@ -2429,14 +1911,10 @@ of <400 mg/dL (<4.7 mmol/L) fasting
 to reduce risk for pancreatitis. C
 Cardiac Function Testing
 Recommendation
-14.98 Routine screening for heart dis-
-ease with electrocardiogram, echocar-
-diogram, or stress testing is not re-
-commended in asymptomatic youth
+14.98 Routine screening for heart disease with electrocardiogram, echocardiogram, or stress testing is not recommended in asymptomatic youth
 with type 2 diabetes. B
 Comorbidities may already be present
-at the time of diagnosis of type 2 diabe-
-tes in youth (176,228). Therefore, blood
+at the time of diagnosis of type 2 diabetes in youth (176,228). Therefore, blood
 pressure measurement, a fasting lipid
 diabetesjournals.org/care
 Children and Adolescents
@@ -2444,33 +1922,24 @@ S297
 ©AmericanDiabetesAssociation
 
 panel, assessment of random urine
-albumin-to-creatinine ratio, foot exami-
-nation for neuropathy, and a dilated eye
-examination should be performed at di-
-agnosis. Additional medical conditions
+albumin-to-creatinine ratio, foot examination for neuropathy, and a dilated eye
+examination should be performed at diagnosis. Additional medical conditions
 that may need to be addressed include
-polycystic ovary disease and other co-
-morbidities associated with pediatric
+polycystic ovary disease and other comorbidities associated with pediatric
 obesity, such as sleep apnea, hepatic
 steatosis, orthopedic complications, and
 psychosocial concerns. The ADA position
 statement “Evaluation and Management
 of Youth-Onset Type 2 Diabetes” (3)
 provides guidance on the prevention,
-screening, and treatment of type 2 dia-
-betes and its comorbidities in children
+screening, and treatment of type 2 dia-betes and its comorbidities in children
 and adolescents.
-Youth-onset type 2 diabetes is associ-
-ated with signiﬁcant microvascular and
-macrovascular risk burden and a substan-
-tial increase in the risk of cardiovascular
+Youth-onset type 2 diabetes is associated with signiﬁcant microvascular and
+macrovascular risk burden and a substantial increase in the risk of cardiovascular
 morbidity and mortality at an earlier age
 than in those diagnosed later in life (177,
-229).The higher complication risk in earlier-
-onset type 2 diabetes is likely related to
-prolonged lifetime exposure to hyperglyce-
-mia and other atherogenic risk factors, in-
-cluding insulin resistance, dyslipidemia,
+229).The higher complication risk in earlieronset type 2 diabetes is likely related to
+prolonged lifetime exposure to hyperglycemia and other atherogenic risk factors, including insulin resistance, dyslipidemia,
 hypertension, and chronic inﬂammation.
 There is a low riskof hypoglycemia in youth
 with type 2 diabetes, even if they are being
@@ -2481,82 +1950,55 @@ to be higher than those in youth with
 type 1 diabetes despite shorter diabetes
 duration and lower A1C (228). In addition,
 the progression of vascular abnormalities
-appears to be more pronounced in youth-
-onset type 2 diabetes than with type 1 di-
-abetes of similar duration, including ische-
-mic heart disease and stroke (229).
+appears to be more pronounced in youth-onset type 2 diabetes than with type 1 diabetes of similar duration, including ischemic heart disease and stroke (229).
 In youth with type 2 diabetes and
-polycystic ovary syndrome, oral contra-
-ceptives are appropriate agents.
+polycystic ovary syndrome, oral contraceptives are appropriate agents.
 Psychosocial Factors
 Recommendations
 14.99 Health care professionals should
-screen for food insecurity, housing sta-
-bility, health literacy, ﬁnancial barriers,
+screen for food insecurity, housing stability, health literacy, ﬁnancial barriers,
 and social or community support and
 apply that information to treatment
 decisions. E
-14.100 Use age-appropriate standard-
-ized and validated tools to screen for
-diabetes distress, depressive symp-
-toms, and behavioral health concerns
+14.100 Use age-appropriate standardized and validated tools to screen for
+diabetes distress, depressive symptoms, and behavioral health concerns
 in youth with type 2 diabetes, with
 attention to symptoms of depression
 and disordered eating, and refer to
-a qualiﬁed behavioral health profes-
-sional when indicated. B
-14.101 Starting at puberty, precon-
-ception counseling should be incorpo-
-rated into routine diabetes clinic visits
-for all individuals of childbearing po-
-tential because of the adverse preg-
-nancy outcomes in this population. A
+a qualiﬁed behavioral health professional when indicated. B
+14.101 Starting at puberty, preconception counseling should be incorporated into routine diabetes clinic visits
+for all individuals of childbearing potential because of the adverse pregnancy outcomes in this population. A
 Most youth with type 2 diabetes come
-from historically marginalized communi-
-ties, have low socioeconomic status, and
+from historically marginalized communities, have low socioeconomic status, and
 often experience multiple psychosocial
 stressors (9,40,42,231). Consideration of
 the sociocultural context and efforts to
 personalize diabetes management are of
 critical importance to minimize barriers
-to care, enhance participation, and maxi-
-mize response to treatment. Screening
+to care, enhance participation, and maximize response to treatment. Screening
 for food insecurity, housing stability, and
-other barriers related to the social deter-
-minants of health should be part of rou-
-tine pediatric diabetes care (232). Please
+other barriers related to the social determinants of health should be part of routine pediatric diabetes care (232). Please
 see Section 1, “Improving Care and
-Promoting Health in Populations,” for fur-
-ther information on how to screen and
-address social determinants of health–re-
-lated barriers.
+Promoting Health in Populations,” for further information on how to screen and
+address social determinants of health–related barriers.
 Evidence about psychosocial concerns
 in youth with type 2 diabetes is limited
 (233–236), but given the sociocultural
 context for many youth, combined with
-the medical burden and obesity associ-
-ated with type 2 diabetes, continuous
-monitoring of behavioral health is recom-
-mended. Symptoms of depression and
-disordered eating are common and asso-
-ciated with higher A1C (41,233,237,238).
-Early detection of psychological and be-
-havioral concerns can facilitate effective
-treatment options to improve psychoso-
-cial well-being and support diabetes (42).
+the medical burden and obesity associated with type 2 diabetes, continuous
+monitoring of behavioral health is recommended. Symptoms of depression and
+disordered eating are common and associated with higher A1C (41,233,237,238).
+Early detection of psychological and behavioral concerns can facilitate effective
+treatment options to improve psychosocial well-being and support diabetes (42).
 When psychological symptoms are identi-
-ﬁed, referral to a behavioral health profes-
-sional, ideally with experience in pediatric
+ﬁed, referral to a behavioral health professional, ideally with experience in pediatric
 diabetes, may be warranted. Although far
-less research has been done on psycholog-
-ical and behavioral interventions for youth
+less research has been done on psychological and behavioral interventions for youth
 with type 2 diabetes than for youth with
 type 1 diabetes, behavioral professionals
 can provide behavioral health care services
 to support youth with type 2 diabetes
-(50–52). Many of the medications pre-
-scribed for diabetes and psychiatric disor-
-ders are associated with weight gain and
+(50–52). Many of the medications prescribed for diabetes and psychiatric disorders are associated with weight gain and
 can increase concerns about eating, body
 shape, and weight (239,240).
 The TODAY study documented high
@@ -2573,46 +2015,31 @@ Tobacco, Electronic Cigarettes,
 Alcohol, and Cannabis
 Recommendations
 14.102 Adolescents and young adults
-should be screened for tobacco or nic-
-otine, electronic cigarettes, substance
+should be screened for tobacco or nicotine, electronic cigarettes, substance
 use, and alcohol use at diagnosis and
 regularly thereafter. C
-14.103 Elicit a smoking history at ini-
-tial and follow-up diabetes visits; dis-
-courage smoking in youth who do
+14.103 Elicit a smoking history at initial and follow-up diabetes visits; discourage smoking in youth who do
 not smoke and encourage smoking
 cessation in those who do smoke. A
 14.104 Electronic cigarette use or
 vaping should be discouraged. A
-14.105 Advise all youth with diabe-
-tes not to use cannabis recreation-
-ally in any form. E
+14.105 Advise all youth with diabetes not to use cannabis recreationally in any form. E
 The adverse health effects of smoking
-and use of tobacco products are well rec-
-ognized with respect to future cancer and
+and use of tobacco products are well recognized with respect to future cancer and
 CVD risk. Despite this, smoking rates are
-signiﬁcantly higher among youth with dia-
-betes than among youth without diabetes
-(242). In youth with diabetes, it is impor-
-tant to avoid additional CVD risk factors.
+signiﬁcantly higher among youth with dia-betes than among youth without diabetes
+(242). In youth with diabetes, it is important to avoid additional CVD risk factors.
 Smoking increases the risk of the onset of
-albuminuria; therefore, smoking avoid-
-ance is important to prevent both micro-
-vascular and macrovascular complications
-(150). Discouraging use of tobacco prod-
-ucts, including electronic cigarettes (243,
-244), is an important part of routine diabe-
-tes care. Individuals with diabetes should
-be advised to avoid vaping and using elec-
-tronic cigarettes, either as a way to stop
+albuminuria; therefore, smoking avoidance is important to prevent both microvascular and macrovascular complications
+(150). Discouraging use of tobacco products, including electronic cigarettes (243,
+244), is an important part of routine diabetes care. Individuals with diabetes should
+be advised to avoid vaping and using electronic cigarettes, either as a way to stop
 smoking tobacco or as a recreational drug.
-In younger children, it is important to as-
-sess exposure to cigarette smoke in the
+In younger children, it is important to assess exposure to cigarette smoke in the
 home because of the adverse effects of
 secondhand smoke and to discourage
 youth from ever smoking.
-As alcohol use has implications for gly-
-cemic management and safety in youth
+As alcohol use has implications for glycemic management and safety in youth
 and young adults with diabetes, efforts
 are warranted to reduce alcohol use and
 S298
@@ -2620,62 +2047,46 @@ Children and Adolescents
 Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
-increase education about the risks of alco-
-hol use and strategies to minimize risks. A
-psychoeducational intervention for adoles-
-cents with chronic medical conditions, in-
-cluding type 1 diabetes, has demonstrated
+increase education about the risks of alcohol use and strategies to minimize risks. A
+psychoeducational intervention for adolescents with chronic medical conditions, including type 1 diabetes, has demonstrated
 beneﬁts for knowledge, perceived beneﬁts,
 and reduced use (245). See also Section 5,
 “Facilitating Positive Health Behaviors and
 Well-being to Improve Health Outcomes.”
-Finally, increased legalization and multi-
-ple formulations of cannabis products have
+Finally, increased legalization and multiple formulations of cannabis products have
 resulted in increased use of these products
 among youth and young adults. In 2022,
-30.7% of 12th graders reported using can-
-nabis in the past year and 6.3% reported
+30.7% of 12th graders reported using cannabis in the past year and 6.3% reported
 using it daily over the past 30 days (246).
 Cannabis users with type 1 diabetes are at
 increased risk for hyperglycemic ketosis
 due to cannabis hyperemesis syndrome
-(severe nausea, abdominal pain, and vom-
-iting) (247). For youth with type 1 diabetes
-presenting with a hyperglycemic emer-
-gency, health care professionals should
+(severe nausea, abdominal pain, and vomiting) (247). For youth with type 1 diabetes
+presenting with a hyperglycemic emergency, health care professionals should
 consider cannabis hyperemesis syndrome
-in individuals with pH $7.4 and bicarbon-
-ate >15 mmol/L in the presence of ketosis
-(247). Routine diabetes care should dis-
-courage the use of recreational cannabis
+in individuals with pH $7.4 and bicarbonate >15 mmol/L in the presence of ketosis
+(247). Routine diabetes care should discourage the use of recreational cannabis
 in all forms. See Section 5, “Facilitating
 Positive Health Behaviors and Well-being
-to Improve Health Outcomes,” for more in-
-formation about smoking cessation, to-
-bacco, electronic cigarettes, and cannabis
+to Improve Health Outcomes,” for more information about smoking cessation, tobacco, electronic cigarettes, and cannabis
 in people with diabetes.
 TRANSITION FROM PEDIATRIC TO
 ADULT CARE
 Recommendations
 14.106 Diabetes care teams should
-implement transition preparation pro-
-grams for youth beginning in early ad-
-olescence and, at the latest, at least
+implement transition preparation programs for youth beginning in early adolescence and, at the latest, at least
 1 year before the anticipated transfer
 from pediatric to adult health care. E
 14.107 Interprofessional adult and
 pediatric health care teams should
 provide support and resources for
 adolescents, young adults, and their
-families prior to and during the trans-
-fer process from pediatric to adult
+families prior to and during the transfer process from pediatric to adult
 health care. C
 14.108 Pediatric diabetes specialists
-should partner with youth with diabe-
-tes and their caregivers to engage in
+should partner with youth with diabetes and their caregivers to engage in
 shared decision-making for the timing
-of transfer to an adult diabetes spe-
-cialist. There is no age-speciﬁc cutoff
+of transfer to an adult diabetes specialist. There is no age-speciﬁc cutoff
 for youth with diabetes to transfer to
 an adult diabetes specialist. E
 Care and close supervision of diabetes
@@ -2683,56 +2094,39 @@ management are increasingly shifted from
 parents and other adults to the youth
 with type 1 or type 2 diabetes throughout
 childhood and adolescence.The shift from
-pediatric to adult health care professio-
-nals, however, often occurs abruptly as
-the older teen enters the next develop-
-mental stage, referred to as emerging
+pediatric to adult health care professionals, however, often occurs abruptly as
+the older teen enters the next developmental stage, referred to as emerging
 adulthood (248), which is a critical period
-for young people who have diabetes. Dur-
-ing this period of major life transitions,
-youth may begin to move out of their pa-
-rents’ or caregivers’ homes and become
+for young people who have diabetes. During this period of major life transitions,
+youth may begin to move out of their parents’ or caregivers’ homes and become
 increasingly responsible for their diabetes
 care. Their new responsibilities include
-self-management of their diabetes, mak-
-ing medical appointments, and ﬁnancing
-health care once they are no longer cov-
-ered by their parents’ health insurance
+self-management of their diabetes, making medical appointments, and ﬁnancing
+health care once they are no longer covered by their parents’ health insurance
 plans (ongoing coverage until age 26 years
 is currently available under provisions of
 the U.S. Affordable Care Act). In addition
-to lapses in health care, this is also a pe-
-riod associated with deterioration in gly-
-cemic stability; increased occurrence of
-acute complications; psychosocial, emo-
-tional, and behavioral challenges; and
+to lapses in health care, this is also a period associated with deterioration in glycemic stability; increased occurrence of
+acute complications; psychosocial, emotional, and behavioral challenges; and
 the emergence of chronic complications
-(249,250). The transfer period from pedi-
-atric to adult care is prone to fragmenta-
-tion in health care delivery, which may
+(249,250). The transfer period from pediatric to adult care is prone to fragmentation in health care delivery, which may
 adversely impact health care quality, cost,
 and outcomes (251). Worsening diabetes
 health outcomes during the transition to
 adult care and early adulthood have been
 documented (252,253).
-Comprehensive and coordinated plan-
-ning that begins in early adolescence is
+Comprehensive and coordinated planning that begins in early adolescence is
 necessary to facilitate a seamless transition
 from pediatric to adult health care (249,
 254). Research on effective interventions
 to promote successful transition to adult
 care is limited, although there are promising
-developments that may improve atten-
-dance at follow-up appointments and lower
+developments that may improve attendance at follow-up appointments and lower
 hospitalizations (255,256). Use of transition
-coordinators, technology to support com-
-munication with young adults, and other in-
-terventions may be useful in addressing the
+coordinators, technology to support communication with young adults, and other interventions may be useful in addressing the
 identiﬁed needs and preferences of young
 adults for transition (257) and in supporting
-successful establishment in adult care set-
-tings (258–261). Given the behavioral, psy-
-chosocial, and developmental factors that
+successful establishment in adult care settings (258–261). Given the behavioral, psychosocial, and developmental factors that
 relate to this transition, diabetes care teams
 addressing transition should include
 physicians, certiﬁed diabetes care and
@@ -2743,23 +2137,16 @@ Resources to enhance social and peer
 support during the transition process may
 also be valuable (263). A comprehensive
 discussion regarding the challenges faced
-during this period, including speciﬁc recom-
-mendations, is found in the ADA position
+during this period, including speciﬁc recommendations, is found in the ADA position
 statement “Diabetes Care for Emerging
 Adults: Recommendations for Transition
-From Pediatric to Adult Diabetes Care Sys-
-tems” (249). Ultimately, there is no age cut-
-off for youth with diabetes to transfer to
-adult diabetes care. The decision to trans-
-fer should be a collaborative process in
-which the youth with diabetes, their care-
-givers, and pediatric diabetes specialists
+From Pediatric to Adult Diabetes Care Systems” (249). Ultimately, there is no age cutoff for youth with diabetes to transfer to
+adult diabetes care. The decision to transfer should be a collaborative process in
+which the youth with diabetes, their caregivers, and pediatric diabetes specialists
 discuss their readiness, preferences, and
 concerns to ensure that the transfer aligns
 with their needs and circumstances (256).
-The Endocrine Society, in collabora-
-tion with the ADA and other organiza-
-tions, has developed transition tools for
+The Endocrine Society, in collaboration with the ADA and other organizations, has developed transition tools for
 clinicians and youth and families (254).
 References
 1. Centers for Disease Control and Prevention.
@@ -2831,8 +2218,7 @@ diabetes. Diabetes Care 2008;31:1318–1320
 King B, Wolpert HA. Impact of fat, protein, and
 glycemic index on postprandial glucose control in
 type 1 diabetes: implications for intensive diabetes
-management in the continuous glucose mo-
-nitoring era. Diabetes Care 2015;38:1008–1015
+management in the continuous glucose monitoring era. Diabetes Care 2015;38:1008–1015
 14. Smith TA, Marlow AA, King BR, Smart CE.
 Insulin strategies for dietary fat and protein in
 type 1 diabetes: a systematic review. Diabet Med
@@ -2862,11 +2248,9 @@ monitoring in type 1 diabetes: a cross-sectional
 study. Nutr Diet 2021;78:449–457
 18. Steiman De Visser H, Fast I, Brunton N, et al.
 Cardiorespiratory ﬁtness and physical activity in
-pediatric diabetes: a systemic review and meta-
-analysis. JAMA Netw Open 2024;7:e240235
+pediatric diabetes: a systemic review and meta-analysis. JAMA Netw Open 2024;7:e240235
 19. Riddell MC, Gallen IW, Smart CE, et al.
-Exercise management in type 1 diabetes: a con-
-sensus statement. Lancet Diabetes Endocrinol 2017;
+Exercise management in type 1 diabetes: a consensus statement. Lancet Diabetes Endocrinol 2017;
 5:377–390
 20. Colberg SR, Sigal RJ, Yardley JE, et al. Physical
 activity/exercise and diabetes: a position statement
@@ -2948,8 +2332,7 @@ monitoring during differing exercise conditions.
 Diabetes Res Clin Pract 2016;112:1–5
 31. Ajcevic M, Candido R, Assaloni R, Accardo A,
 Francescato MP. Personalized approach for the
-management of exercise-related glycemic im-
-balances in type 1 diabetes: comparison with
+management of exercise-related glycemic imbalances in type 1 diabetes: comparison with
 reference method. J Diabetes Sci Technol 2021;
 15:1153–1160
 32. Baker LB, Rollo I, Stein KW, Jeukendrup AE.
@@ -3036,8 +2419,7 @@ of
 disordered eating in people with type 1 diabetes:
 a systematic review. J Diabetes Complications
 2020;34:107522
-48. Wisting L, Frøisland DH, Skrivarhaug T, Dahl-
-Jørgensen K, Rø O. Disturbed eating behavior and
+48. Wisting L, Frøisland DH, Skrivarhaug T, Dahl-Jørgensen K, Rø O. Disturbed eating behavior and
 omission of insulin in adolescents receiving
 intensiﬁed
 insulin
@@ -3047,20 +2429,17 @@ nationwide
 population-based study. Diabetes Care 2013;36:
 3382–3387
 49. Inverso H, Moore HR, Lupini F, et al.
-Mindfulness-based interventions: focus on pe-
-diatric type 1 and type 2 diabetes. Curr Diab Rep
+Mindfulness-based interventions: focus on pediatric type 1 and type 2 diabetes. Curr Diab Rep
 2022;22:493–500
 50. Kichler JC, Harris MA, Weissberg-Benchell J.
 Contemporary roles of the pediatric psychologist
 in diabetes care. Curr Diabetes Rev 2015;11:
 210–221
 51. Winkley K, Upsher R, Stahl D, et al.
-Psychological interventions to improve self-
-management of type 1 and type 2 diabetes: a
+Psychological interventions to improve self-management of type 1 and type 2 diabetes: a
 systematic review. Health Technol Assess 2020;
 24:1–232
-52. Hilliard ME, Powell PW, Anderson BJ. Evidence-
-based behavioral interventions to promote diabetes
+52. Hilliard ME, Powell PW, Anderson BJ. Evidence-based behavioral interventions to promote diabetes
 management in children, adolescents, and families.
 Am Psychol 2016;71:590–601
 53. Katz ML, Volkening LK, Butler DA, Anderson
@@ -3068,8 +2447,7 @@ BJ, Laffel LM. Family-based psychoeducation and
 Care Ambassador intervention to improve glycemic
 control in youth with type 1 diabetes: a randomized
 trial. Pediatr Diabetes 2014;15:142–150
-54. Laffel LMB, Vangsness L, Connell A, Goebel-
-Fabbri A, Butler D, Anderson BJ. Impact of
+54. Laffel LMB, Vangsness L, Connell A, Goebel-Fabbri A, Butler D, Anderson BJ. Impact of
 ambulatory, family-focused teamwork intervention
 S300
 Children and Adolescents
@@ -3127,16 +2505,14 @@ Appalachian Ohio. Clin Diabetes 2024;42:408–418
 of mature minors to consent to general medical
 treatment. Pediatrics 2013;131:786–793
 65. Charron-Prochownik D, Sereika SM, Becker
-D, et al. Long-term effects of the booster-
-enhanced READY-Girls preconception counseling
+D, et al. Long-term effects of the booster-enhanced READY-Girls preconception counseling
 program on intentions and behaviors for family
 planning in teens with diabetes. Diabetes Care
 2013;36:3870–3874
 66. American Diabetes Association. Reproductive
 Health for Teen Girls with Diabetes. Accessed 31
 August 2024. Available from https://diabetes.org/
-health-wellness/sexual-health/reproductive-health-
-teen-girls-diabetes
+health-wellness/sexual-health/reproductive-healthteen-girls-diabetes
 67. Gerhardsson P, Schwandt A, Witsch M, et al.;
 SWEET Study Group. The SWEET Project 10-year
 benchmarking in 19 countries worldwide is
@@ -3163,8 +2539,7 @@ Complications Trial (DCCT)/Epidemiology of Diabetes
 Interventions and Complications (EDIC) Research
 Group. Beneﬁcial effects of intensive therapy of
 diabetes during adolescence: outcomes after the
-conclusion of the Diabetes Control and Com-
-plications Trial (DCCT). J Pediatr 2001;139:
+conclusion of the Diabetes Control and Complications Trial (DCCT). J Pediatr 2001;139:
 804–812
 71. Carlsen S, Skrivarhaug T, Thue G, et al.
 Glycemic control and complications in patients
@@ -3231,8 +2606,7 @@ and
 adolescents
 diagnosed
 with
-diabetes type 1: a systematic review and meta-
-analysis. Exp Clin Endocrinol Diabetes 2022;130:
+diabetes type 1: a systematic review and meta-analysis. Exp Clin Endocrinol Diabetes 2022;130:
 61–72
 82. Brown SA, Forlenza GP, Bode BW, et al.;
 Omnipod 5 Research Group. Multicenter trial of a
@@ -3260,8 +2634,7 @@ Metab
 Snell-Bergeon JK, Shah VN. Continuous glucose
 monitoring initiation within ﬁrst year of type 1
 diabetes diagnosis is associated with improved
-glycemic outcomes: 7-year follow-up study. Dia-
-betes Care 2022;45:750–753
+glycemic outcomes: 7-year follow-up study. Dia-betes Care 2022;45:750–753
 86. Johnson SR, Holmes-Walker DJ, Chee M,
 et al. Universal subsidized continuous glucose
 monitoring funding for young people with type 1
@@ -3277,20 +2650,17 @@ monitoring in young people with high-risk type 1
 diabetes-extension phase outcomes following a
 6-month randomized control trial. Diabet Med
 2022;39:e14756
-88. Beato-Vıbora PI, Gallego-Gamero F, Ambrojo-
-Lopez A, Gil-Poch E, Martın-Romo I, Arroyo-Dıez
+88. Beato-Vıbora PI, Gallego-Gamero F, AmbrojoLopez A, Gil-Poch E, Martın-Romo I, Arroyo-Dıez
 FJ. Rapid improvement in time in range after the
 implementation of an advanced hybrid closed-loop
 system in adolescents and adults with type 1
 diabetes. Diabetes Technol Ther 2021;23:609–615
-89. Breton MD, Kovatchev BP. One year real-
-world use of the Control-IQ advanced hybrid
+89. Breton MD, Kovatchev BP. One year real-world use of the Control-IQ advanced hybrid
 closed-loop technology. Diabetes Technol Ther
 2021;23:601–608
 90. Forlenza GP, Ekhlaspour L, DiMeglio LA, et al.
 Glycemic outcomes of children 2-6years of age
-with type 1 diabetes during the pediatric Mini-
-Med 670G system trial. Pediatr Diabetes 2022;
+with type 1 diabetes during the pediatric MiniMed 670G system trial. Pediatr Diabetes 2022;
 23:324–329
 91. Messer LH, Berget C, Pyle L, et al. Real-world
 use of a new hybrid closed loop improves
@@ -3328,8 +2698,7 @@ trial. Diabetes Care 2022;45:1907–1910
 SWEET Study Group. Association of the use of
 diabetes technology with HbA1c and BMI-SDS in
 an international cohort of children and adolescents
-with type 1 diabetes: the SWEET project ex-
-perience. Pediatr Diabetes 2021;22:1120–1128
+with type 1 diabetes: the SWEET project experience. Pediatr Diabetes 2021;22:1120–1128
 97. Bergenstal RM, Garg S, Weinzimer SA, et al.
 Safety of a hybrid closed-loop insulin delivery
 system in patients with type 1 diabetes. JAMA
@@ -3355,8 +2724,7 @@ databases. Pediatr Diabetes 2017;18:643–650
 102. Haynes A, Hermann JM, Clapin H, et al.
 Decreasing trends in mean HbA1c are not associated
 with increasing rates of severe hypoglycemia in
-children: a longitudinal analysis of two contem-
-porary population-based pediatric type 1 diabetes
+children: a longitudinal analysis of two contemporary population-based pediatric type 1 diabetes
 registries from Australia and Germany/Austria
 between 1995 and 2016. Dia-betes Care 2019;42:
 1630–1636
@@ -3391,8 +2759,7 @@ e1001742
 108. Johnson SR, Cooper MN, Jones TW, Davis
 EA. Long-term outcome of insulin pump therapy
 in children with type 1 diabetes assessed in a
-large population-based case-control study. Dia-
-betologia 2013;56:2392–2400
+large population-based case-control study. Diabetologia 2013;56:2392–2400
 109. Swift PGF, Skinner TC, De Beaufort CE, et al.;
 Hvidoere Study Group on Childhood Diabetes.
 Target setting in intensive insulin management is
@@ -3412,15 +2779,13 @@ control and short-term adverse outcomes in youth
 with type 1 diabetes. J Pediatr 2001;139:197–203
 112. Miller KM, Beck RW, Bergenstal RM, et al.;
 T1D Exchange Clinic Network. Evidence of a
-strong association between frequency of self-
-monitoring of blood glucose and hemoglobin A1c
+strong association between frequency of self-monitoring of blood glucose and hemoglobin A1c
 levels in T1D exchange clinic registry participants.
 Diabetes Care 2013;36:2009–2014
 113. Patton SR, Noser AE, Youngkin EM, Majidi S,
 Clements MA. Early initiation of diabetes devices
 relates to improved glycemic control in children
-with recent-onset type 1 diabetes mellitus. Dia-
-betes Technol Ther 2019;21:379–384
+with recent-onset type 1 diabetes mellitus. Dia-betes Technol Ther 2019;21:379–384
 114. Strategies to Enhance New CGM Use in
 Early
 Childhood
@@ -3437,8 +2802,7 @@ type 1 diabetes. Diabetes Care 2021;44:464–472
 115. Battelino T, Danne T, Bergenstal RM, et al.
 Clinical targets for continuous glucose monitoring
 data interpretation: recommendations from the
-international consensus on time in range. Dia-
-betes Care 2019;42:1593–1603
+international consensus on time in range. Dia-betes Care 2019;42:1593–1603
 116. Vigersky RA, McMahon C.The relationship of
 hemoglobin A1C to time-in-range in patients with
 diabetes. Diabetes Technol Ther 2019;21:81–85
@@ -3448,8 +2812,7 @@ spent in glucose target range: a multicenter study.
 Pediatr Diabetes 2019;20:339–344
 118. Warncke K, Fr€ohlich-Reiterer EE, Thon A,
 Hofer SE, Wiemann D, Holl RW; DPV Initiative of
-the German Working Group for Pediatric Dia-
-betology; German BMBF Competence Network for
+the German Working Group for Pediatric Diabetology; German BMBF Competence Network for
 Diabetes Mellitus. Polyendocrinopathy in children,
 adolescents, and young adults with type 1
 diabetes: a multicenter analysis of 28,671 patients
@@ -3458,8 +2821,7 @@ from the German/Austrian DPV. Diabetes Care
 119. Nederstigt C, Uitbeijerse BS, Janssen LGM,
 Corssmit EPM, de Koning EJP, Dekkers OM.
 Associated auto-immune disease in type 1
-diabetes patients: a systematic review and meta-
-analysis. Eur J Endocrinol 2019;180:135–144
+diabetes patients: a systematic review and meta-analysis. Eur J Endocrinol 2019;180:135–144
 120. Kozhakhmetova A, Wyatt RC, Caygill C,
 et al. A quarter of patients with type 1 diabetes
 have co-existing non-islet autoimmunity: the
@@ -3529,8 +2891,7 @@ with type 1 diabetes: an Italian multicenter study.
 Diabetes Care 2004;27:1294–1298
 134. Taczanowska A, Schwandt A, Amed S, et al.
 Celiac disease in children with type 1 diabetes
-varies around the world: an international, cross-
-sectional study of 57375 patients from the
+varies around the world: an international, cross-sectional study of 57375 patients from the
 SWEETregistry. J Diabetes 2021;13:448–457
 135. Simmons JH, Foster NC, Riddlesworth TD,
 et al.; T1D Exchange Clinic Network. Sex- and
@@ -3570,8 +2931,7 @@ gluten free diet in children with type 1 diabetes
 and coeliac disease. Pediatr Diabetes 2011;12:
 322–325
 141. Flynn JT, Kaelber DC, Baker-Smith CM,
-et al.; Subcommittee on Screening and Manage-
-ment of High Blood Pressure in Children. Clinical
+et al.; Subcommittee on Screening and Management of High Blood Pressure in Children. Clinical
 practice guideline for screening and management
 of high blood pressure in children and adolescents.
 Pediatrics 2017;140:e20171904
@@ -3598,8 +2958,7 @@ Care 2006;29:1891–1896
 Overby NC, Dahl-Jørgensen K; Norwegian Study
 Group for Childhood Diabetes. High prevalence
 of cardiovascular risk factors in children and
-adolescents with type 1 diabetes: a population-
-based study. Diabetologia 2008;51:554–561
+adolescents with type 1 diabetes: a population-based study. Diabetologia 2008;51:554–561
 146. Schwab KO, Doerfer J, Hecker W, et al.; DPV
 Initiative of the German Working Group for
 Pediatric Diabetology. Spectrum and prevalence
@@ -3634,8 +2993,7 @@ Diabetes in Youth Study. J Pediatr 2006;149:
 314–319
 152. Blaha MJ, Blumenthal RS, Brinton EA,
 Jacobson TA; National Lipid Association Taskforce
-on Non-HDL Cholesterol. The importance of non-
-HDL cholesterol reporting in lipid management. J
+on Non-HDL Cholesterol. The importance of non-HDL cholesterol reporting in lipid management. J
 Clin Lipidol 2008;2:267–273
 153. Maahs DM, Hermann JM, DuBose SN,
 et al.; T1D Exchange Clinic Network. Contrasting
@@ -3660,8 +3018,7 @@ e603–e634
 156. Cadario F, Prodam F, Pasqualicchio S, et al.
 Lipid proﬁle and nutritional intake in children and
 adolescents with type 1 diabetes improve after a
-structured dietician training to a Mediterranean-
-style diet. J Endocrinol Invest 2012;35:160–168
+structured dietician training to a Mediterranean-style diet. J Endocrinol Invest 2012;35:160–168
 157. Salem MA, AboElAsrar MA, Elbarbary NS,
 ElHilaly RA, Refaat YM. Is exercise a therapeutic
 tool for improvement of cardiovascular risk
@@ -3678,8 +3035,7 @@ patients. Circulation 2006;114:2710–2738
 160. McCrindle BW, Urbina EM, Dennison BA,
 et al. Drug therapy of high-risk lipid abnormalities in
 children and adolescents: a scientiﬁc statement
-from the American Heart Association Athero-
-sclerosis, Hypertension, and Obesity in Youth
+from the American Heart Association Atherosclerosis, Hypertension, and Obesity in Youth
 Committee, Council of Cardiovascular Disease in the
 Young, with the Council on Cardiovascular Nursing.
 Circulation 2007;115:1948–1967
@@ -3726,8 +3082,7 @@ et al. Treatable diabetic retinopathy is extremely
 rare among pediatric T1D Exchange clinic registry
 participants. Diabetes Care 2016;39:e218–e219
 169. Nathan DM, Bebu I, Hainsworth D, et al.;
-DCCT/EDIC Research Group. Frequency of evidence-
-based screening for retinopathy in type 1 diabetes.
+DCCT/EDIC Research Group. Frequency of evidence-based screening for retinopathy in type 1 diabetes.
 N Engl J Med 2017;376:1507–1516
 170. Gubitosi-Klug RA, Bebu I, White NH, et al.;
 Diabetes Control and Complications Trial (DCCT)/
@@ -3790,8 +3145,7 @@ Study. Arch Pediatr Adolesc Med 2008;162:
 Lifestyle
 modiﬁcation for obesity:
 new
-dev-
-elopments in diet, physical activity, and behavior
+developments in diet, physical activity, and behavior
 therapy. Circulation 2012;125:1157–1170
 181. Whalen DJ, Belden AC, Tillman R, Barch
 DM, Luby JL. Early adversity, psychopathology,
@@ -3809,8 +3163,7 @@ JAMA Netw Open 2022;5:e2247186
 183. Srinivasan S, Chen L, Todd J, et al. The ﬁrst
 genome-wide association study for type 2
 diabetes in youth: the Progress in Diabetes
-Genetics in Youth (ProDiGY) Consortium. Dia-
-betes 2021;70:996–1005
+Genetics in Youth (ProDiGY) Consortium. Dia-betes 2021;70:996–1005
 184. Perng W, Oken E, Dabelea D. Developmental
 overnutrition and obesity and type 2 diabetes in
 offspring. Diabetologia 2019;62:1779–1788
@@ -3829,8 +3182,7 @@ Diabetes Care 2023;46:313–320
 186. Buse JB, Kaufman FR, Linder B, Hirst K, El
 Ghormli L, Willi S; HEALTHY Study Group.
 Diabetes screening with hemoglobin A1c versus
-fasting plasma glucose in a multiethnic middle-
-school cohort. Diabetes Care 2013;36:429–435
+fasting plasma glucose in a multiethnic middleschool cohort. Diabetes Care 2013;36:429–435
 187. Klingensmith GJ, Pyle L, Arslanian S, et al.;
 TODAY Study. The presence of GAD and IA-2
 antibodies in youth with a type 2 diabetes
@@ -3880,8 +3232,7 @@ clinical trial. Diabetes Care 2013;36:1772–1774
 cardiovascular risk worsens over 3 years in youth
 with type 2 diabetes: the TODAY clinical trial.
 Diabetes Care 2013;36:1758–1764
-198. TODAY Study Group. Rapid rise in hyper-
-tension and nephropathy in youth with type 2
+198. TODAY Study Group. Rapid rise in hypertension and nephropathy in youth with type 2
 diabetes: the TODAY clinical trial. Diabetes Care
 2013;36:1735–1741
 199. Zeitler P, Hirst K, Copeland KC, et al.; TODAY
@@ -3926,15 +3277,12 @@ accounts/USFDA/bulletins/2e98d66
 208. U.S. Food and Drug Administration. FDA
 approves new treatment for pediatric patients
 with type 2 diabetes. 2019. Accessed 31 August
-2024. Available from https://www.fda.gov/news-
-events/press-announcements/fda-approves-new-
-treatment-pediatric-patients-type-2-diabetes
+2024. Available from https://www.fda.gov/news-events/press-announcements/fda-approves-newtreatment-pediatric-patients-type-2-diabetes
 209. Tamborlane WV, Bishai R, Geller D, et al.
 Once-weekly exenatide in youth with type 2
 diabetes. Diabetes Care 2022;45:1833–1840
 210. Arslanian SA, Hannon T, Zeitler P, et al.;
-AWARD-PEDS Investigators. Once-weekly dulag-
-lutide for the treatment of youths with type 2
+AWARD-PEDS Investigators. Once-weekly dulaglutide for the treatment of youths with type 2
 diabetes. N Engl J Med 2022;387:433–443
 211. Kelly AS, Auerbach P, Barrientos-Perez M,
 et
@@ -3972,28 +3320,22 @@ Gitelman SE, Wong JC. Real-time continuous
 glucose monitoring in adolescents and young
 adults with type 2 diabetes can improve quality
 of life. J Diabetes Sci Technol 2024;18:911–919
-215. Weghuber D, Kelly AS, Arslanian S. Once-
-weekly semaglutide in adolescents with obesity.
+215. Weghuber D, Kelly AS, Arslanian S. Once-weekly semaglutide in adolescents with obesity.
 reply. N Engl J Med 2023;388:1146
 216. U.S. Food and Drug Administration. FDA
 approves weight management drug for patients
 aged 12 and older. 2021. Accessed 31 Aug 2024.
-Available from https://www.fda.gov/drugs/drug-
-safety-and-availability/fda-approves-weight-
-management-drug-patients-aged-12-and-older
+Available from https://www.fda.gov/drugs/drug-safety-and-availability/fda-approves-weight-management-drug-patients-aged-12-and-older
 217. U.S. Food and Drug Administration. FDA
 approves treatment for chronic weight management
 in pediatric patients aged 12 years and older. 2022.
 Accessed 27 Aug 2024. Available from https://www.
-fda.gov/drugs/news-events-human-drugs/fda-
-approves-treatment-chronic-weight-management-
-pediatric-patients-aged-12-years-and-older
+fda.gov/drugs/news-events-human-drugs/fda-approves-treatment-chronic-weight-managementpediatric-patients-aged-12-years-and-older
 218. Beamish AJ, Ryan Harper E, J€arvholm K,
 Janson A, Olbers T. Long-term outcomes following
 adolescent metabolic and bariatric surgery. J Clin
 Endocrinol Metab 2023;108:2184–2192
-219. Inge TH, Zeller M, Harmon C, et al. Teen-
-Longitudinal Assessment of Bariatric Surgery:
+219. Inge TH, Zeller M, Harmon C, et al. Teen-Longitudinal Assessment of Bariatric Surgery:
 methodological features of the ﬁrst prospective
 multicenter study of adolescent bariatric surgery.
 J Pediatr Surg 2007;42:1969–1971
@@ -4009,9 +3351,7 @@ and adolescents. Cochrane Database Syst Rev
 2022;9:Cd011740
 222. Michalsky MP, Inge TH, Simmons M, et al.;
 Teen-LABS Consortium. Cardiovascular risk factors
-in severely obese adolescents: the Teen Longi-
-tudinal Assessment of Bariatric Surgery (Teen-
-LABS) study. JAMA Pediatr 2015;169:438–444
+in severely obese adolescents: the Teen Longitudinal Assessment of Bariatric Surgery (Teen-LABS) study. JAMA Pediatr 2015;169:438–444
 223. Zeinoddini A, Heidari R, Talebpour M.
 Laparoscopic gastric plication in morbidly obese
 adolescents: a prospective study. Surg Obes Relat
@@ -4060,8 +3400,7 @@ diabetes in children and adolescents. Pediatr
 Diabetes 2022;23:872–902
 231. Bacha F, Cheng P, Gal RL, et al. Racial and
 ethnic disparities in comorbidities in youth with
-type 2 diabetes in the Pediatric Diabetes Con-
-sortium (PDC). Diabetes Care 2021;44:2245–2251
+type 2 diabetes in the Pediatric Diabetes Consortium (PDC). Diabetes Care 2021;44:2245–2251
 232. Odugbesan O, Wright T, Jones N-HY, et al.;
 T1D Exchange Quality Improvement Collaborative.
 Increasing social determinants of health screening
@@ -4097,8 +3436,7 @@ Psychiatry Med 2023;58:37–55
 and weight gain in children. Obesity (Silver
 Spring) 2016;24:2450
 240. Baeza I, Vigo L, de la Serna E, et al. The
-effects of antipsychotics on weight gain, weight-
-related hormones and homocysteine in children
+effects of antipsychotics on weight gain, weight-related hormones and homocysteine in children
 and adolescents: a 1-year follow-up study. Eur
 Child Adolesc Psychiatry 2017;26:35–46
 241. TODAY Study Group. Pregnancy outcomes
@@ -4117,8 +3455,7 @@ among US adolescents from 1999 to 2018.
 Addiction 2020;115:2369–2378
 244. Veliz PT, McCabe SE, Evans-Polce RJ, Boyd CJ.
 Assessing how the history of e-cigarette and
-cigarette use are associated with the de-
-velopmental course of marijuana use in a sample
+cigarette use are associated with the developmental course of marijuana use in a sample
 of United States adolescents. Drug Alcohol Depend
 2020;216:108308
 245. Weitzman ER, Wisk LE, Minegishi M, et al.
@@ -4140,8 +3477,7 @@ Monte
 A,
 Shah
 VN.
-Differentiating diabetic ketoacidosis and hyper-
-glycemic ketosis due to cannabis hyperemesis
+Differentiating diabetic ketoacidosis and hyperglycemic ketosis due to cannabis hyperemesis
 syndrome in adults with type 1 diabetes. Diabetes
 Care 2022;45:481–483
 248. Arnett JJ. Emerging adulthood. A theory of
@@ -4214,8 +3550,7 @@ in young adults with type 1 diabetes. Diabetes Care
 260. White M, O’Connell MA, Cameron FJ. Clinic
 attendance and disengagement of young adults
 with type 1 diabetes after transition of care from
-paediatric to adult services (TrACeD): a rando-
-mised, open-label, controlled trial. Lancet Child
+paediatric to adult services (TrACeD): a randomised, open-label, controlled trial. Lancet Child
 Adolesc Health 2017;1:274–283
 261. Sequeira PA, Pyatak EA, Weigensberg MJ,
 et al. Let’s Empower and Prepare (LEAP):
@@ -4223,8 +3558,7 @@ evaluation of a structured transition program for
 young adults with type 1 diabetes. Diabetes Care
 2015;38:1412–1419
 262. Monaghan M, Baumann K.Type 1 diabetes:
-addressing the transition from pediatric to adult-
-oriented health care. Res Rep Endocr Disord
+addressing the transition from pediatric to adultoriented health care. Res Rep Endocr Disord
 2016;6:31–40
 263. Carreon SA, Duran B, Tang TS, et al. Here
 for you: a review of social support research in

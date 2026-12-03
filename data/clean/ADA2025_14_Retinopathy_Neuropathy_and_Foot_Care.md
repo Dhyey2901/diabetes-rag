@@ -4,10 +4,8 @@ Diabetes—2025
 Diabetes Care 2025;48(Suppl. 1):S252–S265 | https://doi.org/10.2337/dc25-S012
 American Diabetes Association
 Professional Practice Committee*
-The American Diabetes Association (ADA) “Standards of Care in Diabetes” in-
-cludes the ADA’s current clinical practice recommendations and is intended to
-provide the components of diabetes care, general treatment goals and guide-
-lines, and tools to evaluate quality of care. Members of the ADA Professional
+The American Diabetes Association (ADA) “Standards of Care in Diabetes” includes the ADA’s current clinical practice recommendations and is intended to
+provide the components of diabetes care, general treatment goals and guidelines, and tools to evaluate quality of care. Members of the ADA Professional
 Practice Committee, an interprofessional expert committee, are responsible for
 updating the Standards of Care annually, or more frequently as warranted. For a
 detailed description of ADA standards, statements, and reports, as well as the
@@ -15,8 +13,7 @@ evidence-grading system for ADA’s clinical practice recommendations and a full
 list of Professional Practice Committee members, please refer to Introduction
 and Methodology. Readers who wish to comment on the Standards of Care are
 invited to do so at professional.diabetes.org/SOC.
-For prevention and management of diabetes complications in children and adoles-
-cents, please refer to Section 14, “Children and Adolescents.”
+For prevention and management of diabetes complications in children and adolescents, please refer to Section 14, “Children and Adolescents.”
 DIABETIC RETINOPATHY
 Recommendations
 12.1 Implement strategies to help people with diabetes reach glycemic goals
@@ -24,22 +21,15 @@ to reduce the risk or slow the progression of diabetic retinopathy. A
 12.2 Implement strategies to help people with diabetes reach blood pressure and
 lipid goals to reduce the risk or slow the progression of diabetic retinopathy. A
 Diabetic retinopathy is a highly speciﬁc neurovascular complication of both type 1
-and type 2 diabetes, with prevalence strongly related to both the duration of diabe-
-tes and the level of glycemic management (1). Diabetic retinopathy is the most fre-
-quent cause of new cases of blindness among adults aged 20–74 years in developed
-countries. Glaucoma, cataracts, and other eye disorders occur earlier and more fre-
-quently in people with diabetes.
+and type 2 diabetes, with prevalence strongly related to both the duration of diabetes and the level of glycemic management (1). Diabetic retinopathy is the most frequent cause of new cases of blindness among adults aged 20–74 years in developed
+countries. Glaucoma, cataracts, and other eye disorders occur earlier and more frequently in people with diabetes.
 In addition to diabetes duration, factors that increase the risk of, or are associated
 with, retinopathy include chronic hyperglycemia (2,3), nephropathy (4), hypertension
 (5), and dyslipidemia (6–8). Intensive diabetes management with the goal of achieving
-near-normoglycemia has been shown in large prospective randomized studies to pre-
-vent and/or delay the onset and progression of diabetic retinopathy, reduce the need
-for future ocular surgical procedures, and potentially improve self-reported visual func-
-tion (2,6,9–11). A meta-analysis of data from cardiovascular outcomes studies showed
+near-normoglycemia has been shown in large prospective randomized studies to prevent and/or delay the onset and progression of diabetic retinopathy, reduce the need
+for future ocular surgical procedures, and potentially improve self-reported visual function (2,6,9–11). A meta-analysis of data from cardiovascular outcomes studies showed
 no association between glucagon-like peptide 1 receptor agonist (GLP-1 RA) treatment
-and retinopathy per se, except through the association between retinopathy and aver-
-age A1C reduction at the 3-month and 1-year follow-up. Long-term impact of im-
-proved glycemic management on retinopathy was not studied in these trials. However,
+and retinopathy per se, except through the association between retinopathy and average A1C reduction at the 3-month and 1-year follow-up. Long-term impact of improved glycemic management on retinopathy was not studied in these trials. However,
 GLP-1 RAs including liraglutide, semaglutide, and dulaglutide have been shown to be
 *A complete list of members of the American
 Diabetes Association Professional Practice Committee
@@ -65,12 +55,9 @@ Diabetes Care Volume 48, Supplement 1, January 2025
 associated with a risk of mildly worsening
 diabetic retinopathy in randomized trials
 (12,13). Further data from clinical studies
-with longer follow-up purposefully de-
-signed for diabetic retinopathy risk assess-
-ment, particularly including individuals
+with longer follow-up purposefully designed for diabetic retinopathy risk assessment, particularly including individuals
 with established diabetic retinopathy, are
-needed. Retinopathy status should be as-
-sessed when glucose-lowering therapies
+needed. Retinopathy status should be assessed when glucose-lowering therapies
 are intensiﬁed, such as those using GLP-1
 RAs, since rapid reductions in A1C can
 be associated with initial worsening of
@@ -78,43 +65,31 @@ retinopathy (14).
 Screening
 Recommendations
 12.3 Adults with type 1 diabetes should
-have an initial dilated and comprehen-
-sive eye examination by an ophthal-
-mologist or optometrist within 5 years
+have an initial dilated and comprehensive eye examination by an ophthalmologist or optometrist within 5 years
 after the onset of diabetes. B
 12.4 People with type 2 diabetes should
-have an initial dilated and comprehen-
-sive eye examination by an ophthal-
-mologist or optometrist at the time of
+have an initial dilated and comprehensive eye examination by an ophthalmologist or optometrist at the time of
 the diabetes diagnosis. B
-12.5 If there is no evidence of retinop-
-athy from one or more annual eye ex-
-ams and glycemic indicators are within
+12.5 If there is no evidence of retinopathy from one or more annual eye exams and glycemic indicators are within
 the goal range, then screening every
 1–2 years may be considered. If any
 level of diabetic retinopathy is present,
 subsequent dilated retinal examinations
 should be repeated at least annually by
 an ophthalmologist or optometrist. If
-retinopathy is progressing or sight-
-threatening, then examinations by an
+retinopathy is progressing or sight-threatening, then examinations by an
 ophthalmologist will be required more
 frequently. B
-12.6 Programs that use retinal photog-
-raphy with remote reading or the use
+12.6 Programs that use retinal photography with remote reading or the use
 of U.S. Food and Drug Administration–
-approved artiﬁcial intelligence algo-
-rithms to improve access to diabetic
-retinopathy screening are appropri-
-ate screening strategies for diabetic
+approved artiﬁcial intelligence algorithms to improve access to diabetic
+retinopathy screening are appropriate screening strategies for diabetic
 retinopathy. Such programs need to
 provide pathways for timely referral
 for a comprehensive eye examination
 when indicated. B
-12.7 Counsel individuals of childbear-
-ing potential with preexisting type 1 or
-type 2 diabetes who are planning preg-
-nancy or who are pregnant on the risk
+12.7 Counsel individuals of childbearing potential with preexisting type 1 or
+type 2 diabetes who are planning pregnancy or who are pregnant on the risk
 of development and/or progression of
 diabetic retinopathy. B
 12.8 Individuals with preexisting type 1
@@ -124,60 +99,39 @@ in the ﬁrst trimester and may need to
 be monitored every trimester and for
 1 year postpartum as indicated by the
 degree of retinopathy. B
-Identifying individuals with diabetes-
-related eye disease is important because
-people with vision-threatening retinopa-
-thy may be asymptomatic. Additionally,
+Identifying individuals with diabetes-related eye disease is important because
+people with vision-threatening retinopathy may be asymptomatic. Additionally,
 current therapies can not only prevent
 vision loss but also help improve vision
 for many individuals. Prompt diagnosis
 allows triage of people with diabetes and
-timely intervention that may prevent vi-
-sion loss in individuals who are asymp-
-tomatic despite advanced diabetes-related
+timely intervention that may prevent vision loss in individuals who are asymptomatic despite advanced diabetes-related
 eye disease.
 Diabetic retinopathy screening should
 be performed using validated approaches
 and methodologies. Youth with type 1 or
-type 2 diabetes are also at risk for compli-
-cations and need to be screened for dia-
-betic retinopathy (15–17) (see Section 14,
-“Children and Adolescents”). If diabetic ret-
-inopathy is evident on screening, prompt
-referral to an ophthalmologist is recom-
-mended. Subsequent examinations for in-
-dividuals with type 1 or type 2 diabetes are
+type 2 diabetes are also at risk for complications and need to be screened for diabetic retinopathy (15–17) (see Section 14,
+“Children and Adolescents”). If diabetic retinopathy is evident on screening, prompt
+referral to an ophthalmologist is recommended. Subsequent examinations for individuals with type 1 or type 2 diabetes are
 generally repeated annually for individuals
 without or with mild retinopathy. Exams
-every 1–2 years may be cost-effective af-
-ter one or more normal eye exams. In a
-population with well-managed type 2 dia-
-betes, there was little risk of development
+every 1–2 years may be cost-effective after one or more normal eye exams. In a
+population with well-managed type 2 dia-betes, there was little risk of development
 of signiﬁcant retinopathy within a 3-year
 interval after a normal examination (18),
 and less frequent intervals have been
-found in simulated modeling to be poten-
-tially effective in screening for diabetic ret-
-inopathy in individuals without diabetic
+found in simulated modeling to be potentially effective in screening for diabetic retinopathy in individuals without diabetic
 retinopathy (19). However, it is important
 to adjust screening intervals based on the
-presence of speciﬁc risk factors for reti-
-nopathy onset and worsening retinopathy.
-More frequent examinations by the oph-
-thalmologist will be required if retinopathy
+presence of speciﬁc risk factors for retinopathy onset and worsening retinopathy.
+More frequent examinations by the ophthalmologist will be required if retinopathy
 is progressing or risk factors such as not
-meeting glycemic goals, advanced retinopa-
-thy, or diabetic macular edema are present.
-Retinal photography with remote read-
-ing by experts has great potential to pro-
-vide screening services in areas where
+meeting glycemic goals, advanced retinopathy, or diabetic macular edema are present.
+Retinal photography with remote reading by experts has great potential to provide screening services in areas where
 qualiﬁed eye care professionals are not
 readily available (20–22). High-quality
-fundus photographs can detect most clin-
-ically signiﬁcant diabetic retinopathy. In-
-terpretation of the images should be
-performed by a trained eye care profes-
-sional or reading center technician or by
+fundus photographs can detect most clinically signiﬁcant diabetic retinopathy. Interpretation of the images should be
+performed by a trained eye care professional or reading center technician or by
 artiﬁcial intelligence (AI) programs that
 are U.S. Food and Drug Administration
 (FDA) approved for this purpose. Retinal
@@ -185,28 +139,19 @@ photography may also enhance efﬁciency
 and reduce costs when the expertise of
 ophthalmologists can be used for more
 complex examinations and for treatment
-(20,23,24). In-person exams are still nec-
-essary when the retinal photos are of un-
-acceptable quality and for follow-up if
+(20,23,24). In-person exams are still necessary when the retinal photos are of unacceptable quality and for follow-up if
 abnormalities are detected. Retinal photos
-are not a substitute for dilated compre-
-hensive eye exams, which should be per-
-formed at least initially and at yearly
+are not a substitute for dilated comprehensive eye exams, which should be performed at least initially and at yearly
 intervals thereafter or more frequently as
-recommended by an eye care profes-
-sional. AI systems that detect more than
+recommended by an eye care professional. AI systems that detect more than
 mild diabetic retinopathy and diabetic
-macular edema that have been autho-
-rized for use by the FDA represent an
-alternative to traditional screening ap-
-proaches (25). Three AI platforms have
+macular edema that have been authorized for use by the FDA represent an
+alternative to traditional screening approaches (25). Three AI platforms have
 been approved by the FDA for diabetic
 retinopathy screening and examination:
 AEYE diagnostic screening technology,
 or AEYE-DS (AEYE Health); EyeArt AI
-screening system (Eyenuk); and Lumi-
-neticsCore, formerly IDx-DR (Digital Di-
-agnostics). These services are covered
+screening system (Eyenuk); and LumineticsCore, formerly IDx-DR (Digital Diagnostics). These services are covered
 by most insurance plans. Prospective
 multicenter clinical trials on diagnostic
 accuracy have been published for each
@@ -218,23 +163,19 @@ should be documented and transmitted
 to the referring health care professional.
 Type 1 Diabetes
 Because retinopathy is estimated to take
-at least 5 years to develop after the on-
-set of hyperglycemia, people with type 1
+at least 5 years to develop after the onset of hyperglycemia, people with type 1
 diabetes should have an initial dilated
 and comprehensive eye examination
-within 5 years after the diagnosis of di-
-abetes (19).
+within 5 years after the diagnosis of diabetes (19).
 Type 2 Diabetes
 People with type 2 diabetes who may
 have had undiagnosed diabetes for years
 and have a signiﬁcant risk of prevalent
-diabetic retinopathy at the time of diag-
-nosis should have an initial dilated and
+diabetic retinopathy at the time of diagnosis should have an initial dilated and
 comprehensive eye examination at the
 time of diagnosis.
 Pregnancy
-Individuals who develop gestational diabe-
-tes mellitus do not require eye examinations
+Individuals who develop gestational diabetes mellitus do not require eye examinations
 diabetesjournals.org/care
 Retinopathy, Neuropathy, and Foot Care
 S253
@@ -242,23 +183,19 @@ S253
 
 during pregnancy, since they do not appear
 to be at increased riskofdeveloping diabetic
-retinopathy during pregnancy (27). How-
-ever, individuals of childbearing potential
+retinopathy during pregnancy (27). However, individuals of childbearing potential
 with preexisting type 1 or type 2 diabetes
 who are planning pregnancy or who have
 become pregnant should be counseled on
-the baseline prevalence and risk of devel-
-opment and/or progression of diabetic
+the baseline prevalence and risk of development and/or progression of diabetic
 retinopathy. In a systematic review and
 meta-analysis of 18 observational studies
 of pregnant individuals with preexisting
 type 1 or type 2 diabetes, the prevalence
 of any diabetic retinopathy and proliferative
-diabetic retinopathy (PDR) in early preg-
-nancy was 52.3% and 6.1%, respectively.
+diabetic retinopathy (PDR) in early pregnancy was 52.3% and 6.1%, respectively.
 The pooled progression rate per 100
-pregnancies for new diabetic retinopa-
-thy development was 15.0 (95% CI
+pregnancies for new diabetic retinopathy development was 15.0 (95% CI
 9.9–20.8), worsened nonproliferative
 diabetic retinopathy was 31.0 (95% CI
 23.2–39.2), pooled sight-threatening
@@ -275,30 +212,24 @@ with early worsening of retinopathy, and
 these individuals may also beneﬁt from
 more frequent follow-up initially (29).
 A systematic review and meta-analysis
-and a controlled prospective study dem-
-onstrate that pregnancy in individuals
-with type 1 diabetes may aggravate reti-
-nopathy and threaten vision, especially
-when glycemic management is subopti-
-mal or retinopathy severity is advanced
+and a controlled prospective study demonstrate that pregnancy in individuals
+with type 1 diabetes may aggravate retinopathy and threaten vision, especially
+when glycemic management is suboptimal or retinopathy severity is advanced
 at the time of conception (28,29). Laser
 photocoagulation surgery can minimize
 the risk of vision loss during pregnancy
 for individuals with high-risk PDR or
 center-involved diabetic macular edema
-(29). The use of anti–vascular endothe-
-lial growth factor (anti-VEGF) injections
+(29). The use of anti–vascular endothelial growth factor (anti-VEGF) injections
 in pregnant individuals may be justiﬁed
 only if the potential beneﬁt outweighs
 the potential risk to the fetus and only if
-clearly indicated. Current anti-VEGF medi-
-cations have been assigned to pregnancy
+clearly indicated. Current anti-VEGF medications have been assigned to pregnancy
 category C by the FDA (animal studies
 have revealed evidence of embryo-fetal
 toxicity, but there are no controlled data
 in human pregnancy), and caution should
-be used in pregnant individuals with dia-
-betes because of theoretical risks to the
+be used in pregnant individuals with dia-betes because of theoretical risks to the
 vasculature of the developing fetus.
 Treatment
 Recommendations
@@ -309,67 +240,42 @@ diabetic retinopathy (a precursor of
 proliferative diabetic retinopathy [PDR]),
 or any PDR to an ophthalmologist who
 is knowledgeable and experienced in
-the management of diabetic retinop-
-athy. A
-12.10 Panretinal laser photocoagula-
-tion therapy is indicated to reduce the
+the management of diabetic retinopathy. A
+12.10 Panretinal laser photocoagulation therapy is indicated to reduce the
 risk of vision loss in individuals with
-high-risk PDR and, in some cases, se-
-vere nonproliferative diabetic retinop-
-athy. A
+high-risk PDR and, in some cases, severe nonproliferative diabetic retinopathy. A
 12.11 Intravitreous injections of anti–
 vascular endothelial growth factor
-(anti-VEGF) are a reasonable alter-
-native to traditional panretinal laser
-photocoagulation for some individu-
-als with PDR and also reduce the risk
+(anti-VEGF) are a reasonable alternative to traditional panretinal laser
+photocoagulation for some individuals with PDR and also reduce the risk
 of vision loss in these individuals. A
-12.12 Intravitreous injections of anti-
-VEGF are indicated as ﬁrst-line treat-
-ment for most eyes with diabetic mac-
-ular edema that involves the foveal
+12.12 Intravitreous injections of anti-VEGF are indicated as ﬁrst-line treatment for most eyes with diabetic macular edema that involves the foveal
 center and impairs vision acuity. A
-12.13 Macular focal/grid photocoagu-
-lation and intravitreal injections of cor-
-ticosteroid are reasonable treatments
-in eyes with persistent diabetic macu-
-lar edema despite previous anti-VEGF
-therapy or eyes that are not candi-
-dates for this ﬁrst-line approach. A
+12.13 Macular focal/grid photocoagulation and intravitreal injections of corticosteroid are reasonable treatments
+in eyes with persistent diabetic macular edema despite previous anti-VEGF
+therapy or eyes that are not candidates for this ﬁrst-line approach. A
 12.14 The presence of retinopathy is
-not a contraindication to aspirin ther-
-apy for cardioprotection, as aspirin
+not a contraindication to aspirin therapy for cardioprotection, as aspirin
 does not increase the risk of retinal
 hemorrhage. A
-Two of the main motivations for screen-
-ing for diabetic retinopathy are to pre-
-vent loss of vision and to intervene with
-treatment when vision loss can be pre-
-vented or reversed.
+Two of the main motivations for screening for diabetic retinopathy are to prevent loss of vision and to intervene with
+treatment when vision loss can be prevented or reversed.
 Photocoagulation Surgery
 Two large trials, the Diabetic Retinopathy
 Study (DRS) in individuals with PDR and
-the Early Treatment Diabetic Retinopa-
-thy Study (ETDRS) in individuals with
+the Early Treatment Diabetic Retinopathy Study (ETDRS) in individuals with
 macular edema, provide the strongest
 support for the therapeutic beneﬁts of
 laser photocoagulation surgery. The DRS
-(30) showed that panretinal photocoag-
-ulation surgery reduced the risk of se-
-vere vision loss from PDR from 15.9% in
+(30) showed that panretinal photocoagulation surgery reduced the risk of severe vision loss from PDR from 15.9% in
 untreated eyes to 6.4% in treated eyes
 with the greatest beneﬁt ratio in those
 with more advanced baseline disease
-(disc neovascularization or vitreous hem-
-orrhage). Later, the ETDRS veriﬁed the
+(disc neovascularization or vitreous hemorrhage). Later, the ETDRS veriﬁed the
 beneﬁts of panretinal photocoagulation
-for high-risk PDR and in older-onset indi-
-viduals with severe nonproliferative dia-
-betic retinopathy or less-than-high-risk
-PDR (31). Panretinal laser photocoagula-
-tion is still commonly used to manage
-proliferative diabetic retinopathy. A mac-
-ular focal/grid laser photocoagulation
+for high-risk PDR and in older-onset individuals with severe nonproliferative diabetic retinopathy or less-than-high-risk
+PDR (31). Panretinal laser photocoagulation is still commonly used to manage
+proliferative diabetic retinopathy. A macular focal/grid laser photocoagulation
 technique was shown in the ETDRS to be
 effective in treating eyes with clinically
 signiﬁcant macular edema from diabetes
@@ -377,45 +283,32 @@ signiﬁcant macular edema from diabetes
 second-line treatment for diabetic macular
 edema.
 Anti-VEGF Treatment
-Data from the DRCR Retina Network (for-
-merly the Diabetic Retinopathy Clinical
-Research Network) and others demon-
-strate that intravitreal injections of anti-
-VEGF agents are effective at regressing
-proliferative disease and lead to noninfe-
-rior or superior visual acuity outcomes
+Data from the DRCR Retina Network (formerly the Diabetic Retinopathy Clinical
+Research Network) and others demonstrate that intravitreal injections of anti-VEGF agents are effective at regressing
+proliferative disease and lead to noninferior or superior visual acuity outcomes
 compared with panretinal laser over 2 years
 of follow-up (32,33). In addition, it was
 observed that individuals treated with
-ranibizumab tended to have less periph-
-eral visual ﬁeld loss, fewer vitrectomy
+ranibizumab tended to have less peripheral visual ﬁeld loss, fewer vitrectomy
 surgeries for secondary complications
 from their proliferative disease, and a
 lower risk of developing diabetic macular
-edema (32). However, a potential draw-
-back in using anti-VEGF therapy to man-
-age proliferative disease is that individuals
+edema (32). However, a potential drawback in using anti-VEGF therapy to manage proliferative disease is that individuals
 were required to have a greater number
 of visits and received a greater number of
 treatments than is typically required for
 management by panretinal laser, which
 may not be optimal for some individuals.
-Additionally, unlike panretinal laser, anti-
-VEGF therapy requires participation in
-scheduled follow-up. Individuals with non-
-intentional lapses in treatment are at risk
-for worse visual acuity and anatomic out-
-comes (34).The FDA has approved aﬂiber-
-cept and ranibizumab for the treatment
+Additionally, unlike panretinal laser, anti-VEGF therapy requires participation in
+scheduled follow-up. Individuals with nonintentional lapses in treatment are at risk
+for worse visual acuity and anatomic outcomes (34).The FDA has approved aﬂibercept and ranibizumab for the treatment
 of eyes with diabetic retinopathy. Other
 emerging therapies for retinopathy that
 may use sustained intravitreal delivery
 of pharmacologic agents are currently
 under investigation. Anti-VEGF treatment
-of eyes with nonproliferative diabetic reti-
-nopathy has been demonstrated to reduce
-subsequent development of retinal neovas-
-cularization and diabetic macular edema
+of eyes with nonproliferative diabetic retinopathy has been demonstrated to reduce
+subsequent development of retinal neovascularization and diabetic macular edema
 S254
 Retinopathy, Neuropathy, and Foot Care
 Diabetes Care Volume 48, Supplement 1, January 2025
@@ -435,10 +328,7 @@ clinical trials demonstrate that intravitreal
 anti-VEGF agents provide more effective
 treatment for center-involved diabetic
 macular edema than monotherapy with
-laser (36,37). With ranibizumab and aﬂi-
-bercept, most individuals require admin-
-istration of intravitreal therapy with anti-
-VEGF agents every 4–8 weeks during the
+laser (36,37). With ranibizumab and aﬂibercept, most individuals require administration of intravitreal therapy with anti-VEGF agents every 4–8 weeks during the
 ﬁrst 12 months of treatment, with fewer
 injections needed in subsequent years to
 maintain remission from center-involved
@@ -447,38 +337,29 @@ agents currently are used to treat eyes
 with center-involved diabetic macular
 edema, namely, bevacizumab, ranibizumab,
 aﬂibercept (2 mg and 8 mg), brolucizumab,
-and faricimab (1), and a comparative effec-
-tiveness study demonstrated that aﬂiber-
-cept provides vision outcomes superior to
+and faricimab (1), and a comparative effectiveness study demonstrated that aﬂibercept provides vision outcomes superior to
 those of bevacizumab when eyes have
 moderate visual impairment (vision of
 20/50 or worse) from diabetic macular
-edema (38). For eyes that have good vi-
-sion (20/25 or better) despite diabetic
+edema (38). For eyes that have good vision (20/25 or better) despite diabetic
 macular edema, close monitoring with
 initiation of anti-VEGF therapy if vision
 worsens provides 2-year vision outcomes
 similar to those of immediate initiation of
 anti-VEGF therapy (39).
-Eyes that have persistent diabetic mac-
-ular edema despite anti-VEGF treatment
-may beneﬁt from macular laser photoco-
-agulation or intravitreal therapy with cor-
-ticosteroids (40). Both of these therapies
+Eyes that have persistent diabetic macular edema despite anti-VEGF treatment
+may beneﬁt from macular laser photocoagulation or intravitreal therapy with corticosteroids (40). Both of these therapies
 are also reasonable ﬁrst-line approaches
 for individuals who are not candidates
 for anti-VEGF treatment due to systemic
 considerations such as pregnancy.
 Adjunctive Therapy
 Lowering blood pressure has been shown
-to decrease retinopathy progression, al-
-though strict goals (systolic blood pressure
+to decrease retinopathy progression, although strict goals (systolic blood pressure
 <120 mmHg) do not impart additional
-beneﬁt (6). In individuals with dyslipide-
-mia, retinopathy progression may be
+beneﬁt (6). In individuals with dyslipidemia, retinopathy progression may be
 slowed by the addition of fenoﬁbrate,
-particularly with early diabetic retinopa-
-thy at baseline (41–43). Several studies
+particularly with early diabetic retinopathy at baseline (41–43). Several studies
 have shown an association with GLP-1
 RA and lower intraocular pressure (44)
 as well as a reduced risk of glaucoma
@@ -488,42 +369,28 @@ Recommendations
 12.15 People who experience vision
 loss from diabetes should be counseled
 on the availability and scope of vision
-rehabilitation care and provided, or re-
-ferred for, a comprehensive evaluation
-of their visual impairment by a practi-
-tioner experienced in vision rehabilita-
-tion. E
-12.16 People with vision loss from dia-
-betes should receive educational mate-
-rials and resources for eye care support
-in addition to self-management educa-
-tion (e.g., glycemic management and
+rehabilitation care and provided, or referred for, a comprehensive evaluation
+of their visual impairment by a practitioner experienced in vision rehabilitation. E
+12.16 People with vision loss from dia-betes should receive educational materials and resources for eye care support
+in addition to self-management education (e.g., glycemic management and
 hypoglycemia awareness). E
 In the U.S., 12% of adults with diabetes
 have some level of vision impairment
 (48). They may have difﬁculty reaching
-their diabetes treatment goals and per-
-forming many other activities of daily liv-
-ing, which can lead to depression, anxiety,
+their diabetes treatment goals and performing many other activities of daily living, which can lead to depression, anxiety,
 social isolation, and difﬁculties at home,
 in the workplace, or at school (49).
 People with diabetes are at increased
 risk of chronic vision loss, subsequent
 functional decline, and resulting disability.
-Vision impairment has physical, psycho-
-logical, behavioral, and social consequen-
-ces that affect people with diabetes, their
+Vision impairment has physical, psychological, behavioral, and social consequences that affect people with diabetes, their
 families, friends, and caregivers. Health
 care professionals and stakeholders may
-not be aware of the overall impact of vi-
-sion loss on an individual’s health and
+not be aware of the overall impact of vision loss on an individual’s health and
 well-being. People with diabetic vision
 loss should be evaluated to determine
-their potential to beneﬁt from compre-
-hensive vision restoration.Vision rehabil-
-itation can help people with vision loss
-achieve maximum function, indepen-
-dence, and quality of life.
+their potential to beneﬁt from comprehensive vision restoration.Vision rehabilitation can help people with vision loss
+achieve maximum function, independence, and quality of life.
 NEUROPATHY
 Screening
 Recommendations
@@ -538,59 +405,41 @@ polyneuropathy
 should
 include
 a
-careful history and assessment of ei-
-ther temperature or pinprick sensation
-(small-ﬁber function) and vibration sen-
-sation using a 128-Hz tuning fork (for
-large-ﬁber function). All people with di-
-abetes should have annual 10-g mono-
+careful history and assessment of either temperature or pinprick sensation
+(small-ﬁber function) and vibration sensation using a 128-Hz tuning fork (for
+large-ﬁber function). All people with diabetes should have annual 10-g mono-
 ﬁlament testing to identify feet at risk
 for ulceration and amputation. B
-12.19 Symptoms and signs of auto-
-nomic neuropathy should be assessed
-in people with diabetes starting at diag-
-nosis of type 2 diabetes and 5 years
+12.19 Symptoms and signs of autonomic neuropathy should be assessed
+in people with diabetes starting at diagnosis of type 2 diabetes and 5 years
 after the diagnosis of type 1 diabetes,
 and at least annually thereafter, and
 with evidence of other microvascular
-complications, particularly kidney dis-
-ease and diabetic peripheral neuropa-
-thy. Screening can include asking about
-orthostatic dizziness, syncope, early sa-
-tiety, erectile dysfunction, changes in
+complications, particularly kidney disease and diabetic peripheral neuropathy. Screening can include asking about
+orthostatic dizziness, syncope, early satiety, erectile dysfunction, changes in
 sweating patterns, or dry cracked skin
 in the extremities. Signs of autonomic
-neuropathy include orthostatic hypo-
-tension, a resting tachycardia, or
+neuropathy include orthostatic hypotension, a resting tachycardia, or
 evidence of peripheral dryness or
 cracking of skin. E
-Diabetic neuropathies are a heteroge-
-neous group of disorders with diverse
-clinical manifestations. The early recog-
-nition and appropriate management of
+Diabetic neuropathies are a heterogeneous group of disorders with diverse
+clinical manifestations. The early recognition and appropriate management of
 neuropathy in people with diabetes is
 important. Points to be aware of include
 the following:
 1. Diabetic neuropathy is a diagnosis
-of exclusion. Non–diabetic neuropa-
-thies may be present in people with
+of exclusion. Non–diabetic neuropathies may be present in people with
 diabetes and may be treatable.
-2. Up to 50% of diabetic peripheral neu-
-ropathy may be asymptomatic. If not
+2. Up to 50% of diabetic peripheral neuropathy may be asymptomatic. If not
 recognized and if preventive foot care is
 not implemented, people with diabetes
 are at risk for injuries as well as diabetic
 foot ulcers (DFUs) and amputations.
-3. Recognition and treatment of auto-
-nomic neuropathy may improve symp-
-toms, reduce sequelae, and improve
+3. Recognition and treatment of autonomic neuropathy may improve symptoms, reduce sequelae, and improve
 quality of life.
-Speciﬁc treatment to reverse the under-
-lying nerve damage is currently not avail-
-able. Glycemic management can effectively
+Speciﬁc treatment to reverse the underlying nerve damage is currently not available. Glycemic management can effectively
 prevent diabetic peripheral neuropathy
-(DPN) and cardiovascular autonomic neu-
-ropathy (CAN) in type 1 diabetes (50,51)
+(DPN) and cardiovascular autonomic neuropathy (CAN) in type 1 diabetes (50,51)
 and may modestly slow their progression
 in type 2 diabetes (52), but it does not
 diabetesjournals.org/care
@@ -600,49 +449,38 @@ S255
 
 reverse neuronal loss. Treatments of other
 modiﬁable risk factors (including obesity,
-lipids, and blood pressure) can aid in pre-
-vention of DPN progression in type 2 dia-
-betes and may reduce disease progression
+lipids, and blood pressure) can aid in prevention of DPN progression in type 2 dia-betes and may reduce disease progression
 in type 1 diabetes (53–56). Therapeutic
-strategies (pharmacologic and nonpharma-
-cologic) for the relief of painful DPN and
+strategies (pharmacologic and nonpharmacologic) for the relief of painful DPN and
 symptoms of autonomic neuropathy can
 potentially reduce pain (57) and improve
 quality of life.
 Diagnosis
 Diabetic Peripheral Neuropathy
-Individuals with a type 1 diabetes dura-
-tion $5 years and all individuals with
-type 2 diabetes should be assessed an-
-nually for DPN using medical history and
+Individuals with a type 1 diabetes duration $5 years and all individuals with
+type 2 diabetes should be assessed annually for DPN using medical history and
 simple clinical tests (57). Symptoms vary
 according to the class of sensory ﬁbers
-involved. The most common early symp-
-toms are induced by the involvement of
-small ﬁbers and include pain and dyses-
-thesia (unpleasant sensations of burning
+involved. The most common early symptoms are induced by the involvement of
+small ﬁbers and include pain and dysesthesia (unpleasant sensations of burning
 and tingling).The involvement of large ﬁ-
-bers may cause balance issues, numb-
-ness, and loss of protective sensation
+bers may cause balance issues, numbness, and loss of protective sensation
 (LOPS). LOPS indicates the presence of
 distal sensory polyneuropathy and is a
 risk factor for diabetic foot ulceration.
 The following clinical tests may be used
 to assess small- and large-ﬁber function
 and protective sensation:
-1. Small-ﬁber function: pinprick and tem-
-perature sensation.
+1. Small-ﬁber function: pinprick and temperature sensation.
 2. Large-ﬁber function: lower-extremity
 reﬂexes, vibration perception, and
 10-g monoﬁlament.
 3. Protective sensation: 10-g monoﬁlament.
-These tests not only screen for the pres-
-ence of dysfunction but also predict future
+These tests not only screen for the presence of dysfunction but also predict future
 risk of complications. Electrophysiological
 testing or referral to a neurologist is rarely
 needed, except in situations where the
-clinical features are atypical (acute or sub-
-acute presentation, non–length dependent,
+clinical features are atypical (acute or subacute presentation, non–length dependent,
 asymmetric, and/or motor involvement) or
 the diagnosis is unclear.
 In all people with diabetes and DPN,
@@ -665,66 +503,45 @@ diabetes should be assessed annually for
 autonomic neuropathy (57).The symptoms
 and signs of autonomic neuropathy should
 be elicited carefully during the history and
-physical examination. Major clinical mani-
-festations of diabetic autonomic neuropa-
-thy include resting tachycardia, orthostatic
+physical examination. Major clinical manifestations of diabetic autonomic neuropathy include resting tachycardia, orthostatic
 hypotension, gastroparesis, constipation,
-diarrhea, fecal incontinence, erectile dys-
-function, neurogenic bladder, and sudo-
-motor dysfunction with either increased or
-decreased sweating. Screening for symp-
-toms of autonomic neuropathy includes
-asking about symptoms of orthostatic intol-
-erance (dizziness, lightheadedness, or
-weakness with standing), syncope, exer-
-cise intolerance, constipation, diarrhea,
+diarrhea, fecal incontinence, erectile dysfunction, neurogenic bladder, and sudomotor dysfunction with either increased or
+decreased sweating. Screening for symptoms of autonomic neuropathy includes
+asking about symptoms of orthostatic intolerance (dizziness, lightheadedness, or
+weakness with standing), syncope, exercise intolerance, constipation, diarrhea,
 urinary retention, urinary incontinence,
 or changes in sweat function. Further
 testing can be considered if symptoms
 are present and will depend on the end
-organ involved but might include cardio-
-vascular autonomic testing, sweat testing,
+organ involved but might include cardiovascular autonomic testing, sweat testing,
 urodynamic studies, gastric emptying, or
-endoscopy or colonoscopy. Impaired coun-
-terregulatory responses to hypoglycemia
+endoscopy or colonoscopy. Impaired counterregulatory responses to hypoglycemia
 in type 1 and type 2 diabetes can lead to
 impaired hypoglycemia awareness but
 are not directly linked to autonomic
 neuropathy.
 Cardiovascular Autonomic Neuropathy
-CAN is associated with mortality inde-
-pendent of other cardiovascular risk fac-
-tors (59,60). In its early stages, CAN may
-be completely asymptomatic and de-
-tected only by decreased heart rate vari-
-ability with deep breathing. Advanced
+CAN is associated with mortality independent of other cardiovascular risk factors (59,60). In its early stages, CAN may
+be completely asymptomatic and detected only by decreased heart rate variability with deep breathing. Advanced
 disease may be associated with resting
 tachycardia (>100 bpm) and orthostatic
-hypotension (a fall in systolic or dia-
-stolic blood pressure by >20 mmHg or
+hypotension (a fall in systolic or diastolic blood pressure by >20 mmHg or
 >10 mmHg, respectively, upon standing
 without an appropriate increase in heart
-rate). CAN treatment is generally fo-
-cused on alleviating symptoms.
+rate). CAN treatment is generally focused on alleviating symptoms.
 Gastrointestinal Neuropathies
 Gastrointestinal neuropathies may involve
 any portion of the gastrointestinal tract,
-with manifestations including esopha-
-geal dysmotility, gastroparesis, constipa-
-tion, diarrhea, and fecal incontinence.
+with manifestations including esophageal dysmotility, gastroparesis, constipation, diarrhea, and fecal incontinence.
 Gastroparesis should be suspected in
-individuals with erratic glycemic man-
-agement or with upper gastrointestinal
+individuals with erratic glycemic management or with upper gastrointestinal
 symptoms without another identiﬁed
 cause. Exclusion of reversible/iatrogenic
 causes such as medications or organic
 causes of gastric outlet obstruction or
-peptic ulcer disease (with esophagogas-
-troduodenoscopy or a barium study of
-the stomach) is needed before consider-
-ing a diagnosis of or specialized testing for
-gastroparesis. The diagnostic gold stan-
-dard for gastroparesis is the measurement
+peptic ulcer disease (with esophagogastroduodenoscopy or a barium study of
+the stomach) is needed before considering a diagnosis of or specialized testing for
+gastroparesis. The diagnostic gold standard for gastroparesis is the measurement
 of gastric emptying with scintigraphy
 of digestible solids at 15-min intervals
 for 4 h after food intake. The use of 13C
@@ -732,24 +549,17 @@ octanoic acid breath test is an approved
 alternative.
 Genitourinary Disturbances
 Diabetic autonomic neuropathy may also
-cause genitourinary disturbances, includ-
-ing sexual dysfunction and bladder dys-
-function. In men, diabetic autonomic
-neuropathy may cause erectile dysfunc-
-tion and/or retrograde ejaculation (57).
+cause genitourinary disturbances, including sexual dysfunction and bladder dysfunction. In men, diabetic autonomic
+neuropathy may cause erectile dysfunction and/or retrograde ejaculation (57).
 Female sexual dysfunction occurs more
-frequently in those with diabetes and pre-
-sents as decreased sexual desire, increased
+frequently in those with diabetes and presents as decreased sexual desire, increased
 pain during intercourse, decreased sexual
 arousal, and inadequate lubrication (61).
 Lower urinary tract symptoms manifest as
-urinary incontinence and bladder dysfunc-
-tion (nocturia, frequent urination, urina-
-tion urgency, and weak urinary stream).
+urinary incontinence and bladder dysfunction (nocturia, frequent urination, urination urgency, and weak urinary stream).
 Evaluation of bladder function should be
 performed for individuals with diabetes
-who have recurrent urinary tract infec-
-tions, pyelonephritis, incontinence, or a
+who have recurrent urinary tract infections, pyelonephritis, incontinence, or a
 palpable bladder.
 Treatment
 Recommendations
@@ -757,9 +567,7 @@ Recommendations
 to prevent or delay the development
 of neuropathy in people with type 1
 diabetes A and to slow the progression
-of neuropathy in people with type 2 di-
-abetes. C Optimize weight, blood pres-
-sure, and serum lipid management to
+of neuropathy in people with type 2 diabetes. C Optimize weight, blood pressure, and serum lipid management to
 reduce the risk or slow the progression
 of diabetic neuropathy. B
 12.21 Assess and treat pain related to
@@ -773,24 +581,18 @@ Diabetes Care Volume 48, Supplement 1, January 2025
 
 12.22
 Gabapentinoids,
-serotonin-
-norepinephrine reuptake inhibitors,
+serotonin-norepinephrine reuptake inhibitors,
 tricyclic antidepressants, and sodium
 channel blockers are recommended
 as initial pharmacologic treatments
 for neuropathic pain in diabetes. A
-Opioids, including tramadol and ta-
-pentadol, should not be used for
-neuropathic pain treatment in diabe-
-tes given the potential for adverse
+Opioids, including tramadol and tapentadol, should not be used for
+neuropathic pain treatment in diabetes given the potential for adverse
 events. B
 Glycemic Management
-Near-normal glycemic management, im-
-plemented early in the course of diabetes,
-has been shown to effectively delay or pre-
-vent the development of DPN and CAN in
-people with type 1 diabetes (62–65). Al-
-though the evidence for the beneﬁt of
+Near-normal glycemic management, implemented early in the course of diabetes,
+has been shown to effectively delay or prevent the development of DPN and CAN in
+people with type 1 diabetes (62–65). Although the evidence for the beneﬁt of
 near-normal glycemic management is not
 as strong for type 2 diabetes, some studies
 have demonstrated a modest slowing of
@@ -798,11 +600,8 @@ progression without reversal of neuronal
 loss (52,66). Speciﬁc glucose-lowering
 strategies may have different effects. In a
 post hoc analysis, participants, particularly
-men, in the Bypass Angioplasty Revascu-
-larization Investigation in Type 2 Diabetes
-(BARI 2D) trial treated with insulin sensi-
-tizers had a lower incidence of distal sym-
-metric polyneuropathy over 4 years than
+men, in the Bypass Angioplasty Revascularization Investigation in Type 2 Diabetes
+(BARI 2D) trial treated with insulin sensitizers had a lower incidence of distal symmetric polyneuropathy over 4 years than
 those treated with insulin or sulfonylurea
 (67). Additionally, recent evidence from
 the Action to Control Cardiovascular Risk
@@ -812,50 +611,35 @@ management on the prevention of CAN in
 type 2 diabetes (68).
 Weight Management
 Obesity is consistently associated with
-neuropathy in cross-sectional and longi-
-tudinal studies (69). While obesity has
-been established as a risk factor for neu-
-ropathy, including in those with diabetes,
-treatments of obesity are less well stud-
-ied. The Look AHEAD (Action for Health
+neuropathy in cross-sectional and longitudinal studies (69). While obesity has
+been established as a risk factor for neuropathy, including in those with diabetes,
+treatments of obesity are less well studied. The Look AHEAD (Action for Health
 in Diabetes) randomized trial found that
 a lifestyle intervention primarily focused
-on dietary weight loss led to improve-
-ments in neuropathy symptoms but not
+on dietary weight loss led to improvements in neuropathy symptoms but not
 neuropathy examination scores (53).
-Observational studies of metabolic sur-
-gery have also revealed improvements
-in neuropathy outcomes, but random-
-ized trials are lacking (55,56).Weight loss
+Observational studies of metabolic surgery have also revealed improvements
+in neuropathy outcomes, but randomized trials are lacking (55,56).Weight loss
 medications have not been well studied
-to date with two negative trials (topira-
-mate and exenatide). Trials investigating
+to date with two negative trials (topiramate and exenatide). Trials investigating
 the impacts of exenatide and topiramate
 on DPN and CAN measurements led to
-no substantial weight loss (70,71). Exer-
-cise often leads to a small reduction in
-weight and may also have positive ef-
-fects on diabetic neuropathy through
+no substantial weight loss (70,71). Exercise often leads to a small reduction in
+weight and may also have positive effects on diabetic neuropathy through
 other mechanisms. Two systematic reviews
-have shown that exercise interventions im-
-prove diabetic neuropathy outcomes, in-
-cluding symptoms, examination ﬁndings,
+have shown that exercise interventions improve diabetic neuropathy outcomes, including symptoms, examination ﬁndings,
 balance, and functional assessments, but
 the strength of the evidence is low (72,73).
 Lipid Management
-Dyslipidemia is a key factor in the devel-
-opment of neuropathy in people with
+Dyslipidemia is a key factor in the development of neuropathy in people with
 type 2 diabetes and may contribute to
-neuropathy risk in people with type 1 di-
-abetes (74,75). Although the evidence
+neuropathy risk in people with type 1 diabetes (74,75). Although the evidence
 for a relationship between lipids and
 neuropathy development has become
 increasingly clear in type 2 diabetes, the
 optimal therapeutic intervention has not
-been identiﬁed. Positive effects of physi-
-cal activity, weight loss, and metabolic
-surgery have been reported in individu-
-als with DPN, but use of conventional
+been identiﬁed. Positive effects of physical activity, weight loss, and metabolic
+surgery have been reported in individuals with DPN, but use of conventional
 lipid-lowering pharmacotherapy (such as
 statins or fenoﬁbrates) does not appear
 to be effective in treating or preventing
@@ -867,67 +651,47 @@ diabetes, and neuropathy progression
 (especially in type 2 diabetes) has now
 been added to this list. Although data
 from many studies have supported the
-role of hypertension in the risk of neu-
-ropathy development, a meta-analysis of
-data from 14 countries in the Interna-
-tional Prevalence and Treatment of Dia-
-betes and Depression (INTERPRET-DD)
-study revealed hypertension as an inde-
-pendent risk factor for DPN develop-
-ment with an odds ratio of 1.58 (95% CI
-1.18–2.12) (77). In the ACCORD trial, in-
-tensive blood pressure intervention also
+role of hypertension in the risk of neuropathy development, a meta-analysis of
+data from 14 countries in the International Prevalence and Treatment of Dia-betes and Depression (INTERPRET-DD)
+study revealed hypertension as an independent risk factor for DPN development with an odds ratio of 1.58 (95% CI
+1.18–2.12) (77). In the ACCORD trial, intensive blood pressure intervention also
 decreased CAN risk by 25% (68).
 Neuropathic Pain
 Neuropathic pain can be severe and can
 impact quality of life, affect sleep, limit
 mobility, and contribute to depression
-and anxiety (78). No compelling evi-
-dence exists in support of glycemic or
+and anxiety (78). No compelling evidence exists in support of glycemic or
 lifestyle management as therapies for
-neuropathic pain in diabetes or predia-
-betes, which leaves only pharmaceutical
+neuropathic pain in diabetes or prediabetes, which leaves only pharmaceutical
 interventions (79). A recent guideline by
-the American Academy of Neurology rec-
-ommends that the initial treatment of pain
-should also focus on the concurrent treat-
-ment of both sleep and mood disorders
+the American Academy of Neurology recommends that the initial treatment of pain
+should also focus on the concurrent treatment of both sleep and mood disorders
 because of increased frequency of these
 problems in individuals with DPN (80).
 Several pharmacologic therapies exist
 for treatment of pain in diabetes. The
 American Academy of Neurology (AAN)
 update suggested that gabapentinoids,
-serotonin-norepinephrine reuptake in-
-hibitors (SNRIs), sodium channel block-
-ers, and tricyclic antidepressants (TCAs)
+serotonin-norepinephrine reuptake inhibitors (SNRIs), sodium channel blockers, and tricyclic antidepressants (TCAs)
 all could be considered in the treatment
-of pain in DPN (80). These AAN recom-
-mendations offer a supplement to a re-
-cent American Diabetes Association pain
+of pain in DPN (80). These AAN recommendations offer a supplement to a recent American Diabetes Association pain
 monograph (81). A head-to-head trial
 suggested therapeutic equivalency for
 TCAs, SNRIs, and gabapentinoids in the
 treatment of pain in DPN (82). The trial
 also supported the role of combination
-therapy over monotherapy for the treat-
-ment of pain in DPN.
+therapy over monotherapy for the treatment of pain in DPN.
 Gabapentinoids. Gabapentinoids include
 several calcium channel a2-d subunit
-ligands. Several high-quality and medium-
-quality studies support the role of prega-
-balin in treatment of pain in DPN. One
+ligands. Several high-quality and medium-quality studies support the role of pregabalin in treatment of pain in DPN. One
 high-quality study and many small studies
 support the role of gabapentin in the
 treatment of pain in DPN. Medium-quality
 studies suggest that mirogabalin has a
-small effect on pain in DPN (80). Ad-
-verse effects may be more severe in
-older individuals (83) and may be at-
-tenuated by lower starting doses and
+small effect on pain in DPN (80). Adverse effects may be more severe in
+older individuals (83) and may be attenuated by lower starting doses and
 more gradual titration.
-SNRIs. SNRIs include duloxetine, venla-
-faxine, and desvenlafaxine, all selective
+SNRIs. SNRIs include duloxetine, venlafaxine, and desvenlafaxine, all selective
 SNRIs. Two high-quality studies and ﬁve
 medium-quality studies support the role
 of duloxetine in the treatment of pain in
@@ -941,52 +705,38 @@ but may be attenuated with lower doses
 and slower titration of duloxetine.
 Tricyclic Antidepressants. TCAs have been
 studied for treatment of pain. Most of
-the relevant data were acquired from tri-
-als of amitriptyline and include two high-
-quality studies and two medium-quality
+the relevant data were acquired from trials of amitriptyline and include two high-quality studies and two medium-quality
 diabetesjournals.org/care
 Retinopathy, Neuropathy, and Foot Care
 S257
 ©AmericanDiabetesAssociation
 
 studies supporting the effectiveness of
-amitryiptylinein in the treatment of pain-
-ful DPN (80,82). Anticholinergic side ef-
-fects may be dose limiting and restrict
+amitryiptylinein in the treatment of painful DPN (80,82). Anticholinergic side effects may be dose limiting and restrict
 use in individuals $65 years of age.
-Sodium Channel Blockers. Sodium chan-
-nel blockers include lamotrigine, lacosa-
-mide, carbamazepine, oxcarbazepine, and
+Sodium Channel Blockers. Sodium channel blockers include lamotrigine, lacosamide, carbamazepine, oxcarbazepine, and
 valproic acid. Five medium-quality studies
-support the role of sodium channel block-
-ers in treating pain in DPN (80).
-Capsaicin. Capsaicin has received FDA ap-
-proval for treatment of pain in DPN using
+support the role of sodium channel blockers in treating pain in DPN (80).
+Capsaicin. Capsaicin has received FDA approval for treatment of pain in DPN using
 an 8% patch, with one high-quality study
 reported. One medium-quality study of
-0.075% capsaicin cream has been re-
-ported. In individuals with contraindica-
-tions to oral pharmacotherapy or who
-prefer topical treatments, the use of top-
-ical capsaicin can be considered.
+0.075% capsaicin cream has been reported. In individuals with contraindications to oral pharmacotherapy or who
+prefer topical treatments, the use of topical capsaicin can be considered.
 Lidocaine
 5%
 Plaster/Patch. Lidocaine
 patches have limited data supporting
 their use in DPN and are not effective
 in more widespread distribution of pain
-(although they may be of use in individu-
-als with nocturnal neuropathic foot pain).
+(although they may be of use in individuals with nocturnal neuropathic foot pain).
 Lidocaine patches cannot be used for
 more than 12 h in a 24-h period (84).
 Opioids. Several randomized controlled
 trials (RCTs) have demonstrated that
 opioids (dextromethorphan, oxycodone,
-morphine sulfate) can reduce pain in indi-
-viduals with DPN (84). However, evidence
+morphine sulfate) can reduce pain in individuals with DPN (84). However, evidence
 for the long-term efﬁcacy of opioids in
-neuropathic pain is lacking. In fact, the Cen-
-ters for Disease Control and Prevention
+neuropathic pain is lacking. In fact, the Centers for Disease Control and Prevention
 (CDC) performed a systematic review that
 found no studies of opioids for chronic
 pain have evaluated long-term outcomes,
@@ -994,9 +744,7 @@ including pain, function, and quality of life
 (85). Moreover, CDC and AAN reviews have
 documented the long-term harms from
 opioids, including abuse, addiction, fractures,
-heart attacks, motor vehicle accidents, over-
-dose, and mortality (85,86). The current evi-
-dence balancing risks and beneﬁts has led
+heart attacks, motor vehicle accidents, overdose, and mortality (85,86). The current evidence balancing risks and beneﬁts has led
 the AAN to recommend against opioids for
 the treatment of painful DPN (80).
 Tapentadol
@@ -1011,43 +759,30 @@ is not surprising that these SNRI and opioid
 agents are effective in the treatment of
 pain in DPN too (80). However, the effect
 size is similar to that of other effective
-therapies, such as SNRIs, and these medi-
-cations have the same risks as other
+therapies, such as SNRIs, and these medications have the same risks as other
 opioids listed above. In fact, tramadol
 has been shown to be associated with
-all-cause mortality with an effect size simi-
-lar to that of codeine (87). Similar to other
+all-cause mortality with an effect size similar to that of codeine (87). Similar to other
 opioids, risks likely outweigh beneﬁts, and
 the AAN guidelines also recommend
 against their use for painful DPN (80).
 Orthostatic Hypotension
-Treating orthostatic hypotension is chal-
-lenging. The therapeutic goal is to mini-
-mize postural symptoms rather than to
+Treating orthostatic hypotension is challenging. The therapeutic goal is to minimize postural symptoms rather than to
 restore normotension. Most individuals
 require both nonpharmacologic measures
-(e.g., ensuring adequate salt intake, avoid-
-ing medications that aggravate hypoten-
-sion, or using compressive garments over
+(e.g., ensuring adequate salt intake, avoiding medications that aggravate hypotension, or using compressive garments over
 the legs and abdomen) and pharmacologic
 measures. Physical activity and exercise
-should be encouraged to avoid decondi-
-tioning, which is known to exacerbate
-orthostatic intolerance, and volume re-
-pletion with ﬂuids and salt is critical. Ad-
-ditionally, supine blood pressure tends
+should be encouraged to avoid deconditioning, which is known to exacerbate
+orthostatic intolerance, and volume repletion with ﬂuids and salt is critical. Additionally, supine blood pressure tends
 to be much higher in these individuals,
-often requiring treatment of blood pres-
-sure at bedtime with shorter-acting drugs
+often requiring treatment of blood pressure at bedtime with shorter-acting drugs
 that also affect baroreceptor activity
-such as guanfacine or clonidine, shorter-
-acting calcium blockers (e.g., isradipine),
-or shorter-acting b-blockers such as aten-
-olol or metoprolol tartrate. Alternatives
+such as guanfacine or clonidine, shorter-acting calcium blockers (e.g., isradipine),
+or shorter-acting b-blockers such as atenolol or metoprolol tartrate. Alternatives
 can include enalapril if an individual
 is unable to tolerate preferred agents
-(88–90). Midodrine and droxidopa are ap-
-proved by the FDA for the treatment of
+(88–90). Midodrine and droxidopa are approved by the FDA for the treatment of
 orthostatic hypotension.
 Gastroparesis
 Treatment of diabetic gastroparesis may
@@ -1059,92 +794,67 @@ symptom
 relief
 (91–93). In addition, foods with small
 particle size may improve key symptoms
-(94). Withdrawing drugs with adverse ef-
-fects on gastrointestinal motility, includ-
-ing opioids, anticholinergics, TCAs, GLP-1
+(94). Withdrawing drugs with adverse effects on gastrointestinal motility, including opioids, anticholinergics, TCAs, GLP-1
 RAs, and pramlintide, may also improve
 intestinal motility (91,95). However, the
 risk of removal of GLP-1 RAs should be
 balanced against their potential beneﬁts.
-In cases of severe gastroparesis, pharma-
-cologic interventions are needed. Only
+In cases of severe gastroparesis, pharmacologic interventions are needed. Only
 metoclopramide, a prokinetic agent, is
 approved by the FDA for the treatment of
 gastroparesis (96). However, the level of
-evidence regarding the beneﬁts of meto-
-clopramide for the management of gas-
-troparesis is weak, and given the risk for
+evidence regarding the beneﬁts of metoclopramide for the management of gastroparesis is weak, and given the risk for
 serious adverse effects (extrapyramidal
 signs such as acute dystonic reactions,
 drug-induced parkinsonism, akathisia, and
-tardive dyskinesia), its use in the treat-
-ment of gastroparesis beyond 12 weeks is
+tardive dyskinesia), its use in the treatment of gastroparesis beyond 12 weeks is
 no longer recommended by the FDA. It
 should be reserved for severe cases that
 are unresponsive to other therapies (95).
-Other treatment options include domperi-
-done (available outside the U.S.) and
+Other treatment options include domperidone (available outside the U.S.) and
 erythromycin, which is only effective for
 short-term use due to tachyphylaxis (96).
-Gastric electrical stimulation using a surgi-
-cally implantable device has received ap-
-proval from the FDA, although there are
+Gastric electrical stimulation using a surgically implantable device has received approval from the FDA, although there are
 very limited data on DPN and the results
 do not support gastric stimulation as an
 effective therapy in diabetic gastroparesis
 (97).
 Erectile Dysfunction
-In addition to treatment of hypogonad-
-ism if present, treatments for erectile dys-
-function may include phosphodiesterase
-type 5 inhibitors, intracorporeal or intra-
-urethral prostaglandins, vacuum devices,
-or penile prostheses. As with DPN treat-
-ments, these interventions do not change
-the underlying pathology and natural his-
-tory of the disease process but may im-
-prove a person’s quality of life.
+In addition to treatment of hypogonadism if present, treatments for erectile dysfunction may include phosphodiesterase
+type 5 inhibitors, intracorporeal or intraurethral prostaglandins, vacuum devices,
+or penile prostheses. As with DPN treatments, these interventions do not change
+the underlying pathology and natural history of the disease process but may improve a person’s quality of life.
 FOOT CARE
 Recommendations
 12.23 Perform a comprehensive foot
-evaluation at least annually to iden-
-tify risk factors for ulcers and ampu-
-tations. A
+evaluation at least annually to identify risk factors for ulcers and amputations. A
 12.24 The examination should include
 inspection of the skin, assessment of
-foot deformities, neurological assess-
-ment (10-g monoﬁlament testing or
+foot deformities, neurological assessment (10-g monoﬁlament testing or
 Ipswich touch test with at least one
-additional assessment: pinprick, tem-
-perature, or vibration), and vascular
+additional assessment: pinprick, temperature, or vibration), and vascular
 assessment, including pulses in the
 legs and feet. B
 12.25 Individuals with evidence of
 sensory loss or prior ulceration or
 amputation should have their feet
 inspected at every visit. A
-12.26 Obtain a prior history of ulcera-
-tion, amputation, Charcot foot, angio-
-plasty or vascular surgery, cigarette
+12.26 Obtain a prior history of ulceration, amputation, Charcot foot, angioplasty or vascular surgery, cigarette
 S258
 Retinopathy, Neuropathy, and Foot Care
 Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
-smoking, retinopathy, and renal dis-
-ease and assess current symptoms of
+smoking, retinopathy, and renal disease and assess current symptoms of
 neuropathy (pain, burning, numbness)
-and vascular disease (leg fatigue, clau-
-dication). B
+and vascular disease (leg fatigue, claudication). B
 12.27 Initial screening for peripheral
 arterial disease (PAD) should include
 assessment of lower-extremity pulses,
-capillary reﬁll time, rubor on depen-
-dency, pallor on elevation, and venous
+capillary reﬁll time, rubor on dependency, pallor on elevation, and venous
 ﬁlling time. Individuals with a history
 of leg fatigue, claudication, and rest
-pain relieved with dependency or de-
-creased or absent pedal pulses should
+pain relieved with dependency or decreased or absent pedal pulses should
 be referred for ankle-brachial index
 with toe pressures and for further
 vascular assessment as appropriate. B
@@ -1158,38 +868,27 @@ those with a history of prior ulcers or
 amputation, and those with PAD). B
 12.29 Refer individuals who smoke and
 have a history of prior lower-extremity
-complications, loss of protective sensa-
-tion, structural abnormalities, or PAD to
-foot care specialists for ongoing preven-
-tive care and lifelong surveillance. B
-These individuals should also be pro-
-vided with information on the impor-
-tance of smoke cessation and referred
+complications, loss of protective sensation, structural abnormalities, or PAD to
+foot care specialists for ongoing preventive care and lifelong surveillance. B
+These individuals should also be provided with information on the importance of smoke cessation and referred
 for counseling on smoke cessation. A
 12.30 Provide general preventive
 foot self-care education to all people
 with diabetes, including those with
-loss of protective sensation, on ap-
-propriate ways to examine their feet
+loss of protective sensation, on appropriate ways to examine their feet
 (palpation or visual inspection with
-an unbreakable mirror) for daily sur-
-veillance of early foot problems. B
-12.31 The use of specialized thera-
-peutic footwear is recommended for
+an unbreakable mirror) for daily surveillance of early foot problems. B
+12.31 The use of specialized therapeutic footwear is recommended for
 people with diabetes at high risk for
 ulceration, including those with loss
-of protective sensation, foot deformi-
-ties, ulcers, callous formation, poor
+of protective sensation, foot deformities, ulcers, callous formation, poor
 peripheral circulation, or history of
 amputation. B
 12.32 For chronic diabetic foot ulcers
 that have failed to heal with optimal
-standard care alone, adjunctive treat-
-ment with randomized controlled trial–
-proven advanced agents should be con-
-sidered. Considerations might include
-negative-pressure wound therapy, pla-
-cental membranes, bioengineered skin
+standard care alone, adjunctive treatment with randomized controlled trial–
+proven advanced agents should be considered. Considerations might include
+negative-pressure wound therapy, placental membranes, bioengineered skin
 substitutes, several acellular matrices,
 autologous ﬁbrin and leukocyte platelet
 patches, and topical oxygen therapy. A
@@ -1200,22 +899,16 @@ of several factors, including peripheral
 neuropathy, PAD, and foot deformities.
 They represent major causes of morbidity
 and mortality in people with diabetes.
-Early recognition of at-risk feet, preulcer-
-ative lesions, and prompt treatment of
+Early recognition of at-risk feet, preulcerative lesions, and prompt treatment of
 ulcerations and other lower-extremity
-complications can delay or prevent ad-
-verse outcomes.
-Early recognition requires an under-
-standing of those factors that put peo-
-ple with diabetes at increased risk for
+complications can delay or prevent adverse outcomes.
+Early recognition requires an understanding of those factors that put people with diabetes at increased risk for
 ulcerations and amputations. Factors that
-are associated with the at-risk foot in-
-clude the following:
+are associated with the at-risk foot include the following:
 • Poor glycemic management
 • Peripheral neuropathy/LOPS
 • PAD
-• Foot deformities (bunions, hammer-
-toes, Charcot joint, etc.)
+• Foot deformities (bunions, hammertoes, Charcot joint, etc.)
 • Preulcerative corns or calluses
 • Prior ulceration
 • Prior amputation
@@ -1227,13 +920,10 @@ Identifying the at-risk foot begins with
 a detailed history documenting diabetes
 management, smoking history, exercise
 tolerance, history of claudication or rest
-pain, and prior ulcerations or amputa-
-tions. A thorough examination of the feet
-should be performed annually in all peo-
-ple with diabetes and more frequently in
+pain, and prior ulcerations or amputations. A thorough examination of the feet
+should be performed annually in all people with diabetes and more frequently in
 at-risk individuals (98). The examination
-should include assessment of skin integ-
-rity, assessment for LOPS using the 10-g
+should include assessment of skin integrity, assessment for LOPS using the 10-g
 monoﬁlament along with at least one
 other neurological assessment tool, pulse
 examination of the dorsalis pedis and
@@ -1241,40 +931,31 @@ posterior tibial arteries, and assessment
 for foot deformities such as bunions,
 hammertoes, and prominent metatarsals,
 which increase plantar foot pressures and
-increase risk for ulcerations. At-risk in-
-dividuals should be assessed at each
+increase risk for ulcerations. At-risk individuals should be assessed at each
 visit and should be referred to foot
 care specialists for ongoing preventive
-care and surveillance. The physical exami-
-nation can stratify people with diabetes
+care and surveillance. The physical examination can stratify people with diabetes
 into different categories and determine the
 frequency of these visits (99) (Table 12.1).
 Evaluation for Loss of Protective
 Sensation
-The presence of peripheral sensory neu-
-ropathy is the single most common com-
-ponent cause for foot ulceration. In a
+The presence of peripheral sensory neuropathy is the single most common component cause for foot ulceration. In a
 multicenter trial, peripheral neuropathy
 was found to be a component cause in
-78% of people with diabetes with ulcera-
-tions and that the triad of peripheral
+78% of people with diabetes with ulcerations and that the triad of peripheral
 sensory neuropathy, minor trauma, and
 foot deformity was present in >63% of
-participants (100). All people with diabe-
-tes should undergo a comprehensive
+participants (100). All people with diabetes should undergo a comprehensive
 foot examination at least annually or
 more frequently for those in higher-risk
 categories (98,99).
 LOPS is vital to risk assessment. One
 of the most useful tests to determine
 LOPS is the 10-g monoﬁlament test.
-Studies have shown that clinical exami-
-nation and the 10-g monoﬁlament test
-are the two most sensitive tests in iden-
-tifying the foot at risk for ulceration
+Studies have shown that clinical examination and the 10-g monoﬁlament test
+are the two most sensitive tests in identifying the foot at risk for ulceration
 (101). The monoﬁlament test should be
-performed with at least one other neu-
-rologic assessment tool (e.g., pinprick,
+performed with at least one other neurologic assessment tool (e.g., pinprick,
 temperature perception, ankle reﬂexes,
 or vibratory perception with a 128-Hz
 tuning fork or similar device). Absent
@@ -1290,17 +971,14 @@ Evaluation for Peripheral Arterial
 Disease
 Initial screening for PAD should include a
 history of leg fatigue, claudication, and
-rest pain relieved with dependency. Phys-
-ical examination for PAD should include
+rest pain relieved with dependency. Physical examination for PAD should include
 assessment of lower-extremity pulses,
 capillary reﬁll time, rubor on dependency,
 pallor on elevation, and venous ﬁlling
 time (98,102). Any individual exhibiting
-signs and symptoms of PAD should be re-
-ferred for noninvasive arterial studies in
+signs and symptoms of PAD should be referred for noninvasive arterial studies in
 the form of Doppler ultrasound with
-pulse volume recordings. While ankle-
-brachial indices will be calculated, they
+pulse volume recordings. While ankle-brachial indices will be calculated, they
 should be interpreted carefully, as they
 are known to be inaccurate in people
 diabetesjournals.org/care
@@ -1314,29 +992,18 @@ to be more accurate. Toe systolic blood
 pressure <30 mmHg is suggestive of PAD
 and an inability to heal foot ulcerations
 (103). Individuals with abnormal pulse
-volume recording tracings and toe pres-
-sures <30 mmHg with foot ulcers should
-be referred for immediate vascular evalu-
-ation. Due to the high prevalence of PAD
+volume recording tracings and toe pressures <30 mmHg with foot ulcers should
+be referred for immediate vascular evaluation. Due to the high prevalence of PAD
 in people with diabetes, the Society for
-Vascular Surgery and the American Podi-
-atric Medical Association guidelines rec-
-ommend that all people with diabetes
->50 years of age should undergo screen-
-ing via noninvasive arterial studies (102,
+Vascular Surgery and the American Podiatric Medical Association guidelines recommend that all people with diabetes
+>50 years of age should undergo screening via noninvasive arterial studies (102,
 104). If normal, these should be repeated
 every 5 years (102).
 Education for People With Diabetes
-All people with diabetes (and their care-
-givers), particularly those with the afore-
-mentioned high-risk conditions, should
-receive general foot care education, in-
-cluding appropriate management strate-
-gies (105–107). This education should be
+All people with diabetes (and their caregivers), particularly those with the aforementioned high-risk conditions, should
+receive general foot care education, including appropriate management strategies (105–107). This education should be
 provided to all newly diagnosed people
-with diabetes as part of an annual com-
-prehensive examination and to individu-
-als with high-risk conditions at every
+with diabetes as part of an annual comprehensive examination and to individuals with high-risk conditions at every
 visit. Recent studies have shown that
 while education improves knowledge of
 diabetic foot problems and self-care of
@@ -1346,49 +1013,35 @@ overall diabetes care and the achievement
 of personal health goals (108). Evidence
 also suggests that while education for
 people with diabetes and their families is
-important, the knowledge is quickly for-
-gotten and needs to be reinforced regu-
-larly (109).
+important, the knowledge is quickly forgotten and needs to be reinforced regularly (109).
 Individuals considered at risk should
-understand the implications of foot de-
-formities, LOPS, and PAD; the proper
+understand the implications of foot deformities, LOPS, and PAD; the proper
 care of the foot, including nail and skin
-care; and the importance of daily foot in-
-spections. Individuals with LOPS should
-be educated on appropriate ways to ex-
-amine their feet (palpation or visual in-
-spection with an unbreakable mirror) for
+care; and the importance of daily foot inspections. Individuals with LOPS should
+be educated on appropriate ways to examine their feet (palpation or visual inspection with an unbreakable mirror) for
 daily surveillance of early foot problems.
-People with diabetes should also be edu-
-cated on the importance of referrals
+People with diabetes should also be educated on the importance of referrals
 to foot care specialists. A recent study
 showed that people with diabetes and foot
-disease lacked awareness of their risk sta-
-tus and why they were being referred to
-an interprofessional team of foot care spe-
-cialists. Further, they exhibited a variable
+disease lacked awareness of their risk status and why they were being referred to
+an interprofessional team of foot care specialists. Further, they exhibited a variable
 degree of interest in learning further about
 foot complications (110).
-Individuals’ understanding of these is-
-sues and their physical ability to conduct
+Individuals’ understanding of these issues and their physical ability to conduct
 proper foot surveillance and care should
 be assessed. Those with visual difﬁculties,
 physical constraints preventing movement,
 or cognitive problems that impair their
 ability to assess the condition of the foot
 and to institute appropriate responses will
-need other people, such as family mem-
-bers, to assist with their care.
+need other people, such as family members, to assist with their care.
 The selection of appropriate footwear
 and footwear behaviors at home should
-also be discussed (e.g., no walking bare-
-foot, avoiding open-toed shoes). Thera-
-peutic
+also be discussed (e.g., no walking barefoot, avoiding open-toed shoes). Therapeutic
 footwear
 with
 custom-made
-orthotic devices have been shown to re-
-duce peak plantar pressures (107). Most
+orthotic devices have been shown to reduce peak plantar pressures (107). Most
 studies use reduction in peak plantar
 pressures as an outcome as opposed to
 ulcer prevention. Certain design features
@@ -1398,43 +1051,33 @@ peak plantar pressures more signiﬁcantly
 than insoles alone. A systematic review,
 however, showed there was no signiﬁ-
 cant reduction in ulcer incidence after
-18 months compared with standard in-
-soles and extra-depth shoes. Further, it
+18 months compared with standard insoles and extra-depth shoes. Further, it
 was also noted that evidence to prevent
 ﬁrst ulcerations was nonexistent (111).
 Treatment
 Treatment recommendations for people
 with diabetes will be determined by their
-risk category. No-risk or low-risk individu-
-als often can be managed with education
+risk category. No-risk or low-risk individuals often can be managed with education
 and self-care. People in the moderate- to
 high-risk category should be referred to
 foot care specialists for further evaluation
 and regular surveillance as outlined in
-Table 12.1. This category includes individ-
-uals with LOPS, PAD, and/or structural
+Table 12.1. This category includes individuals with LOPS, PAD, and/or structural
 foot deformities, such as Charcot foot,
 bunions, or hammertoes. Individuals with
-any open ulceration or unexplained swell-
-ing, erythema, or increased skin tempera-
-ture should be referred urgently to a foot
+any open ulceration or unexplained swelling, erythema, or increased skin temperature should be referred urgently to a foot
 care specialist or interprofessional team.
 Initial treatment recommendations
 should include daily foot inspection, use
 of moisturizers for dry, scaly skin, and
 avoidance of self-care of ingrown nails
-and calluses. Well-ﬁtted athletic or walk-
-ing shoes with customized pressure-
-relieving orthoses should be part of initial
-recommendations for people with in-
-creased plantar pressures (as demonstrated
-by plantar calluses). Individuals with defor-
-mities such as bunions or hammertoes
+and calluses. Well-ﬁtted athletic or walking shoes with customized pressurerelieving orthoses should be part of initial
+recommendations for people with increased plantar pressures (as demonstrated
+by plantar calluses). Individuals with deformities such as bunions or hammertoes
 may require specialized footwear such as
 extra-depth shoes. Those with even more
 signiﬁcant deformities, as in Charcot joint
-disease, may require custom-made foot-
-wear. For recalcitrant deformities or for
+disease, may require custom-made footwear. For recalcitrant deformities or for
 Table 12.1—International Working Group on Diabetic Foot risk stratiﬁcation system and corresponding foot screening
 frequency
 Category
@@ -1470,44 +1113,27 @@ Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
 recurrent ulcerations not amenable to
-conservative footwear therapy alone, ap-
-propriate surgical reconstruction by an ex-
-perienced diabetic foot surgeon should be
+conservative footwear therapy alone, appropriate surgical reconstruction by an experienced diabetic foot surgeon should be
 considered (112,113).
 Special consideration should be given
-to individuals with neuropathy who pre-
-sent with a warm, swollen, red foot with
-or without a history of trauma and with-
-out an open ulceration. These individuals
+to individuals with neuropathy who present with a warm, swollen, red foot with
+or without a history of trauma and without an open ulceration. These individuals
 require a thorough workup for possible
 Charcot neuroarthropathy (114,115). Foot
 and ankle X-rays should be performed in
 all individuals presenting with the above
-clinical ﬁndings. Early diagnosis and treat-
-ment of this condition is of paramount im-
-portance in preventing deformities and
+clinical ﬁndings. Early diagnosis and treatment of this condition is of paramount importance in preventing deformities and
 instability that can lead to ulceration and
-amputation. These individuals require to-
-tal non–weight-bearing and urgent refer-
-ral to a foot care specialist for further
+amputation. These individuals require total non–weight-bearing and urgent referral to a foot care specialist for further
 management. Surgical reconstruction of
-these complex limb-threatening deformi-
-ties has assumed an important role in re-
-cent years, with many surgeries yielding
+these complex limb-threatening deformities has assumed an important role in recent years, with many surgeries yielding
 high levels of success and limb salvage
-(113,116,117). Nonetheless, such proce-
-dures need to be approached by experi-
-enced surgeons with an appreciation not
+(113,116,117). Nonetheless, such procedures need to be approached by experienced surgeons with an appreciation not
 only for the complexities of the deformity
-but also for the complexities of the indi-
-viduals themselves.
-There have been a number of develop-
-ments in the treatment of ulcerations
-over the years (118). These include nega-
-tive-pressure therapy, growth factors, bio-
-engineered tissue, acellular matrix tissue,
-stem cell therapy, hyperbaric oxygen ther-
-apy, and, most recently, topical oxygen
+but also for the complexities of the individuals themselves.
+There have been a number of developments in the treatment of ulcerations
+over the years (118). These include negative-pressure therapy, growth factors, bioengineered tissue, acellular matrix tissue,
+stem cell therapy, hyperbaric oxygen therapy, and, most recently, topical oxygen
 therapy (119–121). While there is literature
 to support many modalities currently used
 to treat diabetic foot wounds, robust RCTs
@@ -1526,16 +1152,12 @@ or bone
 However, despite following the above
 principles, some ulcerations will become
 chronic and fail to heal. Careful evaluation
-is necessary to determine if there are as-
-sociated deformities predisposing to high
-plantar pressures that need to be ad-
-dressed with surgical ofﬂoading proce-
-dures to expedite healing (112,122,123).
+is necessary to determine if there are associated deformities predisposing to high
+plantar pressures that need to be addressed with surgical ofﬂoading procedures to expedite healing (112,122,123).
 Additionally,
 underlying
 osteomyelitis
-must be ruled out as a cause for the non-
-healing ulcer and treated as necessary.
+must be ruled out as a cause for the nonhealing ulcer and treated as necessary.
 Once these complicating factors have
 been addressed, adjunctive advanced
 wound therapy can play an important role.
@@ -1545,44 +1167,28 @@ the therapy is often quite expensive. It has
 been determined that if a wound fails to
 show a reduction of 50% or more after 4
 weeks of appropriate wound management
-(i.e., the ﬁve basic principles above), con-
-sideration should be given to the use of ad-
-vanced wound therapy (124).Treatment of
+(i.e., the ﬁve basic principles above), consideration should be given to the use of advanced wound therapy (124).Treatment of
 these chronic wounds is best managed in
 an interprofessional setting.
 Evidence to support advanced wound
 therapy is challenging to produce and
-to assess. Randomization of trial partici-
-pants is difﬁcult, as there are many vari-
-ables that can affect wound healing. In
-addition, many RCTs exclude certain co-
-horts of people, e.g., individuals with
-chronic renal disease or those on dialy-
-sis. Finally, blinding of participants and
-clinicians is not always possible. Meta-
-analyses and systematic reviews of ob-
-servational studies are used to deter-
-mine the clinical effectiveness of these
+to assess. Randomization of trial participants is difﬁcult, as there are many variables that can affect wound healing. In
+addition, many RCTs exclude certain cohorts of people, e.g., individuals with
+chronic renal disease or those on dialysis. Finally, blinding of participants and
+clinicians is not always possible. Meta-analyses and systematic reviews of observational studies are used to determine the clinical effectiveness of these
 modalities. Such studies can augment
-formal RCTs by including a greater vari-
-ety of participants in various clinical set-
-tings who are typically excluded from
+formal RCTs by including a greater variety of participants in various clinical settings who are typically excluded from
 the more rigidly structured clinical trials.
-Advanced wound therapy can be clas-
-siﬁed into nine broad categories (118)
-(Table 12.2).Topical growth factors, acel-
-lular matrix tissues, and bioengineered
+Advanced wound therapy can be classiﬁed into nine broad categories (118)
+(Table 12.2).Topical growth factors, acellular matrix tissues, and bioengineered
 cellular therapies are commonly used in
-ofﬁces and wound care centers to expe-
-dite healing of chronic, more superﬁcial
+ofﬁces and wound care centers to expedite healing of chronic, more superﬁcial
 ulcerations. Numerous clinical reports
-and retrospective studies have demon-
-strated the clinical effectiveness of each
+and retrospective studies have demonstrated the clinical effectiveness of each
 of these modalities. Over the years, there
 has been increased evidence to support
 the use of these modalities. Nonetheless,
-use of those products or agents with ro-
-bust RCTs or systematic reviews should
+use of those products or agents with robust RCTs or systematic reviews should
 generally be preferred over those without
 level 1 evidence (Table 12.2).
 Negative-pressure wound therapy was
@@ -1591,13 +1197,9 @@ It has become especially useful in wound
 preparation for skin grafts and ﬂaps and
 assists in the closure of deep, large
 wounds (125,126). A variety of types exist
-in the marketplace and range from elec-
-trically powered to mechanically powered
-in different sizes depending upon the spe-
-ciﬁc wound requirements.
-Electrical stimulation, pulsed radiofre-
-quency energy, and extracorporeal shock-
-wave therapy are biophysical modalities
+in the marketplace and range from electrically powered to mechanically powered
+in different sizes depending upon the speciﬁc wound requirements.
+Electrical stimulation, pulsed radiofrequency energy, and extracorporeal shockwave therapy are biophysical modalities
 that are believed to upregulate growth
 factors or cytokines to stimulate wound
 healing, while low-frequency noncontact
@@ -1606,31 +1208,22 @@ However, most of the studies advocating
 the use of these modalities have been
 retrospective observational studies or
 poor-quality RCTs.
-Hyperbaric oxygen therapy is the deliv-
-ery of oxygen through a chamber, either in-
-dividual or multiperson, with the intention
+Hyperbaric oxygen therapy is the delivery of oxygen through a chamber, either individual or multiperson, with the intention
 of increasing tissue oxygenation to increase
 tissue perfusion and neovascularization,
 combat resistant bacteria, and stimulate
 wound healing.While there had been great
-interest in this modality being able to expe-
-dite healing of chronic diabetic foot ulcers
-(DFUs), there is one RCT with positive re-
-sults that reported increased healing rates
+interest in this modality being able to expedite healing of chronic diabetic foot ulcers
+(DFUs), there is one RCT with positive results that reported increased healing rates
 at 9 and 12 months compared with control
 participants (127). More recent studies
-with signiﬁcant design deﬁciencies and par-
-ticipant dropouts have failed to provide cor-
-roborating evidence that hyperbaric oxygen
+with signiﬁcant design deﬁciencies and participant dropouts have failed to provide corroborating evidence that hyperbaric oxygen
 therapy should be widely used for managing
 nonhealing DFUs (128,129). While there
-may be some beneﬁt in prevention of am-
-putation in selected chronic neuroischemic
+may be some beneﬁt in prevention of amputation in selected chronic neuroischemic
 ulcers, recent studies have shown no bene-
-ﬁt in healing DFUs in the absence of ische-
-mia and/or infection (120,130).
-Topical oxygen therapy has been stud-
-ied rather vigorously in recent years, with
+ﬁt in healing DFUs in the absence of ischemia and/or infection (120,130).
+Topical oxygen therapy has been studied rather vigorously in recent years, with
 several high-quality RCTs and at least ﬁve
 systematic reviews and meta-analyses all
 supporting its efﬁcacy in healing chronic
@@ -1640,12 +1233,9 @@ available, including continuous-delivery,
 low-constant-pressure, and cyclical-pressure
 modalities. Importantly, topical oxygen
 therapy devices provide for home-based
-therapy and replace the need for daily vis-
-its to specialized centers.Very high partic-
-ipation with very few reported adverse
+therapy and replace the need for daily visits to specialized centers.Very high participation with very few reported adverse
 events combined with improved healing
-rates makes this therapy another attrac-
-tive option for advanced wound care.
+rates makes this therapy another attractive option for advanced wound care.
 If DFUs fail to heal despite appropriate
 standard or surgical wound care, adjunctive
 diabetesjournals.org/care
@@ -1654,11 +1244,8 @@ S261
 ©AmericanDiabetesAssociation
 
 advanced therapies should be instituted
-and are best managed in an interprofes-
-sional manner. Once healed, all individuals
-should be enrolled in a formal comprehen-
-sive prevention program focused on reduc-
-ing the incidence of recurrent ulcerations
+and are best managed in an interprofessional manner. Once healed, all individuals
+should be enrolled in a formal comprehensive prevention program focused on reducing the incidence of recurrent ulcerations
 and subsequent amputations (98,136,137).
 References
 1. Solomon SD, Chew E, Duh EJ, et al. Diabetic
@@ -1686,8 +1273,7 @@ over 6 years from diagnosis. Diabetologia 2001;
 BW, Johnson D, Schrier RW. Overt albuminuria
 predicts diabetic retinopathy in Hispanics with
 NIDDM. Am J Kidney Dis 1998;31:947–953
-5. Yau JW, Rogers SL, Kawasaki R, et al.; Meta-
-Analysis for Eye Disease (META-EYE) Study
+5. Yau JW, Rogers SL, Kawasaki R, et al.; Meta-Analysis for Eye Disease (META-EYE) Study
 Group. Global prevalence and major risk factors
 of diabetic retinopathy. Diabetes Care 2012;35:
 556–564
@@ -1711,8 +1297,7 @@ Diabetes
 Study
 (UKPDS)
 Group. Intensive blood-glucose control with
-sulphonylureas or insulin compared with con-
-ventional treatment and risk of complications in
+sulphonylureas or insulin compared with conventional treatment and risk of complications in
 patients with type 2 diabetes (UKPDS 33). Lancet
 1998;352:837–853
 10. Gubitosi-Klug RA, Sun W, Cleary PA, et al.;
@@ -1731,8 +1316,7 @@ ocular surgery in type 1 diabetes. N Engl J Med
 of retinopathy with
 glucagon-like peptide-1
 receptor agonists with cardiovascular beneﬁts in
-type 2 diabetes—a systematic review and meta-
-analysis. J Diabetes Complications 2022;36:108255
+type 2 diabetes—a systematic review and meta-analysis. J Diabetes Complications 2022;36:108255
 13. Ntentakis DP, Correa VSMC, Ntentaki AM,
 et al. Effects of newer-generation anti-diabetics
 on diabetic retinopathy: a critical review. Graefes
@@ -1740,8 +1324,7 @@ Arch Clin Exp Ophthalmol 2024;262:717–752
 14. Bethel MA, Diaz R, Castellana N, Bhattacharya
 I, Gerstein HC, Lakshmanan MC. HbA1c change
 and diabetic retinopathy during GLP-1 receptor
-agonist cardiovascular outcome trials: a meta-
-analysis and meta-regression. Diabetes Care 2021;
+agonist cardiovascular outcome trials: a meta-analysis and meta-regression. Diabetes Care 2021;
 44:290–296
 15. Dabelea D, Stafford JM, Mayer-Davis EJ,
 et al.; SEARCH for Diabetes in Youth Research
@@ -1889,30 +1472,26 @@ macular edema. Arch Ophthalmol 1985;103:1796–
 1806
 32. Gross JG, Glassman AR, Jampol LM, et al.;
 Writing Committee for the Diabetic Retinopathy
-Clinical Research Network. Panretinal photo-
-coagulation vs intravitreous ranibizumab for
+Clinical Research Network. Panretinal photocoagulation vs intravitreous ranibizumab for
 proliferative diabetic retinopathy: a randomized
 clinical trial. JAMA 2015;314:2137–2146
 33. Sivaprasad S, Prevost AT, Vasconcelos JC,
 et al.; CLARITY Study Group. Clinical efﬁcacy of
-intravitreal aﬂibercept versus panretinal photo-
-coagulation for best corrected visual acuity in
+intravitreal aﬂibercept versus panretinal photocoagulation for best corrected visual acuity in
 patients with proliferative diabetic retinopathy at
 52 weeks (CLARITY): a multicentre, single-blinded,
 randomised, controlled, phase 2b, non-inferiority
 trial. Lancet 2017;389:2193–2203
 34. Obeid A, Su D, Patel SN, et al. Outcomes of
 eyes lost to follow-up with proliferative diabetic
-retinopathy that received panretinal photo-
-coagulation
+retinopathy that received panretinal photocoagulation
 versus
 intravitreal
 anti-vascular
 endothelial growth factor. Ophthalmology 2019;
 126:407–413
 35. Maturi RK, Glassman AR, Josic K, et al.; DRCR
-Retina Network. Effect of intravitreous anti-
-vascular endothelial growth factor vs sham
+Retina Network. Effect of intravitreous anti-vascular endothelial growth factor vs sham
 treatment for prevention of vision-threatening
 complications of diabetic retinopathy: the Protocol
 W Randomized Clinical Trial. JAMA Ophthalmol
@@ -1921,8 +1500,7 @@ W Randomized Clinical Trial. JAMA Ophthalmol
 Diabetic Retinopathy Clinical Research Network.
 Expanded 2-year follow-up of ranibizumab plus
 prompt or deferred laser or triamcinolone plus
-prompt laser for diabetic macular edema. Ophth-
-almology 2011;118:609–614
+prompt laser for diabetic macular edema. Ophthalmology 2011;118:609–614
 37. Mitchell P, Bandello F, Schmidt-Erfurth U,
 et al.; RESTORE Study Group.The RESTORE study:
 ranibizumab monotherapy or combined with
@@ -1983,8 +1561,7 @@ National Diabetes Statistics Report: Coexisting
 Conditions and Complications, 2024. Accessed 1
 June 2024. Available from https://www.cdc.gov/
 diabetes/php/data-research/index.html#cdc_report_
-pub_study_section_8-coexisting-conditions-and-
-complications
+pub_study_section_8-coexisting-conditions-andcomplications
 49. Rees G, Xie J, Fenwick EK, et al. Association
 between diabetes-related eye complications and
 symptoms of anxiety and depression. JAMA
@@ -2022,8 +1599,7 @@ symptomatology. Obesity (Silver Spring) 2021;29:
 2108–2118
 55. Aghili R, Malek M, Tanha K, Mottaghi A.
 The effect of bariatric surgery on peripheral
-polyneuropathy: a systematic review and meta-
-analysis. Obes Surg 2019;29:3010–3020
+polyneuropathy: a systematic review and meta-analysis. Obes Surg 2019;29:3010–3020
 56. Reynolds EL,Watanabe M, Banerjee M, et al.
 The effect of surgical weight loss on diabetes
 complications in individuals with class II/III
@@ -2102,8 +1678,7 @@ peripheral neuropathy in the Bypass Angioplasty
 Revascularization Investigation 2 Diabetes (BARI
 2D) cohort. Diabetes Care 2013;36:3208–3215
 68. Tang Y, Shah H, Bueno Junior CR, et al.
-Intensive risk factor management and cardio-
-vascular
+Intensive risk factor management and cardiovascular
 autonomic
 neuropathy
 in
@@ -2123,12 +1698,10 @@ clinical trial. JAMA Neurol 2023;80:1334–1343
 71. Jaiswal M, Martin CL, Brown MB, et al.
 Effects of exenatide on measures of diabetic
 neuropathy in subjects with type 2 diabetes:
-results from an 18-month proof-of-concept open-
-label randomized study. J Diabetes Complications
+results from an 18-month proof-of-concept open-label randomized study. J Diabetes Complications
 2015;29:1287–1294
 72. Hernando-Garijo I, Medrano-de-la-Fuente R,
-Mingo-Gomez MT, Lahuerta Martın S, Ceballos-
-Laita L, Jimenez-Del-Barrio S. Effects of exercise
+Mingo-Gomez MT, Lahuerta Martın S, CeballosLaita L, Jimenez-Del-Barrio S. Effects of exercise
 therapy on diabetic neuropathy: a systematic
 review and meta-analysis. Physiother Theory Pract
 2024;40:2116–2129
@@ -2160,8 +1733,7 @@ the INTERPRET-DD study. Front Public Health 2020;
 8:534372
 78. Gylfadottir SS, Christensen DH, Nicolaisen
 SK, et al. Diabetic polyneuropathy and pain,
-prevalence, and patient characteristics: a cross-
-sectional questionnaire study of 5,514 patients
+prevalence, and patient characteristics: a cross-sectional questionnaire study of 5,514 patients
 with recently diagnosed type 2 diabetes. Pain 2020;
 161:574–583
 79. Waldfogel JM, Nesbit SA, Dy SM, et al.
@@ -2172,24 +1744,21 @@ peripheral
 neuropathy pain and quality of life: a systematic
 review. Neurology 2017;88:1958–1967
 80. Price R, Smith D, Franklin G, et al. Oral and
-topical treatment of painful diabetic poly-
-neuropathy: practice guideline update summary:
+topical treatment of painful diabetic polyneuropathy: practice guideline update summary:
 report of the AAN Guideline Subcommittee.
 Neurology 2022;98:31–43
 81. Pop-Busui R, Ang L, Boulton AJM, et al.
 Diagnosis and Treatment of Painful Diabetic
 Peripheral Neuropathy. Arlington, VA, American
 Diabetes Association, 2022
-82. Tesfaye S, Sloan G, Petrie J, et al.; OPTION-
-DM Trial Group. Comparison of amitriptyline
+82. Tesfaye S, Sloan G, Petrie J, et al.; OPTIONDM Trial Group. Comparison of amitriptyline
 supplemented
 with
 pregabalin,
 pregabalin
 supplemented with amitriptyline, and duloxetine
 supplemented with pregabalin for the treatment
-of diabetic peripheral neuropathic pain (OPTION-
-DM): a multicentre, double-blind, randomised
+of diabetic peripheral neuropathic pain (OPTIONDM): a multicentre, double-blind, randomised
 crossover trial. Lancet 2022;400:680–690
 83. Dworkin RH, Jensen MP, Gammaitoni AR,
 Olaleye DO, Galer BS. Symptom proﬁles differ in
@@ -2387,8 +1956,7 @@ Res Rev 2020;36(Suppl 1):e3251
 et al. The Charcot foot in diabetes. Diabetes Care
 2011;34:2123–2129
 115. Raspovic KM, Schaper NC, Gooday C, et al.
-Diagnosis and treatment of active Charcot neuro-
-osteoarthropathy
+Diagnosis and treatment of active Charcot neuroosteoarthropathy
 in
 persons
 with
@@ -2448,8 +2016,7 @@ advanced moist wound therapy in the treatment
 of diabetic foot ulcers: a multicenter randomized
 controlled trial. Diabetes Care 2008;31:631–636
 126. Argenta LC, Morykwas MJ, Marks MW,
-DeFranzo AJ, Molnar JA, David LR. Vacuum-
-assisted closure: state of clinic art. Plast Reconstr
+DeFranzo AJ, Molnar JA, David LR. Vacuum-assisted closure: state of clinic art. Plast Reconstr
 Surg 2006;117:127s–142s
 127. L€ondahl
 M,
@@ -2508,8 +2075,7 @@ randomised controlled clinical trial. J Wound Care
 2021;30:S7–S14
 133. Sun X-K, Li R, Yang X-L, Yuan L. Efﬁcacy and
 safety of topical oxygen therapy for diabetic foot
-ulcers: an updated systematic review and meta-
-analysis. Int Wound J 2022;19:2200–2209
+ulcers: an updated systematic review and meta-analysis. Int Wound J 2022;19:2200–2209
 134. Frykberg
 RG.
 Topical

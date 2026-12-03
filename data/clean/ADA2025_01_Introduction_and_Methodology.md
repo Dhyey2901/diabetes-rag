@@ -8,54 +8,37 @@ requiring continuous medical care with
 comprehensive risk-reduction strategies
 beyond glycemic management. Ongoing
 diabetes self-management education and
-support are critical to empowering peo-
-ple, preventing acute complications, and
-reducing the risk of long-term complica-
-tions. Signiﬁcant evidence exists that sup-
-ports a range of interventions to improve
+support are critical to empowering people, preventing acute complications, and
+reducing the risk of long-term complications. Signiﬁcant evidence exists that supports a range of interventions to improve
 diabetes outcomes.
 The American Diabetes Association
 (ADA) “Standards of Care in Diabetes,”
 referred to here as the Standards of
-Care, serves as a comprehensive re-
-source to clinicians, researchers, policy
-makers, and other stakeholders. It out-
-lines key elements of diabetes care,
+Care, serves as a comprehensive resource to clinicians, researchers, policy
+makers, and other stakeholders. It outlines key elements of diabetes care,
 sets treatment goals, and provides tools
-to assess care quality, all aimed at im-
-proving diabetes care and outcomes
+to assess care quality, all aimed at improving diabetes care and outcomes
 across diverse populations.
-The ADA Professional Practice Com-
-mittee (PPC) updates the Standards of
+The ADA Professional Practice Committee (PPC) updates the Standards of
 Care annually and includes discussion
 of emerging clinical considerations in the
 text, and as evidence evolves, clinical
-guidance is added to the recommenda-
-tions in the Standards of Care. The Stand-
-ards of Care is a “living” document where
+guidance is added to the recommendations in the Standards of Care. The Standards of Care is a “living” document where
 important updates are published online
-should the PPC determine that new evi-
-dence or regulatory changes (e.g., drug
+should the PPC determine that new evidence or regulatory changes (e.g., drug
 or technology approvals, label changes)
-merit immediate inclusion. More informa-
-tion on the “Living Standards” can be
+merit immediate inclusion. More information on the “Living Standards” can be
 found on the ADA professional website
 DiabetesPro at professional.diabetes.org/
 standards-of-care/living-standards-update.
-The Standards of Care supersedes all previ-
-ously published ADA statements—and the
+The Standards of Care supersedes all previously published ADA statements—and the
 recommendations therein—on clinical
-topics within the purview of the Stand-
-ards of Care; while still containing valu-
-able analysis, ADA statements should
+topics within the purview of the Standards of Care; while still containing valuable analysis, ADA statements should
 not be considered the current position
-of the ADA. The Standards of Care re-
-ceives annual review and approval by
-the ADA Board of Directors and is re-
-viewed by the ADA scientiﬁc team and
+of the ADA. The Standards of Care receives annual review and approval by
+the ADA Board of Directors and is reviewed by the ADA scientiﬁc team and
 clinical leadership. The Standards of
-Care also undergoes external peer re-
-view annually.
+Care also undergoes external peer review annually.
 SCOPE OF THE GUIDELINES
 The recommendations in the Standards
 of Care include screening, diagnostic, and
@@ -64,33 +47,26 @@ proved or known based on expert clinical
 practice or believed to favorably affect
 health outcomes of people with diabetes.
 They also cover the prevention, screening,
-diagnosis, and management of diabetes-
-associated complications and comorbid-
-ities. The recommendations encompass
+diagnosis, and management of diabetes-associated complications and comorbidities. The recommendations encompass
 care throughout the life span for youth
 (children aged birth to 11 years and
 adolescents aged 12–17 years), adults
 (aged 18–64 years), and older adults
 (aged $65 years). The recommendations
-cover the management of type 1 diabe-
-tes, type 2 diabetes, gestational diabetes
+cover the management of type 1 diabetes, type 2 diabetes, gestational diabetes
 mellitus, and other types of diabetes
 and/or hyperglycemic conditions.
-The Standards of Care does not pro-
-vide comprehensive treatment plans for
+The Standards of Care does not provide comprehensive treatment plans for
 complications associated with diabetes,
 such as diabetic retinopathy or diabetic
 foot ulcers, but offers guidance on how
-and when to screen for diabetes complica-
-tions, management of complications in the
+and when to screen for diabetes complications, management of complications in the
 primary care and diabetes care settings,
 and referral to specialists as appropriate.
 Similarly, regarding the psychosocial and
 behavioral health factors often associated
 with diabetes and that can affect diabetes
-care, the Standards of Care provides guid-
-ance on how and when to screen, man-
-agement in the primary care and diabetes
+care, the Standards of Care provides guidance on how and when to screen, management in the primary care and diabetes
 care settings, and referral but does not
 provide comprehensive management plans
 for conditions that require specialized care,
@@ -98,20 +74,15 @@ such as mental illness.
 INTENDED AUDIENCE
 The intended audience for the Standards
 of Care includes primary care physicians,
-endocrinologists, nurse practitioners, phy-
-sician associates/assistants, pharmacists,
+endocrinologists, nurse practitioners, physician associates/assistants, pharmacists,
 registered dietitian nutritionists, diabetes
 care and education specialists, and all
 members of the diabetes care team. The
 Standards of Care also provides guidance
-to specialists caring for people with diabe-
-tes and its multitude of complications, such
+to specialists caring for people with diabetes and its multitude of complications, such
 as cardiologists, nephrologists, emergency
-physicians, internists, pediatricians, psychol-
-ogists, neurologists, ophthalmologists, and
-podiatrists. Additionally, these recommen-
-dations help payors, policy makers, re-
-searchers, research funding organizations,
+physicians, internists, pediatricians, psychologists, neurologists, ophthalmologists, and
+podiatrists. Additionally, these recommendations help payors, policy makers, researchers, research funding organizations,
 The “Standards of Care in Diabetes,” formerly called “Standards of Medical Care in Diabetes,” was originally published in 1988. The most recent full
 review and revision was in December 2024.
 *A complete list of members of the American DiabetesAssociationProfessionalPracticeCommitteeisprovidedinthissection.
@@ -128,29 +99,22 @@ S1
 and advocacy groups to align their policies
 and resources and deliver optimal care for
 people living with diabetes.
-The ADA strives to improve and up-
-date the Standards of Care to ensure
+The ADA strives to improve and update the Standards of Care to ensure
 that clinicians, health plans, and policy
 makers can continue to rely on it as the
 most authoritative source for current
-guidelines for diabetes care. The Stand-
-ards of Care recommendations are not
+guidelines for diabetes care. The Standards of Care recommendations are not
 intended to preclude clinical judgment.
 They must be applied in the context of
 excellent clinical care, with adjustments
 for individual preferences, comorbidities,
-and other patient factors. For more de-
-tailed information about the management
-of diabetes, please refer to Medical Man-
-agement of Type 1 Diabetes (1) and Med-
-ical Management of Type 2 Diabetes (2).
+and other patient factors. For more detailed information about the management
+of diabetes, please refer to Medical Management of Type 1 Diabetes (1) and Medical Management of Type 2 Diabetes (2).
 METHODOLOGY AND PROCEDURE
 The Standards of Care includes discussion
-of evidence and clinical practice recom-
-mendations intended to optimize care for
+of evidence and clinical practice recommendations intended to optimize care for
 people with diabetes by assisting health
-care professionals and individuals in mak-
-ing shared decisions about diabetes care.
+care professionals and individuals in making shared decisions about diabetes care.
 The recommendations are informed by
 a systematic review of evidence and an
 assessment of the beneﬁts and risks of
@@ -164,20 +128,14 @@ pharmacists, diabetes care and education
 specialists, registered dietitian nutritionists,
 behavioral health scientists, and others
 who have expertise in a range of areas
-including but not limited to adult and pedi-
-atric endocrinology, epidemiology, public
+including but not limited to adult and pediatric endocrinology, epidemiology, public
 health, behavioral health, cardiovascular
-risk management, microvascular complica-
-tions, nephrology, neurology, ophthalmol-
-ogy, podiatry, clinical pharmacology, pre-
-conception and pregnancy care, weight
+risk management, microvascular complications, nephrology, neurology, ophthalmology, podiatry, clinical pharmacology, preconception and pregnancy care, weight
 management and diabetes prevention, and
-use of technology in diabetes manage-
-ment. Each year, ADA conducts a national
+use of technology in diabetes management. Each year, ADA conducts a national
 call for applications to recruit members of
 the PPC. Appointment to the PPC is based
-on excellence in clinical practice and re-
-search, with attention to appropriate
+on excellence in clinical practice and research, with attention to appropriate
 representation of members based on
 considerations including but not limited
 to demographic, geographic, work setting,
@@ -186,9 +144,7 @@ race and ethnicity, ability level). A PPC chair
 or co-chairs are appointed by the ADA
 (N.A.E. and R.G.M. are co-chairs for the
 2025 Standards of Care) and oversee the
-committee. In addition to the PPC mem-
-bers, several professionals serve as desig-
-nated subject matter experts to support
+committee. In addition to the PPC members, several professionals serve as designated subject matter experts to support
 the PPC in the development of speciﬁc
 content areas of the Standards of Care.
 While designated subject matter experts
@@ -202,11 +158,9 @@ Cardiology (ACC) reviewed and approved
 Section 10, “Cardiovascular Disease and
 Risk Management.” The American Society
 for Bone and Mineral Research reviewed
-and approved the “Bone Health” sub-
-section in Section 4, “Comprehensive
+and approved the “Bone Health” subsection in Section 4, “Comprehensive
 Medical Evaluation and Assessment of
-Comorbidities.” The Obesity Society re-
-viewed and approved Section 8, “Obesity
+Comorbidities.” The Obesity Society reviewed and approved Section 8, “Obesity
 and Weight Management for the Prevention
 and Treatment of Type 2 Diabetes.” New to
 the 2025 Standards of Care, the American
@@ -215,90 +169,59 @@ Section 13, “Older Adults.”
 Each section of the Standards of Care is
 reviewed annually and updated with the
 latest evidence-based recommendations by
-a subcommittee. The subcommittees per-
-form systematic literature reviews and iden-
-tify and summarize the scientiﬁc evidence.
+a subcommittee. The subcommittees perform systematic literature reviews and identify and summarize the scientiﬁc evidence.
 An information specialist with knowledge
-and experience in literature searching (a li-
-brarian) is consulted as necessary. A guide-
-line methodologist (R.R.B. for the 2025
-Standards of Care) with expertise and train-
-ing in evidence-based medicine and guide-
-line development methodology oversees all
+and experience in literature searching (a librarian) is consulted as necessary. A guideline methodologist (R.R.B. for the 2025
+Standards of Care) with expertise and training in evidence-based medicine and guideline development methodology oversees all
 methodologicalaspectsof thedevelopment
-of the Standards of Care and serves as a sta-
-tistical analyst.
+of the Standards of Care and serves as a statistical analyst.
 Disclosure and Duality of Interest
 Management
 All members of the expert panel (the
-PPC members and subject matter ex-
-perts) and ADA scientiﬁc team are re-
-quired to comply with the ADA policy on
-duality of interest, which requires disclo-
-sure of any ﬁnancial, intellectual, or other
-interests that might be construed as con-
-stituting an actual, potential, or apparent
+PPC members and subject matter experts) and ADA scientiﬁc team are required to comply with the ADA policy on
+duality of interest, which requires disclosure of any ﬁnancial, intellectual, or other
+interests that might be construed as constituting an actual, potential, or apparent
 conﬂict, regardless of relevancy to the
-guideline topic. For transparency, ADA re-
-quires full disclosure of all relationships.
-Full disclosure statements from all com-
-mittee members are solicited and re-
-viewed during the appointment process.
-Disclosures are then updated through-
-out the guideline development process
+guideline topic. For transparency, ADA requires full disclosure of all relationships.
+Full disclosure statements from all committee members are solicited and reviewed during the appointment process.
+Disclosures are then updated throughout the guideline development process
 (speciﬁcally before the start of every
 meeting), and disclosure statements are
 submitted by every Standards of Care
-contributor upon submission of the up-
-dated Standards of Care section. Mem-
-bers are required to disclose conﬂicts
+contributor upon submission of the updated Standards of Care section. Members are required to disclose conﬂicts
 for a time frame that includes 1 year
-prior to initiation of the committee ap-
-pointment process until publication of
+prior to initiation of the committee appointment process until publication of
 that year’s Standards of Care. Potential
 dualities of interest are evaluated by a
-designated review panel and, if neces-
-sary, the Legal Affairs Division of the
+designated review panel and, if necessary, the Legal Affairs Division of the
 ADA. The duality of interest assessment
 is based on the relative weight of the ﬁ-
 nancial relationship (i.e., the monetary
-amount) and the relevance of the rela-
-tionship (i.e., the degree to which an in-
-dependent observer might reasonably
+amount) and the relevance of the relationship (i.e., the degree to which an independent observer might reasonably
 interpret an association as related to the
-topic or recommendation of consider-
-ation). In addition, the ADA adheres to
-section 7 of the Council of Medical Spe-
-cialty Societies “Code for Interactions with
-Companies” (3). The duality of interest re-
-view panel also ensures the majority of
+topic or recommendation of consideration). In addition, the ADA adheres to
+section 7 of the Council of Medical Specialty Societies “Code for Interactions with
+Companies” (3). The duality of interest review panel also ensures the majority of
 the PPC and the PPC chair or co-chairs
 are without potential conﬂict relevant to
 the subject area. Furthermore, the PPC
 chair or co-chairs are required to remain
-unconﬂicted for 1 year after the publica-
-tion of the Standards of Care. Members
-of the committee who disclose a poten-
-tial duality of interest pertinent to any
-speciﬁc recommendation are prohib-
-ited from participating in discussions
+unconﬂicted for 1 year after the publication of the Standards of Care. Members
+of the committee who disclose a potential duality of interest pertinent to any
+speciﬁc recommendation are prohibited from participating in discussions
 related to those recommendations and
 their votes are excluded. No expert panel
-members were employees of any phar-
-maceutical or medical device company
+members were employees of any pharmaceutical or medical device company
 during the development of the 2025
 Standards of Care. Members of the PPC,
-their employers, and their disclosed po-
-tential dualities of interest are listed in
+their employers, and their disclosed potential dualities of interest are listed in
 the section “Disclosures: Standards of
 Care in Diabetes—2025.”
 Funding Source
 The Standards of Care guideline is funded
 by ADA general revenue. No other entity,
-including industry, provides ﬁnancial sup-
-port for the guideline. Committee members
-received no remuneration for their partici-
-pation in development of this guideline.
+including industry, provides ﬁnancial support for the guideline. Committee members
+received no remuneration for their participation in development of this guideline.
 S2
 Introduction and Methodology
 Diabetes Care Volume 48, Supplement 1, January 2025
@@ -306,75 +229,53 @@ Diabetes Care Volume 48, Supplement 1, January 2025
 
 Evidence Review
 The Standards of Care subcommittee for
-each section creates an initial list of rele-
-vant clinical questions that is reviewed and
-discussed by the expert panel. In consulta-
-tion with a systematic review expert and li-
-brarian, each subcommittee devises and
+each section creates an initial list of relevant clinical questions that is reviewed and
+discussed by the expert panel. In consultation with a systematic review expert and librarian, each subcommittee devises and
 executes systematic literature searches.
 For the 2025 Standards of Care, PubMed,
 Medline, and EMBASE were searched for
 the time periods of 1 June 2023 to 19 July
-2024. Searches are limited to studies pub-
-lished in English. Subcommittee members
+2024. Searches are limited to studies published in English. Subcommittee members
 also manually search journals, reference
-lists of conference proceedings, and reg-
-ulatory agency websites. All potentially
+lists of conference proceedings, and regulatory agency websites. All potentially
 relevant citations are then subjected to a
 full-text review. In consultation with the
-methodologist, the subcommittees pre-
-pare the evidence summaries and grad-
-ing for each section of the Standards of
-Care. All PPC members discuss and re-
-view the evidence summaries and make
-revisions as appropriate. The ﬁnal evi-
-dence summaries are then deliberated
-on by the PPC, and the recommenda-
-tions that will appear in the Standards of
+methodologist, the subcommittees prepare the evidence summaries and grading for each section of the Standards of
+Care. All PPC members discuss and review the evidence summaries and make
+revisions as appropriate. The ﬁnal evidence summaries are then deliberated
+on by the PPC, and the recommendations that will appear in the Standards of
 Care are drafted.
 Grading of Evidence and
 Recommendation Development
 A grading system (Table 1) developed by
-the ADA and modeled after existing meth-
-ods is used to clarify and codify the
-evidence that forms the basis for the rec-
-ommendations in the Standards of Care.
+the ADA and modeled after existing methods is used to clarify and codify the
+evidence that forms the basis for the recommendations in the Standards of Care.
 All recommendations in the Standards of
-Care are critical to comprehensive care re-
-gardless of rating. ADA recommendations
-are assigned ratings of A, B, or C, depend-
-ing on the quality of the evidence in
-support of the recommendation. Ex-
-pert opinion E is a separate category for
+Care are critical to comprehensive care regardless of rating. ADA recommendations
+are assigned ratings of A, B, or C, depending on the quality of the evidence in
+support of the recommendation. Expert opinion E is a separate category for
 recommendations in which there is no
 evidence from clinical trials, clinical trials
 may be impractical, or there is conﬂicting
 evidence. Recommendations assigned an E
-level of evidence are informed by key opin-
-ion leaders in diabetes (members of the
+level of evidence are informed by key opinion leaders in diabetes (members of the
 PPC and external subject matter experts)
 and cover important elements of clinical
-care. All Standards of Care recommenda-
-tions receive a rating for the strength of
+care. All Standards of Care recommendations receive a rating for the strength of
 the evidence and not for the strength of
 the recommendation. Recommendations
 with A-level evidence are based on large,
 well-designed randomized controlled trials
 or well-done meta-analyses of randomized
-controlled trials. Generally, these recom-
-mendations have the best chance of im-
-proving outcomes when applied to the
-population for which they are appropri-
-ate. Recommendations with lower levels
+controlled trials. Generally, these recommendations have the best chance of improving outcomes when applied to the
+population for which they are appropriate. Recommendations with lower levels
 of evidence may be equally important
 but are not as well supported.
 Of course, published evidence is only
 one component of clinical decision-making.
 Clinicians care for people, not populations;
 guidelines must always be interpreted with
-the individual person in mind. Individual cir-
-cumstances, such as comorbid and coexist-
-ing diseases, age, education, disability, and,
+the individual person in mind. Individual circumstances, such as comorbid and coexisting diseases, age, education, disability, and,
 above all, the values and preferences of the
 person with diabetes, must be considered
 and may lead to different treatment goals
@@ -386,32 +287,23 @@ although there is excellent evidence from
 clinical trials supporting the importance of
 achieving multiple risk factor control, the
 optimal way to achieve this result is less
-clear. It is difﬁcult to assess each compo-
-nent of such a complex intervention.
+clear. It is difﬁcult to assess each component of such a complex intervention.
 Evidence to Recommendations
 All accumulated evidence was reviewed
 and discussed by all PPC members and
 external subject matter experts during
-multiple virtual meetings and a 2-day in-
-person meeting in Arlington, Virginia, in
-July 2024. Standards of Care recommen-
-dations were updated based on the
-newly acquired evidence, and each rec-
-ommendation was voted on by the PPC,
+multiple virtual meetings and a 2-day in-person meeting in Arlington, Virginia, in
+July 2024. Standards of Care recommendations were updated based on the
+newly acquired evidence, and each recommendation was voted on by the PPC,
 with 80% consensus required for any
 recommendation to be approved.
 Revision Process
 Public comment is particularly important in
-the development of clinical practice recom-
-mendations; it promotes transparency and
+the development of clinical practice recommendations; it promotes transparency and
 provides key stakeholders, including people
-with diabetes and their caregivers, the op-
-portunity to identify and address gaps in
-care.The ADA holds ayear-long public com-
-ment period requesting feedback on the
-Standards of Care. The PPC reviews com-
-piled feedback from the public in prepara-
-tion for the annual update but considers
+with diabetes and their caregivers, the opportunity to identify and address gaps in
+care.The ADA holds ayear-long public comment period requesting feedback on the
+Standards of Care. The PPC reviews compiled feedback from the public in preparation for the annual update but considers
 more pressing updates throughout the
 year, which may be published as “living”
 Standards updates. Feedback from the
@@ -424,8 +316,7 @@ professional.diabetes.org/SOC.
 Feedback for the Standards of Care is
 also obtained from external peer reviewers.
 The Standards of Care is reviewed by ADA
-clinical leadership and scientiﬁc and medi-
-cal team and is approved by the ADA Board
+clinical leadership and scientiﬁc and medical team and is approved by the ADA Board
 of Directors, which includes health care
 Table 1—ADA evidence-grading system for “Standards of Care in Diabetes”
 Level of
@@ -462,8 +353,7 @@ Introduction and Methodology
 S3
 ©AmericanDiabetesAssociation
 
-professionals, scientists, and other stake-
-holders.The ACC performs an independent
+professionals, scientists, and other stakeholders.The ACC performs an independent
 external peer review, and the ACC provides
 endorsement of Section 10, “Cardiovascular
 Disease and Risk Management.” In addition,
@@ -471,16 +361,11 @@ theAmericanSociety for Bone and Mineral
 Research provides endorsement for the
 “Bone Health” subsection of Section 4,
 “Comprehensive Medical Evaluation and
-Assessment of Comorbidities,” The Obe-
-sity Society provides endorsement for Sec-
-tion 8, “Obesity and Weight Management
+Assessment of Comorbidities,” The Obesity Society provides endorsement for Section 8, “Obesity and Weight Management
 for the Prevention and Treatment of Type 2
-Diabetes,” and the American Geriatrics So-
-ciety provides endorsement for Section 13,
-“Older Adults.” Feedback received from ev-
-ery stakeholder is adequately addressed by
-the committee, and the ﬁnal version is ap-
-proved by all parties prior to publication.
+Diabetes,” and the American Geriatrics Society provides endorsement for Section 13,
+“Older Adults.” Feedback received from every stakeholder is adequately addressed by
+the committee, and the ﬁnal version is approved by all parties prior to publication.
 The ADA adheres to the Council of Medical
 Specialty Societies revised “CMSS Principles
 for the Development of Specialty Society
@@ -492,26 +377,18 @@ developing and disseminating diabetes
 care clinical practice recommendations
 and related documents for more than
 35 years. The ADA Standards of Care is
-an essential resource for health care pro-
-fessionals caring for people with diabe-
-tes. ADA Statements, Consensus Reports,
-and Scientiﬁc Reviews support the rec-
-ommendations included in the Standards
+an essential resource for health care professionals caring for people with diabetes. ADA Statements, Consensus Reports,
+and Scientiﬁc Reviews support the recommendations included in the Standards
 of Care.
 Standards of Care
 The annual Standards of Care supplement
 to Diabetes Care contains the ofﬁcial ADA
-position, is authored by the ADA, and pro-
-vides all of the ADA’s current clinical prac-
-tice recommendations.
+position, is authored by the ADA, and provides all of the ADA’s current clinical practice recommendations.
 ADA Statement
 An ADA statement is an ofﬁcial ADA
 point of view or position that does not
-contain clinical practice recommenda-
-tions and may be issued on advocacy,
-policy, economic, or medical issues re-
-lated to diabetes. ADA statements un-
-dergo a formal review process, including
+contain clinical practice recommendations and may be issued on advocacy,
+policy, economic, or medical issues related to diabetes. ADA statements undergo a formal review process, including
 external peer review and review by the
 appropriate ADA national committee,
 ADA clinical leadership, ADA scientiﬁc
@@ -522,29 +399,21 @@ An ADA consensus report is a document
 on a particular topic that is authored by a
 technical expert panel under the auspices
 of ADA. The document does not reﬂect
-the ofﬁcial ADA position but rather repre-
-sents the panel’s collective analysis, eval-
-uation, and expert opinion. The primary
-objective of a consensus report is to pro-
-vide clarity and insight on a medical or
+the ofﬁcial ADA position but rather represents the panel’s collective analysis, evaluation, and expert opinion. The primary
+objective of a consensus report is to provide clarity and insight on a medical or
 scientiﬁc matter related to diabetes for
 which the evidence is contradictory,
 emerging, or incomplete. The report also
 aims to highlight evidence gaps and to
 propose avenues for future research.
-Consensus reports undergo a formal re-
-view process, including external peer re-
-view and review by the ADA PPC and
+Consensus reports undergo a formal review process, including external peer review and review by the ADA PPC and
 ADA scientiﬁc team, for publication.
 Scientific Review
 A scientiﬁc review is a balanced review
-and analysis of the literature on a scien-
-tiﬁc or medical topic related to diabetes.
+and analysis of the literature on a scientiﬁc or medical topic related to diabetes.
 A scientiﬁc review is not an ADA position
-and does not contain clinical practice rec-
-ommendations but is produced under
-the auspices of the ADA by invited ex-
-perts. The scientiﬁc review may provide a
+and does not contain clinical practice recommendations but is produced under
+the auspices of the ADA by invited experts. The scientiﬁc review may provide a
 scientiﬁc rationale for clinical practice
 recommendations in the Standards of
 Care. The category may also include task
@@ -697,8 +566,7 @@ clinical guidelines. Accessed 2 August 2024.
 Available
 from
 https://cmss.org/wp-content/
-uploads/2017/11/Revised-CMSS-Principles-for-
-Clinical-Practice-Guideline-Development.pdf
+uploads/2017/11/Revised-CMSS-Principles-forClinical-Practice-Guideline-Development.pdf
 diabetesjournals.org/care
 Introduction and Methodology
 S5

@@ -11,16 +11,12 @@ interprofessional expert committee, are responsible for updating the Standards o
 Care annually, or more frequently as warranted. For a detailed description of ADA
 standards, statements, and reports, as well as the evidence-grading system for ADA’s
 clinical practice recommendations and a full list of Professional Practice Committee
-members, please refer to Introduction and Methodology. Readers who wish to com-
-ment on the Standards of Care are invited to do so at professional.diabetes.org/SOC.
-Diabetes technology is the term used to describe the hardware, devices, and soft-
-ware that people with diabetes use to assist with self-management, ranging from
-lifestyle modiﬁcations to glucose monitoring and therapy adjustments. Historically, di-
-abetes technology has been divided into two main categories: insulin administered
+members, please refer to Introduction and Methodology. Readers who wish to comment on the Standards of Care are invited to do so at professional.diabetes.org/SOC.
+Diabetes technology is the term used to describe the hardware, devices, and software that people with diabetes use to assist with self-management, ranging from
+lifestyle modiﬁcations to glucose monitoring and therapy adjustments. Historically, diabetes technology has been divided into two main categories: insulin administered
 by syringe, pen, patch devices, or pump (also called continuous subcutaneous insulin
 infusion) and glucose as assessed by blood glucose monitoring (BGM) or continuous
-glucose monitoring (CGM). Diabetes technology now includes automated insulin de-
-livery (AID) systems that use CGM-informed algorithms to modulate insulin delivery.
+glucose monitoring (CGM). Diabetes technology now includes automated insulin delivery (AID) systems that use CGM-informed algorithms to modulate insulin delivery.
 It also encompasses connected insulin pens and diabetes self-management support
 software that serve as medical devices. Diabetes technology, coupled with education,
 follow-up, pharmacotherapy if needed, and support, can improve the lives and
@@ -35,13 +31,11 @@ people with type 1 diabetes early in the disease, even at time of diagnosis. A
 7.3 The type(s) and selection of devices should be individualized based on a
 person’s speciﬁc needs, circumstances, preferences, and skill level. In the setting
 of an individual whose diabetes is partially or wholly managed by someone else
-(e.g., a young child or a person with cognitive impairment or dexterity, psychoso-
-cial issues, and/or physical limitations), the caregiver’s skills and preferences are
+(e.g., a young child or a person with cognitive impairment or dexterity, psychosocial issues, and/or physical limitations), the caregiver’s skills and preferences are
 integral to the decision-making process. E
 7.4 When prescribing a device, ensure that people with diabetes and caregivers
 receive initial and ongoing education and training, either in person or remotely,
-and ongoing evaluation of technique, results, and the ability to utilize data, includ-
-ing uploading or sharing data (if applicable), to monitor and adjust therapy. C
+and ongoing evaluation of technique, results, and the ability to utilize data, including uploading or sharing data (if applicable), to monitor and adjust therapy. C
 *A complete list of members of the American
 Diabetes Association Professional PracticeCommittee
 can be found at https://doi.org/10.2337/dc25-SINT.
@@ -62,124 +56,91 @@ S146
 Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
-7.5 Health care professionals work-
-ing with diabetestechnology should en-
-sure that competencies are established
+7.5 Health care professionals working with diabetestechnology should ensure that competencies are established
 within the health care team based on
 their speciﬁc roles and within speciﬁc
 settings. E
 7.6 People with diabetes who have
-been using CGM, continuous subcu-
-taneous insulin infusion (CSII), and/or
-automated insulin delivery (AID) for di-
-abetes management should have con-
-tinued access across third-party payors,
+been using CGM, continuous subcutaneous insulin infusion (CSII), and/or
+automated insulin delivery (AID) for diabetes management should have continued access across third-party payors,
 regardless of age or A1C levels. E
 7.7 Students should be supported at
-school in the use of diabetes technol-
-ogy, such as CGM systems, CSII, con-
-nected insulin pens, and AID systems,
+school in the use of diabetes technology, such as CGM systems, CSII, connected insulin pens, and AID systems,
 as recommended or prescribed by their
 health care team. E
-7.8 Recommend early initiation, includ-
-ing at diagnosis, of CGM, CSII, and AID
+7.8 Recommend early initiation, including at diagnosis, of CGM, CSII, and AID
 depending on a person’s or caregiver’s
 needs and preferences. C
 7.9 Standardized reports for all CGM,
 CSII, AID, and connected insulin devices
-with a minimum of a single-page re-
-port, such as the ambulatory glucose
+with a minimum of a single-page report, such as the ambulatory glucose
 proﬁle and weekly summary, should be
 available and utilized. Options for daily
 and weekly reports and raw data
 should be available. E
 Technology is rapidly changing, but there
-is no one-size-ﬁts-all approach to technol-
-ogy use in people with diabetes. Insurance
+is no one-size-ﬁts-all approach to technology use in people with diabetes. Insurance
 coverage can lag behind device availability,
 people’s interest in devices and willingness
 foradoption canvary,and health care teams
 may have challenges in keeping up with
 newly released technology. An American
 Diabetes Association resource, which can
-be accessed at diabetes.org/living-with-
-diabetes/treatment-care/diabetes-technology-
-guide, can help health care professionals
+be accessed at diabetes.org/living-with-diabetes/treatment-care/diabetes-technologyguide, can help health care professionals
 and people with diabetes make decisions
 on the initial choice of device(s). Other
-sources, including health care professio-
-nals and device manufacturers, can help
+sources, including health care professionals and device manufacturers, can help
 people troubleshoot when difﬁculties arise
 (1–10).
 Education and Training
-In general, no device used in diabetes man-
-agement works optimally without educa-
-tion, training, and ongoing support. There
-are multiple resources, including online tu-
-torials and training videos as well as written
+In general, no device used in diabetes management works optimally without education, training, and ongoing support. There
+are multiple resources, including online tutorials and training videos as well as written
 material, on the use of devices. People with
-diabetes vary in comfort level with technol-
-ogy, and some prefer in-person training
+diabetes vary in comfort level with technology, and some prefer in-person training
 and support. Those with more education
 regarding device use have better outcomes
-(1,2); therefore, the need for additional ed-
-ucation should be periodically assessed,
+(1,2); therefore, the need for additional education should be periodically assessed,
 particularly if outcomes are not being met.
-Better outcomes cannot be achieved, how-
-ever, without the training and education of
+Better outcomes cannot be achieved, however, without the training and education of
 health care professionals. The assessment
 of competencies in diabetes technology is
 crucial for prescribers, certiﬁed diabetes and
 education specialists, pharmacists, nurses,
 and anyone involved in the care of people
-with diabetes. These competencies are de-
-scribed as basic, fundamental, intermediate,
+with diabetes. These competencies are described as basic, fundamental, intermediate,
 and advanced and are speciﬁc to the role of
-each health care team member (11). In ad-
-dition, the health care team’s knowledge
+each health care team member (11). In addition, the health care team’s knowledge
 and competency are even more relevant
 when people with diabetes are started on
 advanced diabetes technologies, such as
-AID systems. In such situations, training is vi-
-tal and should include a discussion about re-
-alistic expectations for the ability of the
+AID systems. In such situations, training is vital and should include a discussion about realistic expectations for the ability of the
 initiated system to achieve glucose goals,
 the system’s features and limitations, and
-thebestwaytousethenewsystemtomaxi-
-mize the beneﬁts itcan offer (12).
+thebestwaytousethenewsystemtomaximize the beneﬁts itcan offer (12).
 Use in Schools
-Instructions for device use should be out-
-lined in the student’s diabetes medical
+Instructions for device use should be outlined in the student’s diabetes medical
 management plan (DMMP). A backup plan
-should be included in the DMMP for poten-
-tial device failure (e.g., BGM, CGM, and/or
+should be included in the DMMP for potential device failure (e.g., BGM, CGM, and/or
 insulin delivery devices). School nurses and
 designees should complete training to stay
-up to date on diabetes technologies pre-
-scribed for use in the school setting. Up-
-dated resources to support diabetes care at
+up to date on diabetes technologies prescribed for use in the school setting. Updated resources to support diabetes care at
 school, including training materials and a
 DMMP template, can be found online at
 diabetes.org/safe-at-school-state-laws.
 Initiation of Device Use
 The use of CGM and BGM devices should
-be considered from the outset of the diag-
-nosis of diabetes that requires insulin man-
-agement (3,4). CGM use allows for close
+be considered from the outset of the diagnosis of diabetes that requires insulin management (3,4). CGM use allows for close
 tracking of glucose levels with adjustments
 of insulin dosing and lifestyle modiﬁcations
 and removes the burden of frequent BGM.
-In addition, early CGM initiation after diag-
-nosis of type 1 diabetes in youth has been
-shown to decrease A1C levels and is asso-
-ciated with high parental satisfaction and
+In addition, early CGM initiation after diagnosis of type 1 diabetes in youth has been
+shown to decrease A1C levels and is associated with high parental satisfaction and
 reliance on this technology for diabetes
 management (5,6).Training on alarm/alert
 settings when initiating CGM is crucial to
 avoid alarm overload. Early initiation of
 AID systems or insulin pumps should be
-considered, especially in youth. In an open-
-label,multicenter,randomized,parallelclinical
+considered, especially in youth. In an open-label,multicenter,randomized,parallelclinical
 trial enrolling youth with newly diagnosed
 type 1 diabetes, initiation of an AID system
 within 21 days from diagnosis showed 10%
@@ -189,17 +150,13 @@ months versus usual care (13). In addition,
 use ofdiabetestechnologyoverallimproves
 A1C and increases the number of people
 achieving an A1C <7% (14). Interruption of
-access to CGM is associated with a worsen-
-ing of outcomes (7,15); therefore, it is im-
-portant for individuals on CGM to have
+access to CGM is associated with a worsening of outcomes (7,15); therefore, it is important for individuals on CGM to have
 consistentaccessto devices.
 BLOOD GLUCOSE MONITORING
 Recommendations
 7.10 People with diabetes should
-be providedwithbloodglucosemonitor-
-ing (BGM) devices as indicated by their
-circumstances, preferences, and treat-
-ment. People using CGM devices must
+be providedwithbloodglucosemonitoring (BGM) devices as indicated by their
+circumstances, preferences, and treatment. People using CGM devices must
 also have accesstoBGM atall times. A
 7.11 People who are taking insulin
 and using BGM should be encouraged
@@ -208,30 +165,21 @@ when appropriate based on their insulin
 therapy. This may include checking
 when fasting, prior to meals and snacks,
 after meals, at bedtime, in the middle of
-the night, prior to, during, and after ex-
-ercise, when hypoglycemia is suspected,
+the night, prior to, during, and after exercise, when hypoglycemia is suspected,
 after treating low blood glucose levels
-until they are normoglycemic, when hy-
-perglycemia is suspected, and prior to
+until they are normoglycemic, when hyperglycemia is suspected, and prior to
 and while performing critical tasks such
 as driving. B
 7.12 Health care professionals should
 be aware of the differences in accuracy
-among blood glucose meters. Only me-
-ters approved by the U.S. Food and Drug
+among blood glucose meters. Only meters approved by the U.S. Food and Drug
 Administration (FDA) (or comparable
-regulatory agencies forothergeograph-
-ical locations) with proven accuracy
+regulatory agencies forothergeographical locations) with proven accuracy
 should be used, with unexpired test
-strips purchased from a pharmacy or li-
-censed distributorand properly stored. E
+strips purchased from a pharmacy or licensed distributorand properly stored. E
 7.13 Although BGM in people on
-noninsulin therapies has not consis-
-tently shown clinically signiﬁcant reduc-
-tions in A1C levels, it may be helpful
-when modifying meal plans, physical ac-
-tivity plans, and/or medications (par-
-ticularly medications that can cause
+noninsulin therapies has not consistently shown clinically signiﬁcant reductions in A1C levels, it may be helpful
+when modifying meal plans, physical activity plans, and/or medications (particularly medications that can cause
 hypoglycemia) in conjunction with a
 treatment adjustment program. E
 7.14 Consider potential interference of
@@ -241,45 +189,34 @@ Diabetes Technology
 S147
 ©AmericanDiabetesAssociation
 
-levels measured by blood glucose me-
-ters. B
+levels measured by blood glucose meters. B
 Major clinical trials of insulin-treated people
 with diabetes have included BGM as part of
-multifactorial interventions to demon-
-strate the beneﬁt of intensive glycemic
+multifactorial interventions to demonstrate the beneﬁt of intensive glycemic
 management on diabetes complications
 (16). BGM is thus an integral component
 of effective therapy for individuals using
 insulin. In recent years, CGM has emerged
 as a method for the assessment of glucose
-levels (discussed below). Glucose monitor-
-ing allows people with diabetes to evalu-
-ate their individual responses to therapy
-and assess whether glycemic goals are be-
-ing safely achieved. Integrating results into
+levels (discussed below). Glucose monitoring allows people with diabetes to evaluate their individual responses to therapy
+and assess whether glycemic goals are being safely achieved. Integrating results into
 diabetes management can be a useful tool
 for guiding medical nutrition therapy and
 physical activity, preventing hypoglycemia,
-or adjusting medications (particularly pran-
-dialinsulin dosesorcorrection bolusdoses).
+or adjusting medications (particularly prandialinsulin dosesorcorrection bolusdoses).
 The speciﬁc needs and goals of the person
-with diabetes should dictate BGM fre-
-quency and timing or the consideration of
+with diabetes should dictate BGM frequency and timing or the consideration of
 CGM use. As recommended by the device
 manufacturers and the U.S. Food and Drug
-Administration (FDA), people with diabe-
-tes using CGM must have access to BGM
+Administration (FDA), people with diabetes using CGM must have access to BGM
 for multiple reasons, including whenever
-there is suspicion that the CGM is inaccu-
-rate, while waiting for warm-up, when
+there is suspicion that the CGM is inaccurate, while waiting for warm-up, when
 there is a disruption in CGM transmission,
 for calibration (if needed) or if a warning
 message appears, when CGM supplies
 are delayed, and in any clinical setting
 where glucose levels are changing rapidly
-(>2 mg/dL/min), which could cause a dis-
-crepancy between CGM and blood glu-
-cose values.
+(>2 mg/dL/min), which could cause a discrepancy between CGM and blood glucose values.
 Meter Standards
 Glucose meters meeting FDA guidance
 for meter accuracy provide the most
@@ -287,24 +224,19 @@ reliable data for diabetes management.
 There are several current standards for
 the accuracy of blood glucose meters,
 but the two most used are those of the
-International Organization for Standardi-
-zation (ISO) (ISO 15197:2013) and the
+International Organization for Standardization (ISO) (ISO 15197:2013) and the
 FDA. The current ISO and FDA standards
 are compared in Table 7.1. In Europe,
 currently marketed meters must meet
-current ISO standards. In the U.S., cur-
-rently marketed meters must meet the
-standard under which they were ap-
-proved, which may not be the current
+current ISO standards. In the U.S., currently marketed meters must meet the
+standard under which they were approved, which may not be the current
 standard. Moreover, the monitoring of
 current accuracy postmarketing is left to the
 manufacturer and not routinely checked by
 an independent source.
-People with diabetes assume their glu-
-cose meter is accurate because it is FDA
+People with diabetes assume their glucose meter is accurate because it is FDA
 cleared, but that may not be the case.
-There is substantial variation in the accu-
-racy of widely used BGM systems (17,18).
+There is substantial variation in the accuracy of widely used BGM systems (17,18).
 The Diabetes Technology Society Blood
 Glucose Monitoring System Surveillance
 Program provides information on the
@@ -316,18 +248,12 @@ subsequent analysis with updated glucose
 meters, 14 of 18 glucose meters met the
 minimumaccuracyrequirements(20).There
 are single-meter studies in which beneﬁts
-have been found with individual meter sys-
-tems, but few studies have compared me-
-ters head-to-head. Certain meter system
-characteristics, such asthe use of lancing de-
-vices that are less painful (21) and the ability
+have been found with individual meter systems, but few studies have compared meters head-to-head. Certain meter system
+characteristics, such asthe use of lancing devices that are less painful (21) and the ability
 to reapply blood to a strip with an insufﬁ-
-cient initial sample, or meters with inte-
-grated speech that can read aloud glucose
+cient initial sample, or meters with integrated speech that can read aloud glucose
 levels for visually impaired individuals (22),
-may also be beneﬁcial to people with dia-
-betes (23) and may make BGM less burden-
-some to perform.
+may also be beneﬁcial to people with dia-betes (23) and may make BGM less burdensome to perform.
 Counterfeit Strips
 People with diabetes should be advised
 against purchasing or reselling preowned
@@ -352,23 +278,18 @@ or low (25). Some meters now provide
 advice to the user in real time when
 monitoring glucose levels (26), whereas
 others can be used as a part of integrated
-health platforms (27). People with diabe-
-tes should be taught how to use BGM
-data to adjust food intake, physical activ-
-ity, or pharmacologic therapy to achieve
+health platforms (27). People with diabetes should be taught how to use BGM
+data to adjust food intake, physical activity, or pharmacologic therapy to achieve
 speciﬁc goals. The ongoing need for and
 frequency of BGM should be reevaluated
-at each routine visit to ensure its effec-
-tive use (24,28).
+at each routine visit to ensure its effective use (24,28).
 People With Diabetes on Intensive Insulin
 Therapies
 BGM is especially important for people with
 diabetes treated with insulin to monitor for
-and prevent hypoglycemia and hyperglyce-
-mia. Most individuals on intensive insulin
+and prevent hypoglycemia and hyperglycemia. Most individuals on intensive insulin
 therapies (multiple daily injections [MDI] or
-insulin pump therapy) should be encour-
-aged to assess glucose levels using BGM
+insulin pump therapy) should be encouraged to assess glucose levels using BGM
 (and/or CGM) prior to meals and snacks, at
 bedtime, occasionally postprandially, prior
 Table 7.1—Comparison of ISO 15197:2013 and FDA blood glucose meter accuracy standards
@@ -389,26 +310,22 @@ Home use
 BG, blood glucose; FDA, U.S. Food and Drug Administration; ISO, International Organization for Standardization. To convert mg/dL to mmol/L,
 see endmemo.com/medical/unitconvert/Glucose.php. *Data shown in the FDA column are from the FDA (298). Data shown in the ISO column
 are from the FDA (299). †The range of blood glucose values for which the meter has been proven accurate and will provide readings (other
-than low, high, or error). ‡Values outside of the “clinically acceptable” A and B regions are considered “outlier” readings and may be danger-
-ous to use for therapeutic decisions (300).
+than low, high, or error). ‡Values outside of the “clinically acceptable” A and B regions are considered “outlier” readings and may be dangerous to use for therapeutic decisions (300).
 S148
 Diabetes Technology
 Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
 to, during, and after physical activity, when
-they suspect hypoglycemia or hyperglyce-
-mia, after treating hypoglycemia until they
+they suspect hypoglycemia or hyperglycemia, after treating hypoglycemia until they
 are normoglycemic, and prior to and while
 performing critical tasks such as driving. For
 many individuals using BGM, this requires
 checking up to 6–10 times daily, although
 individual needs may vary. A database study
 of almost 27,000 children and adolescents
-with type 1 diabetes showed that, after ad-
-justing for multiple confounders, increased
-daily frequency of BGM was signiﬁcantly as-
-sociated with lower A1C levels (0.2% per
+with type 1 diabetes showed that, after adjusting for multiple confounders, increased
+daily frequency of BGM was signiﬁcantly associated with lower A1C levels (0.2% per
 additional check per day) and with fewer
 acute complications (29).
 People With Diabetes Using Basal Insulin
@@ -419,94 +336,70 @@ monitoring is needed for insulin-treated
 people with diabetes who do not use
 intensive insulin therapy, such as those
 with type 2 diabetes taking basal insulin
-with or without oral agents and/or non-
-insulin injectables. However, for those tak-
-ing basal insulin, assessing fasting glucose
+with or without oral agents and/or non-insulin injectables. However, for those taking basal insulin, assessing fasting glucose
 with BGM to inform dose adjustments to
 achieve blood glucose goals results in
 lower A1C levels (30).
-In people with type 2 diabetes not tak-
-ing insulin, routine glucose monitoring
-may be of limited additional clinical ben-
-eﬁt. By itself, even when combined with
+In people with type 2 diabetes not taking insulin, routine glucose monitoring
+may be of limited additional clinical beneﬁt. By itself, even when combined with
 education, this practice has shown limited
 improvement in outcomes (31). However,
 for some individuals, glucose monitoring
-can provide insight into the impact of nu-
-trition, physical activity, and medication
+can provide insight into the impact of nutrition, physical activity, and medication
 management on glucose levels. Glucose
 monitoring may also be useful in assessing
-hypoglycemia, glucose levels during inter-
-current illness, or discrepancies between
+hypoglycemia, glucose levels during intercurrent illness, or discrepancies between
 measured A1C and glucose levels when
 there is concern an A1C result may not be
 reliable in speciﬁc individuals (for more
 details, see Section 2, “Diagnosis and
-Classiﬁcation of Diabetes”). It may be use-
-ful when coupled with a treatment adjust-
-ment program. In a year-long study of
-insulin-naive people with diabetes with sub-
-optimal initial glycemic outcomes, a group
+Classiﬁcation of Diabetes”). It may be useful when coupled with a treatment adjustment program. In a year-long study of
+insulin-naive people with diabetes with suboptimal initial glycemic outcomes, a group
 trained in structured BGM (a paper tool was
-used at least quarterly to collect and inter-
-pret seven-point BGM proﬁles taken on
+used at least quarterly to collect and interpret seven-point BGM proﬁles taken on
 three consecutive days) reduced their A1C
 levels by 0.3% more than the control group
 (32). A trial of once-daily BGM that included
-enhanced feedback from people with diabe-
-tes through messaging found no clinically or
+enhanced feedback from people with diabetes through messaging found no clinically or
 statistically signiﬁcant change in A1C levels
-at 1 year (31). Meta-analyses have sug-
-gested that BGM can reduce A1C levels by
-0.25–0.3% at 6 months (33–35), but the ef-
-fect was attenuated at 12 months in one
+at 1 year (31). Meta-analyses have suggested that BGM can reduce A1C levels by
+0.25–0.3% at 6 months (33–35), but the effect was attenuated at 12 months in one
 analysis (33). Reductions in A1C levels were
 greater (0.3%) in trials where structured
 BGM data were used to adjust medications,
 but A1C levels were not changed signiﬁ-
 cantly without such structured diabetes
-therapy adjustment (35). A key consider-
-ation is that performing BGM alone does
+therapy adjustment (35). A key consideration is that performing BGM alone does
 not lower blood glucose levels.To be useful,
-the information must be integrated into clin-
-ical and self-management treatment plans.
+the information must be integrated into clinical and self-management treatment plans.
 Glucose Meter Inaccuracy
-Although many meters function well un-
-der various circumstances, health care
+Although many meters function well under various circumstances, health care
 professionals and people with diabetes
-must be aware of factors that impair me-
-ter accuracy. A meter reading that seems
+must be aware of factors that impair meter accuracy. A meter reading that seems
 discordant with the clinical picture needs
 to be retested or tested in a laboratory.
 Health care professionals in intensive
 care unit settings need to be particularly
-aware of the potential for incorrect me-
-ter readings during critical illness, and
+aware of the potential for incorrect meter readings during critical illness, and
 laboratory-based values should be used
 if there is any doubt. Some meters give
 error messages if meter readings are
 likely to be false (36).
-Oxygen. Currently available glucose mon-
-itors use an enzymatic reaction linked to
+Oxygen. Currently available glucose monitors use an enzymatic reaction linked to
 an electrochemical reaction, either glucose
 oxidase or glucose dehydrogenase (37).
 Glucose oxidase monitors are sensitive to
 the oxygen available and should only be
 used with capillary blood in people with
 normal oxygen saturation. Higher oxygen
-tensions (i.e., arterial blood or oxygen ther-
-apy) may result in false low-glucose read-
-ings, and low oxygen tensions (i.e., high
-altitude, hypoxia, or venous blood read-
-ings) may lead to falsely elevated glucose
+tensions (i.e., arterial blood or oxygen therapy) may result in false low-glucose readings, and low oxygen tensions (i.e., high
+altitude, hypoxia, or venous blood readings) may lead to falsely elevated glucose
 readings. Glucose dehydrogenase–based
 monitors are generally not sensitive to
 oxygen.
-Temperature. Because the reaction is sen-
-sitive to temperature, all monitors have an
+Temperature. Because the reaction is sensitive to temperature, all monitors have an
 acceptable temperature range (37). Most
-will show an error if the temperature is un-
-acceptable, but a few will provide a reading
+will show an error if the temperature is unacceptable, but a few will provide a reading
 and a message indicating that the value
 may be incorrect. Humidity and altitude
 may also alter glucose readings.
@@ -526,28 +419,21 @@ CGM devices.
 Recommendations
 7.15 Recommend real-time CGM
 (rtCGM) A or intermittently scanned
-CGM (isCGM) for diabetes manage-
-ment to youth C and adults B with dia-
-betes on any type of insulin therapy.
+CGM (isCGM) for diabetes management to youth C and adults B with dia-betes on any type of insulin therapy.
 The choice of CGM device should be
-made based on the individual’s circum-
-stances, preferences, and needs.
+made based on the individual’s circumstances, preferences, and needs.
 7.16 Consider using rtCGM and isCGM
 in adults with type 2 diabetes treated
 with glucose-lowering medications other
-thaninsulintoachieveandmaintainindi-
-vidualized glycemic goals. The choice of
-device should be made based on the in-
-dividual’s circumstances, preferences,
+thaninsulintoachieveandmaintainindividualized glycemic goals. The choice of
+device should be made based on the individual’s circumstances, preferences,
 and needs. B
 7.17 In people with diabetes on insulin
 therapy, rtCGM devices should be used
 as close to daily as possible for maximal
 beneﬁt. A isCGM devices should be
 scanned frequently, at minimum once
-every 8 h, to avoid gaps in data. A Peo-
-ple with diabetes should have unin-
-terrupted access to their supplies to
+every 8 h, to avoid gaps in data. A People with diabetes should have uninterrupted access to their supplies to
 minimize gaps in CGM. A
 7.18 CGM can help achieve glycemic
 goals (e.g., time in range and time
@@ -556,17 +442,13 @@ diabetes and pregnancy and may be
 beneﬁcial for other types of diabetes in
 pregnancy. E
 7.19 In circumstances when consistent
-use of CGM is not feasible, consider pe-
-riodic use of personal or professional
-CGM to adjust medication and/or life-
-style. C
-7.20 Skin reactions, either due to irrita-
-tion or allergy, should be assessed and
+use of CGM is not feasible, consider periodic use of personal or professional
+CGM to adjust medication and/or life-style. C
+7.20 Skin reactions, either due to irritation or allergy, should be assessed and
 addressed to aid in successful use of
 devices. E
 7.21 People who wear CGM devices
-should be educated on potential inter-
-fering substances and other factors that
+should be educated on potential interfering substances and other factors that
 may affect accuracy. C
 diabetesjournals.org/care
 Diabetes Technology
@@ -574,49 +456,37 @@ S149
 ©AmericanDiabetesAssociation
 
 CGM measures interstitial glucose (which
-correlates well with plasma glucose, al-
-though at times, it can lag if glucose levels
+correlates well with plasma glucose, although at times, it can lag if glucose levels
 are rising or falling rapidly). There are two
 basic types of CGM devices. The ﬁrst type
 includes those that are owned by the user,
 unblinded, and intended for frequent or
 continuous use, including real-time CGM
 (rtCGM), intermittently scanned CGM
-(isCGM), and over-the-counter CGM devi-
-ces. The second type is professional CGM
-devices that are owned by practices and ap-
-plied in the clinic, which provide data that
-are blinded or unblinded for a discrete pe-
-riod of time. The types of sensors currently
+(isCGM), and over-the-counter CGM devices. The second type is professional CGM
+devices that are owned by practices and applied in the clinic, which provide data that
+are blinded or unblinded for a discrete period of time. The types of sensors currently
 available are either disposable (rtCGM and
 isCGM) or implantable (rtCGM). Table
 7.3 provides deﬁnitions for the types of
-CGM devices. For people with type 1 diabe-
-tes using CGM, frequency of sensor use is
+CGM devices. For people with type 1 diabetes using CGM, frequency of sensor use is
 an important predictor of A1C lowering for
 all age-groups (38,39). The frequency of
-scanning with isCGM devices is also corre-
-lated with improved outcomes (40–43).
-Few real-time systems require cali-
-bration by the user, which varies in fre-
-quency depending on the device. CGM
+scanning with isCGM devices is also correlated with improved outcomes (40–43).
+Few real-time systems require calibration by the user, which varies in frequency depending on the device. CGM
 systems are generally nonadjunctive,
 meaning they do not require BGM con-
-ﬁrmation for treatment decisions like in-
-sulin dosing or treating hypoglycemia,
+ﬁrmation for treatment decisions like insulin dosing or treating hypoglycemia,
 except in certain clinical situations (see
 BLOOD GLUCOSE MONITORING, above) (44–46).
 Most CGM systems are designated as
 integrated CGM (iCGM), a higher standard
 set by the FDA for integration with other
 digitally connected devices. Dexcom G6
-rtCGM (no generic form available), Dex-
-com G7 rtCGM (no generic form avail-
-able), FreeStyle Libre 2 Plus (no generic
+rtCGM (no generic form available), Dexcom G7 rtCGM (no generic form available), FreeStyle Libre 2 Plus (no generic
 form available), FreeStyle Libre 3 Plus (no
 generic form available), and Eversense E3
-(no generic form available) are FDA ap-
-proved for use with AID systems. Similarly,
+(no generic form available) are FDA approved for use with AID systems. Similarly,
 Dexcom G6 rtCGM, Dexcom G7 rtCGM,
 FreeStyle Libre 2 isCGM (no generic form
 available), and Medtronic Simplera rtCGM
@@ -630,10 +500,8 @@ the FreeStyle Libre 2 Plus is integrated with
 one AID system (t:slim X2 with Control-IQ)
 and the FreeStyle Libre 3 Plus with another
 AID system (iLet). Finally, the Medtronic
-Guardian 3 rtCGM (no generic form avail-
-able) and the Medtronic Guardian 4 rtCGM
-(no generic form available) are FDA ap-
-proved for use with the 670/770G and
+Guardian 3 rtCGM (no generic form available) and the Medtronic Guardian 4 rtCGM
+(no generic form available) are FDA approved for use with the 670/770G and
 780G AID systems, respectively.
 Benefits of Continuous Glucose
 Monitoring
@@ -641,9 +509,7 @@ Data From Randomized Controlled Trials
 Multiple randomized controlled trials (RCTs)
 have been performed using rtCGM devices,
 and the results have largely been positive in
-terms of reducing A1C levels and/or epi-
-sodes of hypoglycemia if participants regu-
-larly wore the devices (38–41,48–51). The
+terms of reducing A1C levels and/or episodes of hypoglycemia if participants regularly wore the devices (38–41,48–51). The
 initial studies were done primarily in adults
 and youth with type 1 diabetes on insulin
 pump therapy and/or MDI (38,39,48,49,
@@ -652,8 +518,7 @@ showed beneﬁt in adults of all ages
 (38,53,54), including seniors (55–57).
 Data in children show that rtCGM use
 in young children with type 1 diabetes
-reduced hypoglycemia; in addition, be-
-havioral support of parents of young
+reduced hypoglycemia; in addition, behavioral support of parents of young
 Table 7.2—Common interfering substances and/or conditions that affect glucose
 meters (for inpatient and outpatient use)
 Substance or condition
@@ -713,29 +578,22 @@ concerns and diabetes distress (38,49,58).
 Similarly, A1C level reduction was seen in
 adolescents and young adults with type 1
 diabetes using rtCGM (48). RCT data on
-rtCGM use in individuals with type 2 dia-
-betes on MDI (59), mixed therapies (10,
-60), and basal insulin (61,62) have consis-
-tently shown reductions in A1C levels and
+rtCGM use in individuals with type 2 dia-betes on MDI (59), mixed therapies (10,
+60), and basal insulin (61,62) have consistently shown reductions in A1C levels and
 increases in TIR (70–180 mg/dL [3.9–10
 mmol/L]) but not a reduction in rates of
 hypoglycemia (63). Although short-term
-use of rtCGM in youth with type 2 diabe-
-tes did not impact short-term glucose
-changes or A1C improvement, users re-
-ported behavioral changes with increased
+use of rtCGM in youth with type 2 diabetes did not impact short-term glucose
+changes or A1C improvement, users reported behavioral changes with increased
 blood glucose measurements, increased
-insulin administration, and overall im-
-proved diabetes management and quality
+insulin administration, and overall improved diabetes management and quality
 of life (64,65). The improvements in type 2
 diabetes have largely occurred without
 changes in insulin doses or other diabetes
-medications. CGM discontinuation in indi-
-viduals with type 2 diabetes on basal insulin
+medications. CGM discontinuation in individuals with type 2 diabetes on basal insulin
 caused partial reversal of A1C reduction
 and TIR improvements, suggesting that
-continued CGM use achieves the great-
-est beneﬁts (15).
+continued CGM use achieves the greatest beneﬁts (15).
 RCT data for rtCGM beneﬁts in people
 with type 2 diabetes not using insulin are
 increasing and generally have shown
@@ -752,123 +610,81 @@ At 6 months, the two-session rtCGM
 group achieved signiﬁcant A1C reduction.
 For both rtCGM groups, participants who
 measured BGM at least 1.5 times per day
-achieved greater A1C improvement com-
-pared with the control group (67).
-In addition, rtCGM beneﬁts were re-
-ported in a mixed population (including
+achieved greater A1C improvement compared with the control group (67).
+In addition, rtCGM beneﬁts were reported in a mixed population (including
 people not using insulin) of adults with
 type 2 diabetes with reduction in A1C levels,
-increase in TIR, and reduction of time in hy-
-perglycemia (>180 mg/dL [>10 mmol/L]
+increase in TIR, and reduction of time in hyperglycemia (>180 mg/dL [>10 mmol/L]
 and >250 mg/dL [>13.9 mmol/L]) (10).
-RCT data for isCGM are fewer but in-
-creasing. One study was performed in
-adults with type 1 diabetes and met its pri-
-mary outcome of a reduction in rates of
-hypoglycemia (68). In adults with type 2 di-
-abetes using insulin, two studies were
+RCT data for isCGM are fewer but increasing. One study was performed in
+adults with type 1 diabetes and met its primary outcome of a reduction in rates of
+hypoglycemia (68). In adults with type 2 diabetes using insulin, two studies were
 done: one study did not meet its primary
 end point of A1C level reduction (69) but
-achieved a secondary end point of a reduc-
-tion in hypoglycemia, and the other study
-met its primary end point of an improve-
-ment in the Diabetes Treatment Satisfac-
-tion Questionnaire score as well as a
-secondary end point of A1C level reduc-
-tion (70). In a study of individuals with
+achieved a secondary end point of a reduction in hypoglycemia, and the other study
+met its primary end point of an improvement in the Diabetes Treatment Satisfaction Questionnaire score as well as a
+secondary end point of A1C level reduction (70). In a study of individuals with
 type 1 or type 2 diabetes taking insulin,
-the primary outcome of a reduction in se-
-vere hypoglycemia was not met and the
+the primary outcome of a reduction in severe hypoglycemia was not met and the
 incidence of severe hypoglycemia was not
 signiﬁcantly different between isCGM
 users and the BGM group (71). One study
 in youth with type 1 diabetes did not
-show a reduction in A1C levels (72); how-
-ever, the device was well received and
-was associated with an increased fre-
-quency of testing and improved diabetes
-treatment satisfaction (72). A random-
-ized trial of adults with type 1 diabetes
-showed that the use of isCGM with op-
-tional alerts and alarms resulted in reduc-
-tion of A1C levels compared with BGM
+show a reduction in A1C levels (72); however, the device was well received and
+was associated with an increased frequency of testing and improved diabetes
+treatment satisfaction (72). A randomized trial of adults with type 1 diabetes
+showed that the use of isCGM with optional alerts and alarms resulted in reduction of A1C levels compared with BGM
 use (9).
 The beneﬁts of isCGM for adults with
-type 2 diabetes not using insulin were ini-
-tially reported in a multicenter, open-
-label, randomized (1:1), parallel-group
+type 2 diabetes not using insulin were initially reported in a multicenter, open-label, randomized (1:1), parallel-group
 study. At 12 weeks, A1C was signiﬁcantly
 reduced from baseline in both groups
 without difference. However, at 24 weeks,
 the isCGM group showed a greater A1C
-reduction than the control group. Further-
-more, there were no between-group dif-
-ferences in change of antihyperglycemic
-drugs (73). In a subsequent post hoc anal-
-ysis, the isCGM group showed that the ef-
-fects of isCGM were present 1 week after
+reduction than the control group. Furthermore, there were no between-group differences in change of antihyperglycemic
+drugs (73). In a subsequent post hoc analysis, the isCGM group showed that the effects of isCGM were present 1 week after
 isCGM initiation for weekly mean glucose,
-glucose management indicator (GMI), per-
-centage of TIR, percentage of TAR, and
-mean amplitude glucose excursion and re-
-mained stable from baseline to 12 weeks
+glucose management indicator (GMI), percentage of TIR, percentage of TAR, and
+mean amplitude glucose excursion and remained stable from baseline to 12 weeks
 (74). Additionally, beneﬁts of isCGM were
 also reported in an RCT where the use of
-isCGM plus diabetes education versus dia-
-betes education alone showed decreased
-A1C levels and increased TIR as well as in-
-creased time in tight target range (70–140
-mg/dL [3.9–7.8 mmol/L]) in the isCGM-
-plus-education group (8).
+isCGM plus diabetes education versus dia-betes education alone showed decreased
+A1C levels and increased TIR as well as increased time in tight target range (70–140
+mg/dL [3.9–7.8 mmol/L]) in the isCGMplus-education group (8).
 Observational and Real-world Studies
 CGM systems are widely available in
-many countries for people with diabe-
-tes, and this allows for the collection of
+many countries for people with diabetes, and this allows for the collection of
 large amounts of data across groups of
 people with diabetes.
 Data for isCGM in adults with diabetes
 include results from observational studies,
-retrospective studies, and analyses of regis-
-try and population data (75,76). In individu-
-als with type 1 diabetes wearing isCGM
+retrospective studies, and analyses of registry and population data (75,76). In individuals with type 1 diabetes wearing isCGM
 devices, studies have shown improvement
 in A1C levels (41,77), TIR (70–180 mg/dL
 [3.9–10.0 mmol/L]), and hypoglycemia
-(41,43,75,78,79). Reductions in acute dia-
-betes complications, such as diabetic
+(41,43,75,78,79). Reductions in acute dia-betes complications, such as diabetic
 ketoacidosis (DKA), episodes of severe
 hypoglycemia or diabetes-related coma,
 and hospitalizations for hypoglycemia
 and hyperglycemia, have been observed
 in adults with type 1 or type 2 diabetes
-(43,78,80), with persistent effects ob-
-served even after 2 years of CGM initia-
-tion (81). Similar reductions of acute
+(43,78,80), with persistent effects observed even after 2 years of CGM initiation (81). Similar reductions of acute
 diabetes events and all-cause inpatient
-hospitalizations were seen in a retro-
-spective review of adults with type 2 di-
-abetes treated with basal insulin or with
-noninsulin therapy 6 months after initia-
-tion of isCGM (82). Prospective observa-
-tional as well as retrospective studies in
+hospitalizations were seen in a retrospective review of adults with type 2 diabetes treated with basal insulin or with
+noninsulin therapy 6 months after initiation of isCGM (82). Prospective observational as well as retrospective studies in
 adults with type 2 diabetes treated with
 MDI showed signiﬁcant reduction of A1C
 and hypoglycemia (83) after 12 weeks of
-isCGM use, with increased user satisfac-
-tion (83). Similar results were seen in a ret-
-rospective study with adults with type 2
+isCGM use, with increased user satisfaction (83). Similar results were seen in a retrospective study with adults with type 2
 diabetes on basal insulin at 3–6 months
-(84). Furthermore, retrospective observa-
-tional data in adults with type 2 diabetes
-treated with either basal insulin or nonin-
-sulin therapy have shown an improvement
+(84). Furthermore, retrospective observational data in adults with type 2 diabetes
+treated with either basal insulin or noninsulin therapy have shown an improvement
 in A1C levels (85). Finally, a retrospective
 study of continued use of isCGM in adults
 with nonintensively treated type 2 diabetes
 showed reduction of A1C and GMI, increase
 in TIR, and reduction of TAR (>180 mg/dL)
-(86). Results of self-reported outcomes var-
-ied, but, where measured, people with
+(86). Results of self-reported outcomes varied, but, where measured, people with
 diabetes had an increase in treatment
 satisfaction with isCGM compared with
 BGM. In an observational study in youth
@@ -877,11 +693,9 @@ A1C levels and weight was seen, but the
 device was associated with a high user
 satisfaction rate (76).
 Retrospective data from rtCGM use
-in adults (87) with type 1 or type 2 dia-
-betes treated with insulin showed that
+in adults (87) with type 1 or type 2 dia-betes treated with insulin showed that
 the use of rtCGM signiﬁcantly lowered
-A1C levels and reduced rates of emer-
-gency department visits or hospitalizations
+A1C levels and reduced rates of emergency department visits or hospitalizations
 for hypoglycemia but did not signiﬁcantly
 lower
 overall
@@ -895,29 +709,23 @@ Diabetes Technology
 S151
 ©AmericanDiabetesAssociation
 
-Recent data have emerged from a real-
-world observational analysis of rtCGM use
+Recent data have emerged from a real-world observational analysis of rtCGM use
 in adults with type 2 diabetes not treated
 with insulin. In this study, rtCGM beneﬁts
 were observed at 6 month and 12 months
-versusbaseline, with reduction of mean glu-
-cose levels, reduction of GMI, increase in
+versusbaseline, with reduction of mean glucose levels, reduction of GMI, increase in
 TIR, increase in time in tight target range
-(70–140 mg/dL [3.9–7.8 mmol/L]), and re-
-duction in TAR >180 and >250 mg/dL (88).
+(70–140 mg/dL [3.9–7.8 mmol/L]), and reduction in TAR >180 and >250 mg/dL (88).
 Real-time Continuous Glucose Monitoring
-Compared With Intermittently Scanned Con-
-tinuous Glucose Monitoring
+Compared With Intermittently Scanned Continuous Glucose Monitoring
 In adults with type 1 diabetes, three RCTs
 have been conducted comparing isCGM
 (without predictive alerts/alarms) and
 rtCGM (with predictive alerts/alarms)
-(84,89,90). In two of the studies, the pri-
-mary outcome was a reduction in time
+(84,89,90). In two of the studies, the primary outcome was a reduction in time
 spent in hypoglycemia, and rtCGM showed
 greater beneﬁts compared with isCGM
-(89,90). In the other study, the primary out-
-come was improved TIR, and rtCGM also
+(89,90). In the other study, the primary outcome was improved TIR, and rtCGM also
 showed greater beneﬁts compared with
 isCGM (84). A retrospective analysis also
 showed improvement in TIR with rtCGM
@@ -938,8 +746,7 @@ offers opportunities to analyze data for
 people with diabetes more granularly than
 previously possible, providing additional
 information to aid in achieving glycemic
-goals. A variety of metrics have been pro-
-posed (93) and are discussed in Section 6,
+goals. A variety of metrics have been proposed (93) and are discussed in Section 6,
 “Glycemic Goals and Hypoglycemia.” CGM
 is essential for creating an ambulatory
 glucose proﬁle (AGP) and providing data
@@ -950,31 +757,22 @@ and connected insulin pens include
 multiple reports, each providing different
 degrees of information. These reports,
 whether single page or with raw data,
-should be used in clinical practice to iden-
-tify CGM trends and patterns; in the set-
-ting of AID systems, these reports provide
+should be used in clinical practice to identify CGM trends and patterns; in the setting of AID systems, these reports provide
 important information on insulin delivery
 and its suspension or modulation as well
-as information on automated bolus deliv-
-ery that can assist the clinician in making
+as information on automated bolus delivery that can assist the clinician in making
 therapy adjustments (12,94,95). However,
 data analysis can be burdensome without
 a systematic approach to its review, and
 CGM and AID manufacturers should aim
-to make device data reports as standard-
-ized as possible to reduce the burden
+to make device data reports as standardized as possible to reduce the burden
 of data analysis (12). Several efforts
-have been made to streamline the inter-
-pretation of CGM reports to assist health
+have been made to streamline the interpretation of CGM reports to assist health
 care professionals in their daily practice.
-These have various, but overall similar, ap-
-proaches.The initial steps are focused on as-
-sessing the sufﬁciency and quality of data;
-subsequent recommendations include re-
-viewing the presence and trends or patterns
+These have various, but overall similar, approaches.The initial steps are focused on assessing the sufﬁciency and quality of data;
+subsequent recommendations include reviewing the presence and trends or patterns
 of hypoglycemia, followed by hyperglycemia
-patterns and trends. Some authors also sug-
-gest approaches to changing therapy plans
+patterns and trends. Some authors also suggest approaches to changing therapy plans
 based on the data reviewed that enable
 health care professionals to make a simple
 yet comprehensive review and plan of care
@@ -982,25 +780,21 @@ even within the time constraints of ofﬁce
 visits (96–100).
 Real-time Continuous Glucose Monitoring
 Device Use in Pregnancy
-CGM indication is now expanded to in-
-clude pregnancy for Dexcom G7, FreeStyle
+CGM indication is now expanded to include pregnancy for Dexcom G7, FreeStyle
 Libre 2, and FreeStyle Libre 3, which will
 enhance care in this population (101,102).
 Prior data from one well-designed RCT
-showed a reduction in A1C levels in preg-
-nant adults with type 1 diabetes on MDI
+showed a reduction in A1C levels in pregnant adults with type 1 diabetes on MDI
 or insulin pump therapy and using rtCGM
 in addition to standard care; CGM users
 experienced more pregnancy-speciﬁc TIR
 (63–140 mg/dL [3.5–7.8 mmol/L]) and
 less time in hyperglycemia (103). This
 study demonstrated the value of rtCGM
-in pregnancy complicated by type 1 diabe-
-tes by showing a mild improvement in
+in pregnancy complicated by type 1 diabetes by showing a mild improvement in
 A1C levels and a signiﬁcant improvement
 in the maternal glucose TIR for pregnancy
-(63–140 mg/dL [3.5–7.8 mmol/L]), with-
-out an increase in hypoglycemia, as well
+(63–140 mg/dL [3.5–7.8 mmol/L]), without an increase in hypoglycemia, as well
 as reductions in large-for-gestational-age
 births, infant hospital length of stay, and
 severe neonatal hypoglycemia (103). An
@@ -1010,16 +804,13 @@ rtCGM and isCGM found that lower mean
 glucose, lower SD, and higher percentage
 of TIR were associated with lower risks of
 large-for-gestational-age births and other
-adverse neonatal outcomes (104). An-
-other observational study in pregnancies
+adverse neonatal outcomes (104). Another observational study in pregnancies
 with and without gestational diabetes
 mellitus (GDM) wearing blinded CGM
 found higher mean glucose, more time
 spent at >120 mg/dL and >140 mg/dL,
 and less time spent at 63–120 mg/dL
-were associated with large-for-gesta-
-tional-age births and gestational hyper-
-tensive disorders, while lower mean
+were associated with large-for-gestational-age births and gestational hypertensive disorders, while lower mean
 glucose and more time spent at <63
 mg/dL and <54 mg/dL were associated
 with
@@ -1028,32 +819,23 @@ birth
 (105). Data from one study suggested
 that the use of rtCGM-reported mean
 glucose is superior to use of the glucose
-management indicator and other calcula-
-tions to estimate A1C levels given the
-changes to A1C levels that occur in preg-
-nancy (106). Two studies employing inter-
-mittent
+management indicator and other calculations to estimate A1C levels given the
+changes to A1C levels that occur in pregnancy (106). Two studies employing intermittent
 use
 of
 rtCGM
 showed
 no
-difference in neonatal outcomes in indi-
-viduals with type 1 diabetes (107) or ges-
-tational diabetes mellitus (108). At this
+difference in neonatal outcomes in individuals with type 1 diabetes (107) or gestational diabetes mellitus (108). At this
 time, data are insufﬁcient to recommend
 the use of CGM in all pregnant people
 with type 2 diabetes or GDM (109,110).
 The decision of whether to use CGM in
 pregnant individuals with type 2 diabetes
 or GDM should be individualized based on
-treatment plan, circumstances, preferen-
-ces, and needs.
-Although CGM systems for use in preg-
-nancy do not require calibrations and are
-approved for nonadjunctive use, when us-
-ing CGM in diabetes and pregnancy, deter-
-mination of glucose levels by ﬁnger stick
+treatment plan, circumstances, preferences, and needs.
+Although CGM systems for use in pregnancy do not require calibrations and are
+approved for nonadjunctive use, when using CGM in diabetes and pregnancy, determination of glucose levels by ﬁnger stick
 may be necessary in certain circumstances,
 such as in the setting of hypoglycemia or
 hyperglycemia outside the recommended
@@ -1063,10 +845,8 @@ Use of Professional Continuous Glucose
 Monitoring and Intermittent Use of
 Continuous Glucose Monitoring
 Professional CGM devices, which provide
-retrospective data, either blinded or un-
-blinded, for analysis can be used to identify
-patterns of hypoglycemia and hyperglyce-
-mia (111,112). Professional CGM can be
+retrospective data, either blinded or unblinded, for analysis can be used to identify
+patterns of hypoglycemia and hyperglycemia (111,112). Professional CGM can be
 helpful to evaluate an individual’s glucose
 levels when either rtCGM or isCGM is not
 available to the individual or they prefer a
@@ -1085,46 +865,34 @@ Diabetes Care Volume 48, Supplement 1, January 2025
 
 Some data have shown the beneﬁt of
 intermittent use of CGM (rtCGM or
-isCGM) in individuals with type 2 diabe-
-tes on noninsulin and/or basal insulin
+isCGM) in individuals with type 2 diabetes on noninsulin and/or basal insulin
 therapies (60,73). In these RCTs, people
 with type 2 diabetes not on intensive
 insulin therapy used CGM intermittently
 compared with those randomized to
-BGM. Both early (60) and late improve-
-ments in A1C levels were found (60,73).
+BGM. Both early (60) and late improvements in A1C levels were found (60,73).
 Furthermore, in a real-world study,
-the use of professional CGM in individu-
-als with type 2 diabetes not on insulin
-at baseline and at 6 months of follow-
-up resulted in lower A1C at 6 months
+the use of professional CGM in individuals with type 2 diabetes not on insulin
+at baseline and at 6 months of follow-up resulted in lower A1C at 6 months
 as well as a shift toward greater use of
-glucose-lowering medications with car-
-diometabolic beneﬁts, such as sodium–
+glucose-lowering medications with cardiometabolic beneﬁts, such as sodium–
 glucose transporter 2 inhibitors and
-glucagon-like peptide 1 receptor ago-
-nists (113). Use of professional or inter-
-mittent CGM should always be coupled
-with analysis and interpretation for peo-
-ple with diabetes along with education,
+glucagon-like peptide 1 receptor agonists (113). Use of professional or intermittent CGM should always be coupled
+with analysis and interpretation for people with diabetes along with education,
 as needed, to adjust medication and
 change lifestyle behaviors (114–116).
 Side Effects of Continuous Glucose
 Monitoring Devices
-Contact dermatitis (both irritant and aller-
-gic) has been reported with all devices that
+Contact dermatitis (both irritant and allergic) has been reported with all devices that
 attach to the skin (20,117,118). In some
 cases, this has been linked to the presence
 of isobornyl acrylate, a skin sensitizer that
 can cause an additional spreading allergic
 reaction (119–121). It is important to ask
-CGM users periodically about adhesive re-
-actions, as tape formulations may change
+CGM users periodically about adhesive reactions, as tape formulations may change
 over time. Patch testing can sometimes
 identify the cause of contact dermatitis
-(122). Identifying and eliminating tape al-
-lergens is important to ensure the comfort-
-able use of devices and promote self-care
+(122). Identifying and eliminating tape allergens is important to ensure the comfortable use of devices and promote self-care
 (123–126). The PANTHER Program offers
 resources in English and Spanish at www.
 pantherprogram.org/skin-solutions. In some
@@ -1133,8 +901,7 @@ help avoid skin reactions in those sensitive
 to tape (127,128).
 Substances and Factors Affecting
 Continuous Glucose Monitoring Accuracy
-Sensor interference due to several medica-
-tions/substances is a known potential source
+Sensor interference due to several medications/substances is a known potential source
 of CGM sensor measurement errors (Table
 7.4). While several of these substances have
 been reported in the various CGM brands’
@@ -1143,8 +910,7 @@ have been discovered after the market
 release of these products. Hydroxyurea,
 used for myeloproliferative disorders and
 hematologic conditions, is one of the
-most recently identiﬁed interfering sub-
-stances that cause a temporary increase
+most recently identiﬁed interfering substances that cause a temporary increase
 in sensor glucose values discrepant from
 actual glucose values (129–134). Similarly,
 substances such as mannitol and sorbitol,
@@ -1152,8 +918,7 @@ when administered intravenously or as a
 component of peritoneal dialysis solution,
 may increase blood mannitol or sorbitol
 concentrations and cause falsely elevated
-readings of sensor glucose (135). There-
-fore, it is crucial to routinely review the
+readings of sensor glucose (135). Therefore, it is crucial to routinely review the
 medications and supplements used by the
 person with diabetes to identify possible
 interfering substances and advise them
@@ -1168,21 +933,16 @@ diabetes on multiple daily injections
 (MDI), insulin pens are preferred in
 most cases. Still, insulin syringes may
 be used for insulin delivery considering
-individual and caregiver preference, in-
-sulin type, availability in vials, dosing
-therapy, cost, and self-management ca-
-pabilities. C
+individual and caregiver preference, insulin type, availability in vials, dosing
+therapy, cost, and self-management capabilities. C
 7.23 Insulin pens or insulin injection aids
 are recommended for people with
 dexterity issues or vision impairment
-or when decided by shared decision-
-making to facilitate the accurate dos-
-ing and administration of insulin. C
+or when decided by shared decision-making to facilitate the accurate dosing and administration of insulin. C
 7.24 Offer connected insulin pens for
 people with diabetes taking multiple
 daily insulin injections. B
-7.25 FDA-approved insulin dose calcula-
-tors/decision support systems may be
+7.25 FDA-approved insulin dose calculators/decision support systems may be
 helpful for calculating insulin doses. B
 Injecting insulin with a syringe or pen
 (136–147) is the insulin delivery method
@@ -1194,17 +954,14 @@ below). For people with diabetes who use
 insulin, insulin syringes and pens both can
 deliver insulin safely and effectively for the
 achievement of glycemic goals. Individual
-preferences, cost, insulin type, dosing ther-
-apy, and self-management capabilities should
+preferences, cost, insulin type, dosing therapy, and self-management capabilities should
 beconsidered whenchoosingamongdelivery
 systems. Trials with insulin pens generally
 show equivalence or small improvements in
 glycemic outcomes compared with using a
-vial and syringe. Many individuals with diabe-
-tes prefer using a pen because of its simplicity
+vial and syringe. Many individuals with diabetes prefer using a pen because of its simplicity
 and convenience. It is important to note that
-while many insulin types are available for pur-
-chase as either pens or vials, others may be
+while many insulin types are available for purchase as either pens or vials, others may be
 Table 7.4—Continuous glucose monitoring device interfering substances
 Medication
 Systems affected
@@ -1240,8 +997,7 @@ S153
 ©AmericanDiabetesAssociation
 
 available in only one form or the other, and
-there may be signiﬁcant cost differences be-
-tween pens and vials (see Table 9.4 for a list
+there may be signiﬁcant cost differences between pens and vials (see Table 9.4 for a list
 of insulin product costs with dosage
 forms). Insulin pens may allow people
 with vision impairment or dexterity issues
@@ -1251,28 +1007,21 @@ help with these issues. (For a helpful list of
 injection aids, see living-with-diabetes/
 treatment-care/diabetes-technology-guide).
 Inhaled technosphere insulin can be useful
-for people with diabetes, providing an alter-
-native method of insulin delivery with very
+for people with diabetes, providing an alternative method of insulin delivery with very
 fast onset of action. In a recent randomized
 clinicaltrial,theuseoftechnosphereinhaled
-insulin showed lower postprandial hypergly-
-cemia than subcutaneous rapid-acting ana-
-log insulin (152).
+insulin showed lower postprandial hyperglycemia than subcutaneous rapid-acting analog insulin (152).
 The most common syringe sizes are
 1 mL, 0.5 mL, and 0.3 mL, allowing doses
 of up to 100 units, 50 units, and 30 units,
 respectively, of U-100 insulin. Some 0.3-mL
 syringes have half-unit markings, whereas
 other syringes have markings in 1- to 2-unit
-increments. In a few parts of the world, in-
-sulin syringes still have U-80 and U-40
+increments. In a few parts of the world, insulin syringes still have U-80 and U-40
 markings for older insulin concentrations
-and veterinary insulin, and U-500 syrin-
-ges are available for the use of U-500 in-
-sulin. Syringes are generally used once
+and veterinary insulin, and U-500 syringes are available for the use of U-500 insulin. Syringes are generally used once
 but may be reused by the same individual
-in resource-limited settings with appro-
-priate storage and cleansing (151).
+in resource-limited settings with appropriate storage and cleansing (151).
 Insulin pens offer added convenience by
 combining the vial and syringe into a single
 device. Insulin pens, allowing push-button
@@ -1283,8 +1032,7 @@ vary with respect to dosing increment and
 minimal dose, ranging from half-unit doses
 to 2-unit dose increments, with the latter
 available in U-200 insulin pens. U-500 pens
-come in 5-unit dose increments. Some re-
-usable pens include a memory function,
+come in 5-unit dose increments. Some reusable pens include a memory function,
 which can recall dose amounts and timing.
 Insulin pens, once started, can be kept in
 use for variable durations, based on the type
@@ -1310,24 +1058,17 @@ proper technique are outlined in Section
 9, “Pharmacologic Approaches to Glycemic
 Treatment.”
 Connected insulin pens are insulin pens
-with the capacity to record and/or trans-
-mit insulin dose data. Insulin pen caps are
-also available and are placed on existing in-
-sulin pens and may assist with calculating in-
-sulin doses and by providing a memory
+with the capacity to record and/or transmit insulin dose data. Insulin pen caps are
+also available and are placed on existing insulin pens and may assist with calculating insulin doses and by providing a memory
 function. Some connected insulin pens and
 pen caps can be programmed to calculate
 insulin doses, can be synced with select
-CGM systems, and can provide download-
-able data reports.These pens and pen caps
-are useful to people with diabetes for real-
-time insulin dosing and allow clinicians to
+CGM systems, and can provide downloadable data reports.These pens and pen caps
+are useful to people with diabetes for real-time insulin dosing and allow clinicians to
 retrospectively review the insulin delivery
 times and, in some cases, doses and glucose
-data to make informed insulin dose adjust-
-ments (153). A quantitative study showed
-that people with diabetes preferred con-
-nectedpensbecauseoftheirabilitytologin-
+data to make informed insulin dose adjustments (153). A quantitative study showed
+that people with diabetes preferred connectedpensbecauseoftheirabilitytologin-
 sulin doses and glucose levels automatically
 (153). In a multicenter RCT in people with
 type 1 diabetes, the use of an insulin pen
@@ -1338,23 +1079,17 @@ in GMI and TAR (154). A systematic review
 of connected insulin pens or pen caps
 showed improvement of glucose outcomes
 whether as A1C reduction, TIR increase, or
-hypoglycemia reduction (155). A recent real-
-world study with multinational data col-
-lected from 3,954 adults with diabetes using
+hypoglycemia reduction (155). A recent real-world study with multinational data collected from 3,954 adults with diabetes using
 a connected pen and CGM validated the
-fact that treatment engagement with a con-
-nected insulin pen is positively associated
+fact that treatment engagement with a connected insulin pen is positively associated
 with glycemic outcomes. On the other hand,
 missing as little as two basal doses or four
 bolus insulin doses over a 14-day period
 would be associated with a clinically relevant
 decrease in TIRof $5% (156).
-Bolus calculators have been devel-
-oped to aid dosing decisions (157–162).
-These systems are subject to FDA ap-
-proval to ensure safety and efﬁcacy in
-terms of algorithms used and subse-
-quent dosing recommendations. People
+Bolus calculators have been developed to aid dosing decisions (157–162).
+These systems are subject to FDA approval to ensure safety and efﬁcacy in
+terms of algorithms used and subsequent dosing recommendations. People
 interested in using these systems should
 be encouraged to use those that are
 FDA approved. Health care professional
@@ -1365,26 +1100,19 @@ as needed.
 Insulin Pumps and Automated
 Insulin Delivery Systems
 Recommendations
-7.26 AID systems should be the pre-
-ferred insulin delivery method to im-
-prove glycemic outcomes and reduce
+7.26 AID systems should be the preferred insulin delivery method to improve glycemic outcomes and reduce
 hypoglycemia and disparities in youth
 and adults with type 1 diabetes A and
 other types of insulin-deﬁcient diabetes
 E who are capable of using the device
-(either by themselves or with a care-
-giver). Choice of an AID system should
-be made based on the individual’s cir-
-cumstances, preferences, and needs. A
+(either by themselves or with a caregiver). Choice of an AID system should
+be made based on the individual’s circumstances, preferences, and needs. A
 7.27 Insulin pump therapy, preferably
-with CGM, should be offered for diabe-
-tes management to youth and adults
+with CGM, should be offered for diabetes management to youth and adults
 on MDI with type 2 diabetes who can
-use the device safely (either by them-
-selves or with a caregiver). The choice
+use the device safely (either by themselves or with a caregiver). The choice
 of device should be made based on
-the individual’s circumstances, preferen-
-ces, and needs. A
+the individual’s circumstances, preferences, and needs. A
 7.28 Individuals with diabetes who have
 been using CSII should have continued
 access acrossthird-party payors. E
@@ -1396,22 +1124,17 @@ help manage glucose levels. Most insulin
 pumps use tubingto deliver insulin through
 a cannula, while a few attach directly to
 the skin without tubing (pods or patch
-pumps), and these systems have been ap-
-proved for use in type 1 and type 2 diabe-
-tes. AID systems, which can adjust insulin
+pumps), and these systems have been approved for use in type 1 and type 2 diabetes. AID systems, which can adjust insulin
 delivery rates based on sensor glucose
 values, are preferred over nonautomated
-pumps and MDI in people with type 1 dia-
-betes and have largely replaced the use of
+pumps and MDI in people with type 1 dia-betes and have largely replaced the use of
 nonintegrated or standard insulin pumps.
 Recently, one AID system was approved
 for use by people with type 2 diabetes.
 Historically, studies that compared MDI
 with insulin pump therapy were relatively
 small and of short duration. However, a
-systematic review and meta-analysis con-
-cluded that pump therapy has modest ad-
-vantages for lowering A1C levels (0.30%
+systematic review and meta-analysis concluded that pump therapy has modest advantages for lowering A1C levels (0.30%
 [95% CI 0.58 to 0.02]) and for reducing
 severe hypoglycemia rates in children and
 adults (163). Real-world data on insulin
@@ -1420,109 +1143,71 @@ Diabetes Technology
 Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
-pump use in individuals with type 1 diabe-
-tes show beneﬁts in A1C levels and hypo-
-glycemia reductions as well as total daily
+pump use in individuals with type 1 diabetes show beneﬁts in A1C levels and hypoglycemia reductions as well as total daily
 insulin dose reduction (164). There is no
 consensus to guide choices on which form
 of insulin administration is best for a given
-individual, and research to guide this deci-
-sion-making process is needed (163).Thus,
-the choice of MDI or an insulin pump is of-
-ten based on the characteristics of the per-
-son with diabetes and which method is
+individual, and research to guide this decision-making process is needed (163).Thus,
+the choice of MDI or an insulin pump is often based on the characteristics of the person with diabetes and which method is
 most likely to beneﬁt them. DiabetesWise
-(diabeteswise.org/), forindividualswith dia-
-betes, DiabetesWise Pro (pro.diabeteswise
+(diabeteswise.org/), forindividualswith dia-betes, DiabetesWise Pro (pro.diabeteswise
 .org/), for health care professionals, and the
 PANTHER Program (pantherprogram
 .org/device-comparison-chart) have helpful
 websites to assist health care professionals
-and people with diabetes in choosing diabe-
-tes devices based on their individual needs
-and the features of the devices. Newer sys-
-tems, such as sensor-augmented pumps
+and people with diabetes in choosing diabetes devices based on their individual needs
+and the features of the devices. Newer systems, such as sensor-augmented pumps
 (SAPs) and AID systems, are discussed
 below.
 Adoption of pump therapy in the U.S.
 shows geographical variations, which may
-be related to health care professionalprefer-
-ence or center characteristics (165,166) and
+be related to health care professionalpreference or center characteristics (165,166) and
 socioeconomic status, as pump therapy is
-more common in individuals of highersocio-
-economic status, as reﬂected by private
-health insurance, family income, and educa-
-tion (165,166). Given the additional barriers
-to optimal diabetes care observed in disad-
-vantaged groups (167), addressing the dif-
-ferences in access to insulin pumps and
+more common in individuals of highersocioeconomic status, as reﬂected by private
+health insurance, family income, and education (165,166). Given the additional barriers
+to optimal diabetes care observed in disadvantaged groups (167), addressing the differences in access to insulin pumps and
 other diabetes technologies may contribute
 to fewer health disparities.
 Pump therapy can be successfully started
-at the time of diagnosis (168). Practical as-
-pects of pump therapy initiation include as-
-sessment of readiness of the person with
-diabetes and their family, if applicable (al-
-though there is no consensus on which fac-
-tors to consider in adults [169] or children
+at the time of diagnosis (168). Practical aspects of pump therapy initiation include assessment of readiness of the person with
+diabetes and their family, if applicable (although there is no consensus on which factors to consider in adults [169] or children
 and adolescents with diabetes), selection of
-pump type and initialpump settings,individ-
-ual and family education on potential pump
+pump type and initialpump settings,individual and family education on potential pump
 complications (e.g., DKA with infusion set
-failure), transition from MDI, and intro-
-duction of advanced pump settings (e.g.,
+failure), transition from MDI, and introduction of advanced pump settings (e.g.,
 temporary basal rates and extended bolus,
 square-wave bolus, or dual-wave bolus).
 Older individuals with type 1 diabetes
-beneﬁt from ongoing insulin pump ther-
-apy.There are no data to suggestthat mea-
-surement of C-peptide levels or antibodies
+beneﬁt from ongoing insulin pump therapy.There are no data to suggestthat measurement of C-peptide levels or antibodies
 predicts success with insulin pump therapy
 (170,171). Additionally, the frequency of
 follow-up does not inﬂuence outcomes.
 Access to insulin pump therapy, including
-AID systems, should be allowed or contin-
-ued in older adults as it is in younger
+AID systems, should be allowed or continued in older adults as it is in younger
 people.
 Complications of the pump can be
-caused by issues with infusion sets (dis-
-lodgement and occlusion), which put in-
-dividuals at risk for ketosis and DKA and
+caused by issues with infusion sets (dislodgement and occlusion), which put individuals at risk for ketosis and DKA and
 thus must be recognized and managed
-early (172). Other pump skin issues in-
-clude lipohypertrophy or, less frequently,
+early (172). Other pump skin issues include lipohypertrophy or, less frequently,
 lipoatrophy (173) and pump site infection.
-Discontinuation of pump therapy is rela-
-tively uncommon today; the frequency has
+Discontinuation of pump therapy is relatively uncommon today; the frequency has
 decreased over the past few decades, and
-its causes have changed (174). Current rea-
-sons for attrition are problems with cost or
+its causes have changed (174). Current reasons for attrition are problems with cost or
 wearability, loss of insurance, dislike of the
 pump, suboptimal glycemic outcomes, or
-mood disorders (e.g., anxiety or depres-
-sion) (175).
+mood disorders (e.g., anxiety or depression) (175).
 Insulin Pumps in Youth
 The safety of insulin pumps in youth
 has been established for over 15 years
-(176). Studying the effectiveness of in-
-sulin pump therapy in lowering A1C lev-
-els has been challenging because of the
+(176). Studying the effectiveness of insulin pump therapy in lowering A1C levels has been challenging because of the
 potential selection bias of observational
-studies. Participants on insulin pump ther-
-apy may have a higher socioeconomic sta-
-tus that may facilitate better glycemic
+studies. Participants on insulin pump therapy may have a higher socioeconomic status that may facilitate better glycemic
 outcomes (177) than MDI. In addition, the
 fast pace of development of new insulins
-and technologies quickly renders compari-
-sons obsolete. However, RCTs that com-
-pared insulin pumps and MDI with rapid-
-acting insulin analogs demonstrated a
-modest improvement in A1C levels in partic-
-ipants on insulin pump therapy (178,179).
+and technologies quickly renders comparisons obsolete. However, RCTs that compared insulin pumps and MDI with rapid-acting insulin analogs demonstrated a
+modest improvement in A1C levels in participants on insulin pump therapy (178,179).
 Observational studies, registry data, and
-meta-analyses have also suggested an im-
-provement in glycemic outcomes in partici-
-pants on insulin pump therapy (180–182).
+meta-analyses have also suggested an improvement in glycemic outcomes in participants on insulin pump therapy (180–182).
 Data suggest that insulin pumps reduce the
 rates of severe hypoglycemia compared
 with MDI (182–185).
@@ -1530,56 +1215,41 @@ There is also evidence that insulin pump
 therapy may reduce DKA risk (182,186)
 and diabetes complications, particularly
 retinopathy and peripheral neuropathy in
-youth, compared with MDI (169). In addi-
-tion, treatment satisfaction and quality-of-
-life measures improved on insulin pump
-therapy compared with MDI (187). There-
-fore, insulin pumps can be used safely and
+youth, compared with MDI (169). In addition, treatment satisfaction and quality-oflife measures improved on insulin pump
+therapy compared with MDI (187). Therefore, insulin pumps can be used safely and
 effectively in youth with type 1 diabetes to
-assist with achieving targeted glycemic out-
-comes while reducing the riskof hypoglyce-
-mia and DKA, improving quality of life, and
+assist with achieving targeted glycemic outcomes while reducing the riskof hypoglycemia and DKA, improving quality of life, and
 preventing long-term complications. Based
 on shared decision-making by people with
-diabetes and health care professionals, in-
-sulin pumps may be considered in all chil-
-dren and adolescents with type 1 diabetes.
-In particular, pump therapy may be the pre-
-ferred mode of insulin delivery for children
+diabetes and health care professionals, insulin pumps may be considered in all children and adolescents with type 1 diabetes.
+In particular, pump therapy may be the preferred mode of insulin delivery for children
 under 7 years of age (188). Because of a
 paucity of data in adolescents and youth
 with type 2 diabetes, there is insufﬁcient
 evidence to make recommendations.
 Common barriers to pump therapy
 adoption in children and adolescents are
-concerns regarding the physical interfer-
-ence of the device, discomfort with the
-idea of having a device on the body, ther-
-apeutic effectiveness, and ﬁnancial bur-
-den (180,189).
+concerns regarding the physical interference of the device, discomfort with the
+idea of having a device on the body, therapeutic effectiveness, and ﬁnancial burden (180,189).
 Sensor-Augmented Pumps
 SAPs (or partial closed-loop systems)
 consist of three components: an insulin
 pump, a CGM system, and an algorithm
 that automates insulin suspension when
 glucose is low or is predicted to go low
-within the next 30 min. Predictive low-
-glucosesuspendsystemshavebeenshownto
+within the next 30 min. Predictive lowglucosesuspendsystemshavebeenshownto
 reduce time spent with glucose <70 mg/dL
 without rebound hyperglycemia during a
 6-week randomized crossover trial (190).
-Similar results were seen in additional stud-
-ies in adults and children with reduction of
+Similar results were seen in additional studies in adults and children with reduction of
 hypoglycemia (191–193). SAPs have now
 been largelyreplaced byAID systems, which
-offer superior beneﬁts for glycemic out-
-comes; nevertheless, some AID systems can
+offer superior beneﬁts for glycemic outcomes; nevertheless, some AID systems can
 still be used in either low-glucose suspend
 mode or predictive low-glucose suspend
 mode.
 Automated Insulin Delivery Systems
-AID systems consist of mainly three com-
-ponents: an insulin pump, a CGM system,
+AID systems consist of mainly three components: an insulin pump, a CGM system,
 and an algorithm that determines insulin
 delivery. Based on the model and brand
 of currently FDA approved AID systems,
@@ -1587,14 +1257,11 @@ the algorithm can be hosted in the pump
 body, in an insulin pod, or on a phone
 app. All AID systems on the market today
 integrate with one or more CGM systems
-and adjust insulin delivery either by mod-
-ulating the preprogrammed basal rates
-or by replacing the basal rates with mi-
-croboluses or microdoses of insulin every
+and adjust insulin delivery either by modulating the preprogrammed basal rates
+or by replacing the basal rates with microboluses or microdoses of insulin every
 5 min.
 The modulation of insulin delivery is
-done by increasing, decreasing, or paus-
-ing insulin based on the CGM feedback,
+done by increasing, decreasing, or pausing insulin based on the CGM feedback,
 the predicted direction of the glucose
 levels, and the speed with which the
 diabetesjournals.org/care
@@ -1613,49 +1280,34 @@ with some exceptions where glucose targets
 can be adjusted up to 150 mg/dL. Glucose
 targets are generally set up for 24 h but can
 also be adjusted in some systems with up to
-eight segments per day. All current AID sys-
-tems provide automated correction doses,
-whether embedded in the microdose ad-
-justments every 5 min or by providing addi-
-tional correction boluses whose doses are
-dependent on the various types of algo-
-rithms with variable frequency and thresh-
-old glucose based on the type of control
+eight segments per day. All current AID systems provide automated correction doses,
+whether embedded in the microdose adjustments every 5 min or by providing additional correction boluses whose doses are
+dependent on the various types of algorithms with variable frequency and threshold glucose based on the type of control
 algorithm. Most AID systems can be used
 in manual mode, although this is generally
 not recommended, as the beneﬁts of CGM
 modulation may be partially or totally lost.
 However, use of AID in manual mode
 may be necessary in some circumstances,
-therefore it is important to review and re-
-assess manual-mode settings periodically.
+therefore it is important to review and reassess manual-mode settings periodically.
 Current AID systems still require manual
-entry of carbohydrates for meal announce-
-ments or qualitative meal estimation an-
-nouncements to calculate prandial doses.
+entry of carbohydrates for meal announcements or qualitative meal estimation announcements to calculate prandial doses.
 Adjustments for physical activity are
 available in most AID systems currently on
 the market. These can be programmed in
 various time increments. In general, the
-glucose target is raised to prespeciﬁed lev-
-els based on AID systems, and these are of-
-ten accompanied by more conservative
-insulin delivery to reduce the risk of hypo-
-glycemia in the setting of increased insulin
+glucose target is raised to prespeciﬁed levels based on AID systems, and these are often accompanied by more conservative
+insulin delivery to reduce the risk of hypoglycemia in the setting of increased insulin
 sensitivity other than physical activity, such
-as prolonged fasting or NPO status for pro-
-cedures. Of note, some systems may still
+as prolonged fasting or NPO status for procedures. Of note, some systems may still
 give autocorrection boluses if the glucose
 levels rise above a certain threshold even
 while the exercise/activity mode has been
-enabled. Details on the available AID sys-
-tems and their features can be found at
+enabled. Details on the available AID systems and their features can be found at
 pantherprogram.org/device-type.
 AID systems have largely replaced other
-methods of continuous subcutaneous in-
-sulin delivery due to the advantages they
-offer in insulin modulation and sophis-
-tication of algorithms to adjust insulin
+methods of continuous subcutaneous insulin delivery due to the advantages they
+offer in insulin modulation and sophistication of algorithms to adjust insulin
 doses and minimize hypoglycemia and
 hyperglycemia.
 Data From Pivotal Trials
@@ -1663,32 +1315,22 @@ All currently FDA-approved AID systems
 were tested for safety and efﬁcacy in
 their pivotal trials in children and adults
 with type 1 diabetes (194–206). These
-studies were conducted either as a sin-
-gle arm of manual mode followed by
-automated mode of a speciﬁc AID sys-
-tem oras an RCT comparingthe AID system
+studies were conducted either as a single arm of manual mode followed by
+automated mode of a speciﬁc AID system oras an RCT comparingthe AID system
 to an SAP and/or usual care. Regardless of
-the study design, all AID system pivotal tri-
-als that examined individuals 2 years old or
-older, including older adults, have consis-
-tently demonstrated superiority to either
+the study design, all AID system pivotal trials that examined individuals 2 years old or
+older, including older adults, have consistently demonstrated superiority to either
 standard insulin delivery (or manual mode
 for the single-arm studies) or SAP and/or
 usual care (for the randomized trials), with
-consistent improvement in A1C, in-
-crease in TIR, especially overnight, as
-well as reduction of time spent in hypo-
-glycemia (207–219). The greatest im-
-provements were seen with AID when
-used in individuals with the highest base-
-line A1C or lowest TIR (220).These systems
+consistent improvement in A1C, increase in TIR, especially overnight, as
+well as reduction of time spent in hypoglycemia (207–219). The greatest improvements were seen with AID when
+used in individuals with the highest baseline A1C or lowest TIR (220).These systems
 may also lower the risk of exercise-related
 hypoglycemia (219) and have been shown
 to have psychosocial beneﬁts (221–225). A
 review of the literature on the health and
-economic value of AID systems in individu-
-als with type 1 diabetes found that AID sys-
-tems are cost-effective (226). AID is rapidly
+economic value of AID systems in individuals with type 1 diabetes found that AID systems are cost-effective (226). AID is rapidly
 becoming the standard of care for people
 with type 1 diabetes and should be the
 preferred method of insulin delivery in
@@ -1699,29 +1341,21 @@ and the selection of individuals (and/or
 caregivers) who are capable of safely and
 effectively using the devices.
 Data From Real-world Studies
-Data from real-world studies on AID sys-
-tems have become available and con-
-tinue to increase rapidly. These studies
+Data from real-world studies on AID systems have become available and continue to increase rapidly. These studies
 include large numbers of users, at times
 even 30-fold higher than the number of
 people studied in AID pivotal trials (227).
 It is important to emphasize that for
-some AID systems all data are automati-
-cally collected to the database (228),
-whereas for other systems data are col-
-lected based on voluntary sharingto the da-
-tabase by AID users. A recent systematic
+some AID systems all data are automatically collected to the database (228),
+whereas for other systems data are collected based on voluntary sharingto the database by AID users. A recent systematic
 review of AID real-world studies, with 20
 studies representing 171,209 individuals,
 substantiated the results observed in the
 pivotal trials and have conﬁrmed the clinical
 beneﬁts of AID systems in people with type 1
-diabetes. Newer systems have shown in-
-creased time spent in automation, and
-the real-world studies have retrospec-
-tively analyzed longer duration of system
-use compared with their respective piv-
-otal trials, with most analyses occurring
+diabetes. Newer systems have shown increased time spent in automation, and
+the real-world studies have retrospectively analyzed longer duration of system
+use compared with their respective pivotal trials, with most analyses occurring
 for more than 6 months and an average
 duration of 9 months (227).
 Beneﬁts include improvement in A1C
@@ -1730,8 +1364,7 @@ well as psychosocial beneﬁts (229–234).
 Finally, real-world data showed that AID
 systems provide the same glycemic bene-
 ﬁts to Medicare and Medicaid beneﬁciaries
-with type 1 and type 2 diabetes, emphasiz-
-ing that access to this technology should be
+with type 1 and type 2 diabetes, emphasizing that access to this technology should be
 made available regardless of A1C levels and
 should be based on the individual’s needs
 (235).
@@ -1740,42 +1373,29 @@ Pregnancy
 The use of AID systems in diabetes and
 pregnancy presents particular challenges,
 as the current FDA-approved AID systems
-(except for one that has been FDA ap-
-proved but is not yet commercially avail-
-able) have glucose goals that are not
-pregnancy speciﬁc and do not have algo-
-rithms designed to achieve pregnancy-
-speciﬁc glucose goals. Initiating or continu-
-ing AID systems during pregnancy needs to
+(except for one that has been FDA approved but is not yet commercially available) have glucose goals that are not
+pregnancy speciﬁc and do not have algorithms designed to achieve pregnancy-speciﬁc glucose goals. Initiating or continuing AID systems during pregnancy needs to
 be assessed carefully. Selected individuals
 with type 1 diabetes should be evaluated
 as potential candidates for AID systems in
 the setting of expert guidance. Recent data
 have shown the clinical beneﬁts and safety
 of AID use, even though only one study
-used an AID system with a pregnancy-
-speciﬁc glycemic target.This study, a multi-
-center, controlled trial, enrolled pregnant
+used an AID system with a pregnancy-speciﬁc glycemic target.This study, a multi-center, controlled trial, enrolled pregnant
 women with type 1 diabetes before
 14 weeks’ gestation and randomized them
 by week 16 to the AID system or standard
 care (MDI with CGM or standard insulin
-pump therapy with CGM).The primary out-
-come of time spent in the pregnancy-spe-
-ciﬁc target range of 63–140 mg/dL was
+pump therapy with CGM).The primary outcome of time spent in the pregnancy-speciﬁc target range of 63–140 mg/dL was
 found to be 10.5% higher in the AID group
-versus standard care (P < 0.001). The sec-
-ondary outcomes were also met, with less
+versus standard care (P < 0.001). The secondary outcomes were also met, with less
 time spent above range (>140 mg/dL) in
 the AID group, greater overnight time in
 target range, and lower A1C (236). There
-were no differences in the number of pre-
-term births, birth weight, neonatal compli-
-cations, or admission to the neonatal
+were no differences in the number of preterm births, birth weight, neonatal complications, or admission to the neonatal
 intensive care unit.
 Additional data were reported from a
-pilot RCT of SAP without automation ver-
-sus assisted hybrid closed-loop therapy in
+pilot RCT of SAP without automation versus assisted hybrid closed-loop therapy in
 pregnant women with type 1 diabetes that
 enrolled participants in the ﬁrst trimester
 and randomized them at 14–18 weeks’
@@ -1784,10 +1404,8 @@ Diabetes Technology
 Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
-gestation. This system did not have preg-
-nancy-speciﬁc glucose targets; however,
-the results showed thatthe time inhypogly-
-cemia <54 mg/dL did not differ between
+gestation. This system did not have pregnancy-speciﬁc glucose targets; however,
+the results showed thatthe time inhypoglycemia <54 mg/dL did not differ between
 groups. Time at <63 mg/dL was lower in
 the hybrid closed-loop group, whereas
 percentage of the pregnancy-speciﬁc
@@ -1803,20 +1421,16 @@ postpartum (238). In another study with an
 AID system with a lowest glucose target of
 100 mg/dL, participants were randomized to
 AID or standard of care in the ﬁrst trimester
-and for the rest of gestation. The 24-h per-
-centage of pregnancy-speciﬁc TIR was not
+and for the rest of gestation. The 24-h percentage of pregnancy-speciﬁc TIR was not
 different between groups, but the overnight
 percentage of pregnancy-speciﬁc TIR was
 higher in the AID group while using assistive
 techniques. Time spent below range was
 lower over 24 h and overnight in the AID
-groupaswell.Quality-of-lifemetricswereim-
-proved in theAID group in this study (239).
+groupaswell.Quality-of-lifemetricswereimproved in theAID group in this study (239).
 Therefore, if the decision is made to use
-AID systems without pregnancy-speciﬁc tar-
-gets in selected pregnant individuals, then
-using assistive techniques, such as the com-
-bination of SAP mode (or manual mode)
+AID systems without pregnancy-speciﬁc targets in selected pregnant individuals, then
+using assistive techniques, such as the com-bination of SAP mode (or manual mode)
 and hybrid closed-loop mode at different
 time points in pregnancy or throughout the
 day or entering fake carbohydrate boluses,
@@ -1828,76 +1442,55 @@ Insulin Pumps and Automated Insulin
 Delivery Systems in People With Type 2
 and Other Types of Diabetes
 Traditional insulin pumps can be considered
-for the treatment of people with type 2 dia-
-betes who are on MDI as well as those who
-have other types of diabetes resulting in in-
-sulin deﬁciency, for instance, those who
-have had a pancreatectomy and/or individ-
-uals with cystic ﬁbrosis (241–245). Similar
+for the treatment of people with type 2 dia-betes who are on MDI as well as those who
+have other types of diabetes resulting in insulin deﬁciency, for instance, those who
+have had a pancreatectomy and/or individuals with cystic ﬁbrosis (241–245). Similar
 to data on insulin pump use in people with
 type 1 diabetes, reductions in A1C levels
 have been reported in some studies
-(243,246). More recently, real-world re-
-ports have shown reduction of A1C levels
+(243,246). More recently, real-world reports have shown reduction of A1C levels
 and reduction of total daily insulin dose
-in individuals with type 2 diabetes initiat-
-ing insulin pump therapy (247). Use of in-
-sulin pumps in insulin-requiring people
+in individuals with type 2 diabetes initiating insulin pump therapy (247). Use of insulin pumps in insulin-requiring people
 with any type of diabetes may improve
 user satisfaction and simplify therapy
 (171,241).
 For people with diabetes judged to be
 clinically insulin deﬁcient who are treated
-with an intensive insulin therapy, the pres-
-ence or absence of measurable C-peptide
+with an intensive insulin therapy, the presence or absence of measurable C-peptide
 levels does not correlate with response to
 therapy (171).AlowC-peptide value should
 not be required for insulin pump coverage
 in individuals with type 2 diabetes.
-The use of insulin pumps and AID sys-
-tems in type 2 diabetes is still limited, and
-at this time only one system is FDA ap-
-proved for use in type 2 diabetes. Never-
-theless, data are increasing; a small,
+The use of insulin pumps and AID systems in type 2 diabetes is still limited, and
+at this time only one system is FDA approved for use in type 2 diabetes. Nevertheless, data are increasing; a small,
 single-arm prospective study in adults
 with type 2 diabetes who were on MDI
-and started an AID system revealed im-
-provement of TIR by 15% at 6 weeks (248).
-Similar ﬁndings were reported in a ran-
-domized controlled, crossover trial of
+and started an AID system revealed improvement of TIR by 15% at 6 weeks (248).
+Similar ﬁndings were reported in a randomized controlled, crossover trial of
 adults with type 2 diabetes previously
 treated with conventional insulin pump
-therapy plus CGM. While on the AID sys-
-tem (5 weeks), the TIR increased by a
+therapy plus CGM. While on the AID system (5 weeks), the TIR increased by a
 mean of 15%, with a decrease in TAR
 (>180 mg/dL and >250 mg/dL) and
-GMI. Of note, an increase in total daily in-
-sulin dose was noted in the subjects
+GMI. Of note, an increase in total daily insulin dose was noted in the subjects
 while on the AID system (249), whereas
-other studies have shown either nonsig-
-niﬁcant trends for a lower total daily
+other studies have shown either nonsigniﬁcant trends for a lower total daily
 dose of insulin in the AID group (250) or
 a reduction of total daily insulin in the
-AID group previously using MDI (251). Fi-
-nally, a recent RCT of older adults with
+AID group previously using MDI (251). Finally, a recent RCT of older adults with
 type 2 diabetes who used MDI but were
 unable to manage insulin therapy on
 their own revealed an increase of TIR of
 27% over 12 weeks of AID system use in
 addition to tailored home health care
 services (250). Real-world studies have
-also shown beneﬁts of these technolo-
-gies in adults with type 2 diabetes
+also shown beneﬁts of these technologies in adults with type 2 diabetes
 (235,251).
 Alternative insulin delivery options in
-people with type 2 diabetes include dispos-
-able patch-like devices, which provide ei-
-ther a continuous subcutaneous insulin
+people with type 2 diabetes include disposable patch-like devices, which provide either a continuous subcutaneous insulin
 infusion of rapid-acting insulin (basal) with
 bolus insulin in 2-unit increments at the
-press of a button or bolus insulin only, deliv-
-ered in 2-unit increments, used in conjunc-
-tion with basal insulin injections (242,244,
+press of a button or bolus insulin only, delivered in 2-unit increments, used in conjunction with basal insulin injections (242,244,
 252,253). Use of an insulin pump as a
 means of insulin delivery is an individual
 choice for people with diabetes and should
@@ -1907,57 +1500,41 @@ Open-Source Automated Insulin Dosing
 Recommendation
 7.29 Support and provide diabetes
 management advice to people with
-diabetes who choose to use an open-
-source closed-loop system. B
+diabetes who choose to use an open-source closed-loop system. B
 Open-source automated insulin dosing
 (OS-AID) algorithms provide the precise
 code that governs their operation, so
 health care professionals and people
-with diabetes can have a more com-
-plete understanding of risks and bene-
+with diabetes can have a more complete understanding of risks and bene-
 ﬁts (254). Any commercial entity could
-provide the source code for their inter-
-operable automated glycemic controller,
-but most choose not to. OS-AID algo-
-rithms are largely designed, maintained,
+provide the source code for their interoperable automated glycemic controller,
+but most choose not to. OS-AID algorithms are largely designed, maintained,
 and curated by people with diabetes
-and their loved ones. Thousands of peo-
-ple with diabetes use these algorithms
+and their loved ones. Thousands of people with diabetes use these algorithms
 with cleared CGM systems and insulin
 pump components. The information on
-how to set up and manage these sys-
-tems is freely available online.
-OS-AID is the preferred term when re-
-ferring to any open-source system (com-
-mercial or otherwise). It is important to
+how to set up and manage these systems is freely available online.
+OS-AID is the preferred term when referring to any open-source system (commercial or otherwise). It is important to
 note that the term “DIY” is not reﬂective
 of any aspect of these community-driven
 systems. No individual person has written
 all the code for these algorithms, and a
 large percentage of users do not build
 the software themselves (255). There are
-two main available algorithms, the Open-
-APS algorithm and the Loop algorithm,
-which have been implemented on a vari-
-ety of platforms.
-The OpenAPS heuristic algorithm (im-
-plemented on a system on a chip in
-OpenAPS, Android smartphones as An-
-droidAPS, and iPhone as iAPS/Trio) is
+two main available algorithms, the OpenAPS algorithm and the Loop algorithm,
+which have been implemented on a variety of platforms.
+The OpenAPS heuristic algorithm (implemented on a system on a chip in
+OpenAPS, Android smartphones as AndroidAPS, and iPhone as iAPS/Trio) is
 supported by large real-world studies
 (256) and a multicenter RCT (257). The
 OpenAPS algorithm is the only AID system
-to support unannounced meals. In a single-
-center study of adolescents with type 1
+to support unannounced meals. In a single-center study of adolescents with type 1
 diabetes randomized to AndroidAPS with
 quantitative carbohydrate announcements,
-qualitative announcements, and no an-
-nouncements, TIR was preserved across
+qualitative announcements, and no announcements, TIR was preserved across
 groups (258).
-Loop, an open-source model predic-
-tive control algorithm, is implemented
-on iPhones as an app. Prospective real-
-world data from 558 adults and children
+Loop, an open-source model predictive control algorithm, is implemented
+on iPhones as an app. Prospective real-world data from 558 adults and children
 with type 1 diabetes on this system (255)
 was used to support the FDA clearance
 of a variant called Tidepool Loop (259).
@@ -1967,15 +1544,13 @@ S157
 ©AmericanDiabetesAssociation
 
 Both the Loop and OpenAPS algorithms
-offer direct management of algorithm ag-
-gressiveness through conventional pump
+offer direct management of algorithm aggressiveness through conventional pump
 settings. Therefore, it is advisable that
 health care professionals understand and
 offer support in tuning settings for these
 safe and effective technologies (254). This
 may include, for example, the adjustment
-of basal rates, insulin-to-carbohydrate ra-
-tios, or insulin sensitivity factors. As with
+of basal rates, insulin-to-carbohydrate ratios, or insulin sensitivity factors. As with
 any AID system, a backup insulin treatment
 plan is advisable.
 Digital Health Technology
@@ -1983,32 +1558,22 @@ Recommendation
 7.30 Consider combining technology
 (CGM, insulin pump, and/or diabetes
 apps) with online or virtual coaching to
-improve glycemic outcomes in individu-
-als with diabetes or prediabetes. B
-Increasingly, people are turning to the in-
-ternet for advice, coaching, connection,
+improve glycemic outcomes in individuals with diabetes or prediabetes. B
+Increasingly, people are turning to the internet for advice, coaching, connection,
 and health care. Diabetes, partly because
 it is both common and numeric, lends itself
 to the development of apps and online
-programs. Recommendations for develop-
-ing and implementing a digital diabetes
+programs. Recommendations for developing and implementing a digital diabetes
 clinic have been published (260). The FDA
 approves and monitors clinically validated,
-digital, and usually online health technol-
-ogies intended to treat a medical or psy-
-chological condition; these are known as
+digital, and usually online health technologies intended to treat a medical or psychological condition; these are known as
 digital therapeutics, or “digiceuticals” (fda.
-gov/medical-devices/digital-health-center-
-excellence/device-software-functions-
-including-mobile-medical-applications) (261).
-Other applications, such as those that as-
-sist in displaying or storing data, encourage
+gov/medical-devices/digital-health-centerexcellence/device-software-functionsincluding-mobile-medical-applications) (261).
+Other applications, such as those that assist in displaying or storing data, encourage
 a healthy lifestyle or provide limited clinical
 data support. Therefore, it is possible to
 ﬁnd apps that have been fully reviewed
-and approved by the FDA and others de-
-signed and promoted by people with rela-
-tively little skill or knowledge in the clinical
+and approved by the FDA and others designed and promoted by people with relatively little skill or knowledge in the clinical
 treatment of diabetes. There are insufﬁ-
 cient data to provide recommendations
 forspeciﬁc apps fordiabetes management,
@@ -2019,19 +1584,14 @@ An area of particular importance is that
 of online privacy and security. Established
 cloud-based data aggregator programs,
 such as Tidepool, Glooko, and others, have
-been developed with appropriate data se-
-curity features and are compliant with the
+been developed with appropriate data security features and are compliant with the
 U.S. Health Insurance Portability and
-Accountability Act of 1996. These pro-
-grams can help monitor people with diabe-
-tes and provide access to their health care
+Accountability Act of 1996. These programs can help monitor people with diabetes and provide access to their health care
 teams (262). Consumers should read the
 policy regarding data privacy and sharing
 before entering data into an application
 and learn how they can manage the way
-their data will be used (some programs of-
-fer the ability to share more or less infor-
-mation, such as being part of a registry or
+their data will be used (some programs offer the ability to share more or less information, such as being part of a registry or
 data repository or not).
 Many online programs offer lifestyle
 counseling to achieve weight loss and
@@ -2039,32 +1599,22 @@ increased physical activity (263). Many
 include a health coach and can create
 small groups of similar participants on
 social networks. Some programs aim to
-treat prediabetes and prevent progres-
-sion to diabetes, often following the
+treat prediabetes and prevent progression to diabetes, often following the
 model of the Diabetes Prevention Program
-(264,265). Others assist in improving dia-
-betes outcomes by remotely monitoring
-clinical data (for instance, wireless moni-
-toring of glucose levels, weight, or blood
+(264,265). Others assist in improving dia-betes outcomes by remotely monitoring
+clinical data (for instance, wireless monitoring of glucose levels, weight, or blood
 pressure) and providing feedback and
-coaching (266–271). There are text mes-
-saging approaches that tie into a variety of
+coaching (266–271). There are text messaging approaches that tie into a variety of
 different types of lifestyle and treatment
-programs, which vary in terms of their ef-
-fectiveness (272,273). There are limited
+programs, which vary in terms of their effectiveness (272,273). There are limited
 RCT data for many of these interventions,
-and long-term follow-up is lacking. How-
-ever, in a real-world observational study in
+and long-term follow-up is lacking. However, in a real-world observational study in
 individuals with type 2 diabetes treated
 with basal insulin, oral medications, or no
-medications, the use of a digital health so-
-lution and rtCGM resulted in reductions of
+medications, the use of a digital health solution and rtCGM resulted in reductions of
 GMI and TAR >180 and >250 mg/dL as
-well as an increase in TIR by 15% and par-
-ticipation in a least one engagement activ-
-ity per week (274). Therefore, even with
-limited data, for an individual with diabe-
-tes, opting in to one of these programs can
+well as an increase in TIR by 15% and participation in a least one engagement activity per week (274). Therefore, even with
+limited data, for an individual with diabetes, opting in to one of these programs can
 be helpful in providing support and, for
 many, is an attractive option.
 Inpatient Care
@@ -2074,70 +1624,47 @@ personal CGM, the use of CGM should
 be continued when clinically appropriate
 during hospitalization, with conﬁrmatory
 point-of-care glucose measurements for
-insulin dosing and hypoglycemia assess-
-ment and treatment under an institu-
-tional protocol. B
+insulin dosing and hypoglycemia assessment and treatment under an institutional protocol. B
 7.32 Continue use of insulin pump or
-AIDinpeoplewithdiabeteswhoarehos-
-pitalized when clinically appropriate,
+AIDinpeoplewithdiabeteswhoarehospitalized when clinically appropriate,
 with conﬁrmatory point-of-care blood
 glucose measurements for insulin dose
 decisions and hypoglycemia assessment
 and treatment. This is contingent upon
-availability of necessary supplies, re-
-sources, and training, ongoing compe-
-tency assessments, and implementation
-of institutional diabetes technology pro-
-tocols. C
+availability of necessary supplies, resources, and training, ongoing competency assessments, and implementation
+of institutional diabetes technology protocols. C
 Individuals who are comfortable using
 their diabetes devices, such as insulin
 pumps and CGM, should be allowed to
 use them in an inpatient setting if they
-are well enough to take care of the de-
-vices and have brought the necessary
-supplies (273,275–278). People with di-
-abetes who are familiar with treating
-their own glucose levels can often ad-
-just insulin doses more knowledgeably
-than inpatient staff who do not person-
-ally know the individual or their manage-
-ment style. It is crucial that, when people
+are well enough to take care of the devices and have brought the necessary
+supplies (273,275–278). People with diabetes who are familiar with treating
+their own glucose levels can often adjust insulin doses more knowledgeably
+than inpatient staff who do not personally know the individual or their management style. It is crucial that, when people
 with diabetes in the inpatient setting need
 to temporarily disconnect or interrupt
 their device use for a procedure or imaging
 studies, etc., the care team is particularly
 careful to not discard these devices or stop
-their use without ensuring that an alter-
-nate method of insulin delivery has been
-initiated, if these are insulin delivery de-
-vices, and to ensure that close glucose
+their use without ensuring that an alternate method of insulin delivery has been
+initiated, if these are insulin delivery devices, and to ensure that close glucose
 monitoring is continued by ﬁnger stick.
 Therefore, it is particularly important that
-the use of diabetes devices while in the in-
-patient setting should occur based on the
-hospital’s policies for diabetes manage-
-ment and use of diabetes technology, and
+the use of diabetes devices while in the inpatient setting should occur based on the
+hospital’s policies for diabetes management and use of diabetes technology, and
 there should be supervision to ensure that
 the individual is achieving and maintaining
-glycemic goals during acute illness in a hos-
-pitalized setting where factors such as infec-
-tion, certain medications, immobility, and
-changes in nutrition can affect insulin sensi-
-tivity and the insulin response (279–281).
+glycemic goals during acute illness in a hospitalized setting where factors such as infection, certain medications, immobility, and
+changes in nutrition can affect insulin sensitivity and the insulin response (279–281).
 With the advent of the coronavirus
-disease 2019 pandemic, the FDA exer-
-cised enforcement discretion by allowing
-CGM device use temporarily in the hospi-
-tal for patient monitoring (282). This ap-
-proach has been taken to reduce the use
+disease 2019 pandemic, the FDA exercised enforcement discretion by allowing
+CGM device use temporarily in the hospital for patient monitoring (282). This approach has been taken to reduce the use
 of personal protective equipment and
 more closely monitor patients so that
 health care personnel do not have to go
 into a patient room solely to measure a
 glucose level (283–286). Studies have
-been published assessing the effective-
-ness of this approach, which may ulti-
-mately lead to the approved use of CGM
+been published assessing the effectiveness of this approach, which may ultimately lead to the approved use of CGM
 S158
 Diabetes Technology
 Diabetes Care Volume 48, Supplement 1, January 2025
@@ -2145,14 +1672,10 @@ Diabetes Care Volume 48, Supplement 1, January 2025
 
 for monitoring hospitalized individuals
 (277,286–295). When used in the setting
-of a clinical trial or when clinical circum-
-stances (such as during a shortage of per-
-sonal protective equipment) require it,
+of a clinical trial or when clinical circumstances (such as during a shortage of personal protective equipment) require it,
 CGM can be used to manage hospitalized
-individuals in conjunction with BGM. Point-
-of-care BGM remains the approved
-method for glucose monitoring in hos-
-pitals, especially for dosing insulin and
+individuals in conjunction with BGM. Point-of-care BGM remains the approved
+method for glucose monitoring in hospitals, especially for dosing insulin and
 treating hypoglycemia. Similarly, data
 are emerging on the inpatient use of AID
 systems and their challenges (277,296,
@@ -2160,26 +1683,18 @@ systems and their challenges (277,296,
 16, “Diabetes Care in the Hospital.”
 The Future
 The pace of development in diabetes
-technology is extremely rapid. New ap-
-proaches and tools are available each
+technology is extremely rapid. New approaches and tools are available each
 year. It is difﬁcult for research to keep up
-with these advances, because newer ver-
-sions of the devices and digital solutions
+with these advances, because newer versions of the devices and digital solutions
 are already on the market by the time a
 study is completed. The most important
 component in all these systems is the
-person with diabetes. Technology selec-
-tion must be appropriate for the individ-
-ual. Simply having a device or application
-does not change outcomes unless the hu-
-man being engages with it to create posi-
-tive health beneﬁts. This underscores the
+person with diabetes. Technology selection must be appropriate for the individual. Simply having a device or application
+does not change outcomes unless the human being engages with it to create positive health beneﬁts. This underscores the
 need for the health care team to assist
-people with diabetes in device and pro-
-gram selection and to support their use
+people with diabetes in device and program selection and to support their use
 through ongoing education and training.
-Expectations must be tempered by real-
-ity—we do not yet have technology that
+Expectations must be tempered by reality—we do not yet have technology that
 completely eliminates the self-care tasks
 necessary for managing diabetes, but the
 tools described in this section can make it
@@ -2225,8 +1740,7 @@ and public insurance. Pediatr Diabetes 2020;21:
 8. Aronson R, Brown RE, Chu L, et al. IMpact of
 ﬂash glucose Monitoring in pEople with type 2
 Diabetes Inadequately controlled with non-insulin
-Antihyperglycaemic ThErapy (IMMEDIATE): a ran-
-domized controlled trial. Diabetes Obes Metab
+Antihyperglycaemic ThErapy (IMMEDIATE): a randomized controlled trial. Diabetes Obes Metab
 2023;25:1024–1031
 9. Leelarathna L, Evans ML, Neupane S, et al.;
 FLASH-UK Trial Study Group. Intermittently scanned
@@ -2250,8 +1764,7 @@ effect of closed-loop glucose control on C-peptide
 secretion in youth with newly diagnosed type 1
 diabetes: the CLOuD RCT. Efﬁcacy Mech Eval
 2024;11:8
-14. Karakus KE, Akturk HK, Alonso GT, Snell-
-Bergeon JK, Shah VN. Association between diabetes
+14. Karakus KE, Akturk HK, Alonso GT, Snell-Bergeon JK, Shah VN. Association between diabetes
 technology use and glycemic outcomes in adults
 with type 1 diabetes over a decade. Diabetes Care
 2023;46:1646–1651
@@ -2279,8 +1792,7 @@ patients and providers. J Diabetes Sci Technol
 Investigation of the accuracy of 18 marketed blood
 glucose monitors. DiabetesCare 2018;41:1681–1688
 20. Pleus S, Ulbrich S, Zschornack E, Kamann S,
-Haug C, Freckmann G. Documentation of skin-
-related issues associated with continuous glucose
+Haug C, Freckmann G. Documentation of skinrelated issues associated with continuous glucose
 monitoring use in the scientiﬁc literature. Diabetes
 Technol Ther 2019;21:538–545
 21. Grady M, Lamps G, Shemain A, Cameron H,
@@ -2300,8 +1812,7 @@ application of more blood to the same test
 strip. Expert Rev Med Devices 2020;17:75–82
 24. Miller KM, Beck RW, Bergenstal RM, et al.;
 T1D Exchange Clinic Network. Evidence of a
-strong association between frequency of self-
-monitoring of blood glucose and hemoglobin A1c
+strong association between frequency of self-monitoring of blood glucose and hemoglobin A1c
 levels in T1D exchange clinic registry participants.
 Diabetes Care 2013;36:2009–2014
 25. Grant RW, Huang ES,Wexler DJ, et al. Patients
@@ -2313,8 +1824,7 @@ Patient satisfaction with a new, high accuracy
 blood glucose meter that provides personalized
 guidance, insight, and encouragement. J Diabetes
 Sci Technol 2020;14:318–323
-27. Shaw RJ, Yang Q, Barnes A, et al. Self-
-monitoring diabetes with multiple mobile health
+27. Shaw RJ, Yang Q, Barnes A, et al. Self-monitoring diabetes with multiple mobile health
 devices. J Am Med Inform Assoc 2020;27:667–676
 28. Gellad WF, Zhao X, Thorpe CT, Mor MK,
 Good CB, Fine MJ. Dual use of Department of
@@ -2355,8 +1865,7 @@ S159
 diabetes improved HbA1c by 0.25%. Ann Intern
 Med 2012;156:JC6–12
 35. Mannucci E, Antenore A, Giorgino F, Scavini
-M. Effects of structured versus unstructured self-
-monitoring of blood glucose on glucose control in
+M. Effects of structured versus unstructured self-monitoring of blood glucose on glucose control in
 patients with non-insulin-treated type 2 diabetes:
 a meta-analysis of randomized controlled trials. J
 Diabetes Sci Technol 2018;12:183–189
@@ -2402,8 +1911,7 @@ scanning and better glycemic control compared to
 worldwide data. Diabetes Technol Ther 2021;23:
 577–585
 44. Aleppo G, Ruedy KJ, Riddlesworth TD, et al.;
-REPLACE-BG Study Group. REPLACE-BG: a random-
-ized trial comparing continuous glucose monitoring
+REPLACE-BG Study Group. REPLACE-BG: a randomized trial comparing continuous glucose monitoring
 with and without routine blood glucose monitoring
 in adults with well-controlled type 1 diabetes.
 Diabetes Care 2017;40:538–545
@@ -2420,9 +1928,7 @@ monitoring. J Diabetes Sci Technol 2024:19322
 47. Medtronic. Medtronic announces FDA approval
 of Simplera CGM and global partnership with Abbott.
 Accessed 16 August 2024. Available from https://
-news.medtronic.com/2024-08-07-Medtronic-
-announces-FDA-approval-of-Simplera-TM-CGM-
-and-global-partnership-with-Abbott
+news.medtronic.com/2024-08-07-Medtronicannounces-FDA-approval-of-Simplera-TM-CGMand-global-partnership-with-Abbott
 48. Laffel LM, Kanapka LG, Beck RW, et al.;
 CDE10. Effect of continuous glucose monitoring
 on glycemic control in adolescents and young
@@ -2470,14 +1976,12 @@ Beneﬁt of continuous glucose monitoring in reducing
 hypoglycemia is sustained through 12 months of use
 among older adults with type 1 diabetes. Diabetes
 TechnolTher 2022;24:424–434
-57. Bao S, Bailey R, Calhoun P, Beck RW. Effective-
-ness of continuous glucose monitoring in older
+57. Bao S, Bailey R, Calhoun P, Beck RW. Effectiveness of continuous glucose monitoring in older
 adults with type 2 diabetes treated with basal
 insulin. Diabetes Technol Ther 2022;24:299–306
 58. Van Name MA, Kanapka LG, DiMeglio LA,
 et al. Long-term continuous glucose monitor use
-in very young children with type 1 diabetes: one-
-year results from the SENCE study. J Diabetes Sci
+in very young children with type 1 diabetes: one-year results from the SENCE study. J Diabetes Sci
 Technol 2023;17:976–987
 59. Beck RW, Riddlesworth TD, Ruedy K, et al.;
 DIAMOND Study Group. Continuous glucose
@@ -2501,8 +2005,7 @@ diabetes: results of a pilot randomized controlled
 trial. Diabetes Ther 2021;12:2089–2099
 63. Jancev M, Vissers TACM, Visseren FLJ, et al.
 Continuous glucose monitoring in adults with
-type 2 diabetes: a systematic review and meta-
-analysis. Diabetologia 2024;67:798–810
+type 2 diabetes: a systematic review and meta-analysis. Diabetologia 2024;67:798–810
 64. Manfredo J, Lin T, Gupta R, et al. Short-term
 use of CGM in youth onset type 2 diabetes is
 associated with behavioral modiﬁcations. Front
@@ -2513,8 +2016,7 @@ monitoring in adolescents and young adults with
 type 2 diabetes can improve quality of life. J
 Diabetes Sci Technol 2024;18:911–919
 66. Ferreira ROM, Trevisan T, Pasqualotto E, et al.
-Continuous glucose monitoring systems in noninsulin-
-treated people with type 2 diabetes: a systematic
+Continuous glucose monitoring systems in noninsulin-treated people with type 2 diabetes: a systematic
 review and meta-analysis of randomized controlled
 trials.DiabetesTechnolTher2024;26:252–262
 67. Moon SJ, Kim K-S, Lee WJ, Lee MY, Vigersky
@@ -2531,9 +2033,7 @@ trial. Lancet 2016;388:2254–2263
 69. Haak T, Hanaire H, Ajjan R, Hermanns N,
 Riveline J-P, Rayman G. Flash glucose-sensing
 technology as a replacement for blood glucose
-monitoring for the management of insulin-
-treated type 2 diabetes: a multicenter, open-
-label randomized controlled trial. Diabetes Ther
+monitoring for the management of insulin-treated type 2 diabetes: a multicenter, open-label randomized controlled trial. Diabetes Ther
 2017;8:55–73
 70. Yaron M, Roitman E, Aharon-Hananel G, et al.
 Effect of ﬂash glucose monitoring technology on
@@ -2559,8 +2059,7 @@ Res Care 2020;8:e001115
 74. Hayase A, Onoue T, Kobayashi T, et al.
 Improved glycemic control after the use of ﬂash
 glucose monitoring accompanied by improved
-treatment satisfaction in patients with non-insulin-
-treated type 2 diabetes: a post-hoc analysis of a
+treatment satisfaction in patients with non-insulin-treated type 2 diabetes: a post-hoc analysis of a
 randomized controlled trial. Prim Care Diabetes
 2023;17:575–580
 75. Deshmukh H, Wilmot EG, Gregory R, et al.
@@ -2641,8 +2140,7 @@ retrospective cohort study. Adv Ther 2023;40:
 87. Karter AJ, Parker MM, Moffet HH, Gilliam LK,
 Dlott R. Association of real-time continuous glucose
 monitoring with glycemic control and acute
-metabolic events among patients with insulin-
-treated diabetes. JAMA 2021;325:2273–2284
+metabolic events among patients with insulin-treated diabetes. JAMA 2021;325:2273–2284
 88. Layne JE, Jepson LH, Carite AM, Parkin CG,
 Bergenstal RM. Long-term improvements in
 glycemic control with Dexcom CGM use in adults
@@ -2653,13 +2151,11 @@ print]. DOI: 10.1089/dia.2024.0197
 E, Anantharaja S, Oliver N. A randomized controlled
 pilot study of continuous glucose monitoring and
 ﬂash glucose monitoring in people with type 1
-diabetes and impaired awareness of hypoglyca-
-emia. Diabet Med 2018;35:483–490
+diabetes and impaired awareness of hypoglycaemia. Diabet Med 2018;35:483–490
 90. Haskova A, Radovnicka L, Petruzelkova L,
 et al. Real-time CGM is superior to ﬂash glucose
 monitoring for glucose control in type 1 diabetes:
-the CORRIDA randomized controlled trial. Dia-
-betes Care 2020;43:2744–2750
+the CORRIDA randomized controlled trial. Dia-betes Care 2020;43:2744–2750
 91. Sandig D, Grimsmann J, Reinauer C, et al.
 Continuous glucose monitoring in adults with type 1
 diabetes: real-world data from the German/
@@ -2716,8 +2212,7 @@ PMN/K213919
 103. Feig DS, Donovan LE, Corcoy R, et al.;
 CONCEPTT Collaborative Group. Continuous glucose
 monitoring in pregnant women with type 1 diabetes
-(CONCEPTT): a multicentre international randomi-
-sed controlled trial. Lancet 2017;390:2347–2359
+(CONCEPTT): a multicentre international randomised controlled trial. Lancet 2017;390:2347–2359
 104. Kristensen K, €Ogge LE, Sengpiel V, et al.
 Continuous glucose monitoring in pregnant
 women with type 1 diabetes: an observational
@@ -2822,8 +2317,7 @@ studies. J Diabetes Sci Technol 2020;14:328–337
 Allergic contact dermatitis in pediatric patients
 with type 1 diabetes: an emerging issue. Diabetes
 Res Clin Pract 2020;162:108089
-125. Oppel E, Kamann S, Heinemann L, Reichl F-
-X, H€ogg C. The implanted glucose monitoring
+125. Oppel E, Kamann S, Heinemann L, Reichl FX, H€ogg C. The implanted glucose monitoring
 system Eversense: an alternative for diabetes
 patients with isobornyl acrylate allergy. Contact
 Dermatitis 2020;82:101–104
@@ -2852,8 +2346,7 @@ administration. Diabetes Technol Ther 2021;23:
 131. Szmuilowicz ED, Aleppo G. Interferent effect
 of hydroxyurea on continuous glucose monitoring.
 Diabetes Care 2021;44:e89–e90
-132. Pf€utzner A, Jensch H, Cardinal C, Srikantha-
-moorthy G, Riehn E,Thome N. Laboratory protocol
+132. Pf€utzner A, Jensch H, Cardinal C, Srikanthamoorthy G, Riehn E,Thome N. Laboratory protocol
 and pilot results for dynamic interference testing of
 continuous glucose monitoring sensors. J Diabetes
 Sci Technol 2022;18:59–65
@@ -2906,11 +2399,8 @@ differences. Eur Endocrinol 2018;14:47–51
 141. Frid AH, Kreugel G, Grassi G, et al. New
 insulin delivery recommendations. Mayo Clin
 Proc 2016;91:1231–1255
-142. Lasalvia P, Barahona-Correa JE, Romero-
-Alvernia DM, et al. Pen devices for insulin self-
-administration compared with needle and vial:
-systematic review of the literature and meta-
-analysis. J Diabetes Sci Technol 2016;10:959–966
+142. Lasalvia P, Barahona-Correa JE, RomeroAlvernia DM, et al. Pen devices for insulin self-administration compared with needle and vial:
+systematic review of the literature and meta-analysis. J Diabetes Sci Technol 2016;10:959–966
 143. Slabaugh SL, Bouchard JR, Li Y, Baltz JC,
 Meah YA, Moretz DC. Characteristics relating to
 adherence and persistence to basal insulin
@@ -2962,8 +2452,7 @@ Care 2024;47:1682–1687
 preferences for connected insulin pens: a discrete
 choice experiment among patients with type 1 and
 type 2 diabetes. Patient 2023;16:127–138
-154. Gomez-Peralta F, Abreu C, Fernandez-
-Rubio E, et al. Efﬁcacy of a connected insulin pen
+154. Gomez-Peralta F, Abreu C, FernandezRubio E, et al. Efﬁcacy of a connected insulin pen
 cap
 in
 people
@@ -3002,8 +2491,7 @@ insulin management in patients with type 2
 diabetes: a multicentre, randomised controlled
 trial. Lancet 2019;393:1138–1148
 161. Schneider JE, Parikh A, Stojanovic I. Impact
-of a novel insulin management service on non-
-insulin pharmaceutical expenses. J Health Econ
+of a novel insulin management service on non-insulin pharmaceutical expenses. J Health Econ
 Outcomes Res 2018;6:53–62
 162. Huckvale K, Adomaviciute S, Prieto JT, Leow
 MK-S, Car J. Smartphone apps for calculating
@@ -3012,8 +2500,7 @@ insulin dose: a systematic assessment. BMC Med
 163. Yeh H-C, Brown TT, Maruthur N, et al.
 Comparative effectiveness and safety of methods
 of insulin delivery and glucose monitoring for
-diabetes mellitus: a systematic review and meta-
-analysis. Ann Intern Med 2012;157:336–347
+diabetes mellitus: a systematic review and meta-analysis. Ann Intern Med 2012;157:336–347
 164. Aleppo G, DeSalvo DJ, Lauand F, et al.
 Improvements in glycemic outcomes in 4738
 children, adolescents, and adults with type 1
@@ -3058,8 +2545,7 @@ practice guideline. J Clin Endocrinol Metab
 2016;101:3922–3937
 170. Gill M, Chhabra H, Shah M, Zhu C, Grunberger
 G. C-peptide and beta-cell autoantibody testing prior
-to initiating continuous subcutaneous insulin in-
-fusion pump therapy did not improve utilization or
+to initiating continuous subcutaneous insulin infusion pump therapy did not improve utilization or
 medical costs among older adults with diabetes
 mellitus. Endocr Pract 2018;24:634–645
 171. Vigersky RA, Huang S, Cordero TL, et al.;
@@ -3120,14 +2606,11 @@ Diabetologia 2016;59:87–91
 181. Jeitler K, Horvath K, Berghold A, et al.
 Continuous subcutaneous insulin infusion versus
 multiple daily insulin injections in patients with
-diabetes mellitus: systematic review and meta-
-analysis. Diabetologia 2008;51:941–951
+diabetes mellitus: systematic review and meta-analysis. Diabetologia 2008;51:941–951
 182. Karges B, Schwandt A, Heidtmann B, et al.
 Association of insulin pump therapy vs insulin
-injection therapy with severe hypoglycemia, keto-
-acidosis, and glycemic control among children,
-adolescents, and young adults with type 1 dia-
-betes. JAMA 2017;318:1358–1366
+injection therapy with severe hypoglycemia, ketoacidosis, and glycemic control among children,
+adolescents, and young adults with type 1 dia-betes. JAMA 2017;318:1358–1366
 183. Haynes A, Hermann JM, Miller KM, et al.;
 T1D Exchange,WACDD and DPV Registries. Severe
 hypoglycemia rates are not associated with HbA1c:
@@ -3135,8 +2618,7 @@ a cross-sectional analysis of 3 contemporary
 pediatric diabetes registry databases. Pediatr
 Diabetes 2017;18:643–650
 184. Pickup JC, Sutton AJ. Severe hypoglycaemia
-and glycaemic control in type 1 diabetes: meta-
-analysis
+and glycaemic control in type 1 diabetes: meta-analysis
 of multiple
 daily insulin injections
 compared with continuous subcutaneous insulin
@@ -3156,8 +2638,7 @@ comparison with 49,859pediatricpatientswithtype1
 diabetes from England, Wales, the U.S., Austria, and
 Germany.DiabetesCare2015;38:1876–1882
 187. Opipari-Arrigan L, Fredericks EM, Burkhart
-N, Dale L, Hodge M, Foster C. Continuous subcuta-
-neous insulin infusion beneﬁts quality of life in
+N, Dale L, Hodge M, Foster C. Continuous subcutaneous insulin infusion beneﬁts quality of life in
 preschool-age children with type 1 diabetes mellitus.
 Pediatr Diabetes 2007;8:377–383
 188. Sundberg F, Barnard K, Cato A, et al. ISPAD
@@ -3174,12 +2655,10 @@ in adults, adolescents, and children with type 1
 diabetes in an at-home randomized crossover
 study: results of the PROLOG trial. Diabetes Care
 2018;41:2155–2161
-191. Wood MA, Shulman DI, Forlenza GP, et al. In-
-clinic evaluation of the MiniMed 670G system
+191. Wood MA, Shulman DI, Forlenza GP, et al. Inclinic evaluation of the MiniMed 670G system
 “suspend before low” feature in children with type 1
 diabetes. Diabetes Technol Ther 2018;20:731–737
-192. Beato-Vıbora PI, Quiros-Lopez C, Lazaro-
-Martın L, et al. Impact of sensor-augmented pump
+192. Beato-Vıbora PI, Quiros-Lopez C, LazaroMartın L, et al. Impact of sensor-augmented pump
 therapy with predictive low-glucose suspend
 function on glycemic control and patient satisfaction
 in adults and children with type 1 diabetes. Diabetes
@@ -3212,20 +2691,16 @@ GP, et al. Performance of the Omnipod personalized
 model predictive control algorithm with meal bolus
 challenges in adults with type 1 diabetes. Diabetes
 Technol Ther 2018;20:585–595
-199. Renard E, Tubiana-RuﬁN, Bonnemaison-
-Gilbert E, et al. Closed-loop driven by control-to-
-range
+199. Renard E, Tubiana-RuﬁN, BonnemaisonGilbert E, et al. Closed-loop driven by control-torange
 algorithm
 outperforms
-threshold-low-
-glucose-suspend insulin delivery on glucose
+threshold-low-glucose-suspend insulin delivery on glucose
 control albeit not on nocturnal hypoglycaemia in
 prepubertal patients with type 1 diabetes in a
 supervised hotel setting. Diabetes Obes Metab
 2019;21:183–187
 200. Forlenza GP, Ekhlaspour L, Breton M, et al.
-Successful at-home use of the Tandem Control-
-IQ artiﬁcial pancreas system in young children
+Successful at-home use of the Tandem Control-IQ artiﬁcial pancreas system in young children
 during a randomized controlled trial. Diabetes
 Technol Ther 2019;21:159–169
 201. Anderson SM, Buckingham BA, Breton MD,
@@ -3238,8 +2713,7 @@ DR, et al. Safety evaluation of the MiniMed 670G
 system in children 7-13 years of age with type 1
 diabetes. Diabetes Technol Ther 2019;21:11–19
 203. Karageorgiou V, Papaioannou TG, Bellos I,
-et al. Effectiveness of artiﬁcial pancreas in the non-
-adult population: a systematic review and network
+et al. Effectiveness of artiﬁcial pancreas in the nonadult population: a systematic review and network
 meta-analysis. Metabolism 2019;90:20–30
 204. Wadwa RP, Reed ZW, Buckingham BA,
 et al.; PEDAP Trial Study Group. Trial of hybrid
@@ -3275,15 +2749,13 @@ free-living conditions. Diabetes Technol Ther
 2020;22:174–184
 210. Lal RA, Basina M, Maahs DM, Hood K,
 Buckingham B, Wilson DM. One year clinical
-experience of the ﬁrst commercial hybrid closed-
-loop system. Diabetes Care 2019;42:2190–2196
+experience of the ﬁrst commercial hybrid closed-loop system. Diabetes Care 2019;42:2190–2196
 211. Kovatchev B, Anderson SM, Raghinaru D,
 et al.; iDCL Study Group. Randomized controlled
 trial of mobile closed-loop control. Diabetes Care
 2020;43:607–615
 212. Beck RW, Russell SJ, Damiano ER, et al. A
-multicenter randomized trial evaluating fast-
-acting insulin aspart in the bionic pancreas in
+multicenter randomized trial evaluating fast-acting insulin aspart in the bionic pancreas in
 adults with type 1 diabetes. Diabetes Technol
 Ther 2022;24:681–696
 213. Messer LH, Buckingham BA, Cogen F, et al.
@@ -3318,8 +2790,7 @@ adults and youth with type 1 diabetes. Diabetes
 Technol Ther 2022;24:726–736
 218. Ekhlaspour L, Raghinaru D, Forlenza GP, et al.
 Outcomes in pump- and CGM-baseline use
-subgroups in the international diabetes closed-
-loop trial. J Diabetes Sci Technol 2023;17:935–942
+subgroups in the international diabetes closed-loop trial. J Diabetes Sci Technol 2023;17:935–942
 219. Sherr JL, Cengiz E, Palerm CC, et al. Reduced
 hypoglycemia and increased time in target using
 closed-loop insulin delivery during nights with or
@@ -3360,8 +2831,7 @@ Technol Ther 2024;26:66–75
 227. Considine EG, Sherr JL. Real-world evidence
 of automated insulin delivery system use. Diabetes
 Technol Ther 2024;26:53–65
-228. Forlenza GP, DeSalvo DJ, Aleppo G, et al. Real-
-world evidence of Omnipod 5 automated insulin
+228. Forlenza GP, DeSalvo DJ, Aleppo G, et al. Real-world evidence of Omnipod 5 automated insulin
 delivery system use in 69,902 people with type 1
 diabetes. Diabetes Technol Ther 2024;26:514–525
 229. Amigo J, Ortiz-Zu~niga A, de Urbina AMO,
@@ -3372,8 +2842,7 @@ neuropsychological tests in the real world.
 Diabetes Res Clin Pract 2023;201:110730
 230. Chico A, Navas de Solıs S, Lainez M, Rius F,
 Cuesta M. Efﬁcacy, safety, and satisfaction with
-the Accu-Chek Insight with Diabeloop closed-
-loop system in subjects with type 1 diabetes: a
+the Accu-Chek Insight with Diabeloop closed-loop system in subjects with type 1 diabetes: a
 multicenter real-world study. Diabetes Technol
 Ther 2023;25:242–249
 231. Benhamou P-Y, Adenis A, Lebbad H, et al.
@@ -3382,8 +2851,7 @@ closed-loop system: data from 3706 adult users
 with type 1 diabetes in Germany. Diabetes Obes
 Metab 2023;25:1607–1613
 232. Benhamou P-Y, Adenis A, Lablanche S, et al.
-First generation of a modular interoperable closed-
-loop system for automated insulin delivery in
+First generation of a modular interoperable closed-loop system for automated insulin delivery in
 patients with type 1 diabetes: lessons from trials
 and real-life data. J Diabetes Sci Technol 2023;17:
 1433–1439
@@ -3392,8 +2860,7 @@ meta-analysis of randomized trial outcomes for
 the t:slim X2 Insulin pump with Control-IQ
 technology in youth and adults from age 2 to 72.
 Diabetes Technol Ther 2023;25:329–342
-234. Grassi B, Gomez AM, Calliari LE, et al. Real-
-world
+234. Grassi B, Gomez AM, Calliari LE, et al. Real-world
 performance
 of
 the
@@ -3419,8 +2886,7 @@ therapy versus sensor-augmented pump therapy in
 pregnancy. Diabetes Technol Ther 2024;26:547–555
 238. King J, Buschur E, Snell-Bergeon J, et al.
 Glycemic variability in pregnant individuals using
-assisted hybrid closed-loop therapy versus sensor-
-augmented pump therapy. J Diabetes Sci Technol
+assisted hybrid closed-loop therapy versus sensor-augmented pump therapy. J Diabetes Sci Technol
 2024;18:1260–1262 19322968241260050
 239. Benhalima K, Beunen K,Van Wilder N, et al.
 Comparing advanced hybrid closed loop therapy
@@ -3500,8 +2966,7 @@ insulin injections for patients with uncontrolled
 type 2 diabetes mellitus. J Diabetes Sci Technol
 2015;9:1111–1116
 253. Bergenstal RM, Peyrot M, Dreon DM, et al.;
-Calibra Study Group. Implementation of basal-
-bolus therapy in type 2 diabetes: a randomized
+Calibra Study Group. Implementation of basal-bolus therapy in type 2 diabetes: a randomized
 controlled trial comparing bolus insulin delivery
 using an insulin patch with an insulin pen.
 Diabetes Technol Ther 2019;21:273–285
@@ -3510,8 +2975,7 @@ OPEN
 International
 Healthcare
 Professional
-Network and OPEN Legal Advisory Group. Open-
-source automated insulin delivery: international
+Network and OPEN Legal Advisory Group. Open-source automated insulin delivery: international
 consensus statement and practical guidance for
 health-care professionals. Lancet Diabetes Endocrinol
 2022;10:58–74
@@ -3538,14 +3002,12 @@ regulatory clearance of an open-source automated
 insulin delivery algorithm. J Diabetes Sci Technol
 2023;17:1139–1141
 260. Phillip M, Bergenstal RM, Close KL, et al.The
-digital/virtual diabetes clinic: the future is now-
-recommendations from an international panel on
+digital/virtual diabetes clinic: the future is nowrecommendations from an international panel on
 diabetes digital technologies introduction. Diabetes
 Technol Ther 2021;23:146–154
 261. Fleming GA, Petrie JR, Bergenstal RM, Holl
 RW, Peters AL, Heinemann L. Diabetes digital app
-technology: beneﬁts, challenges, and recommen-
-dations. A consensus report by the European
+technology: beneﬁts, challenges, and recommendations. A consensus report by the European
 Association for the Study of Diabetes (EASD) and
 the American Diabetes Association (ADA) Diabetes
 Technology Working Group. Diabetes Care 2020;43:
@@ -3556,8 +3018,7 @@ the collection, integration, and visualization of
 diabetes device data by health care providers
 in a multidisciplinary pediatric setting. Diabetes
 Technol Ther 2018;20:806–816
-263. Chao DY, Lin TM, Ma W-Y. Enhanced self-
-efﬁcacy and behavioral changes among patients
+263. Chao DY, Lin TM, Ma W-Y. Enhanced self-efﬁcacy and behavioral changes among patients
 with diabetes: cloud-based mobile health platform
 and mobile app service. JMIR Diabetes 2019;4:
 e11017
@@ -3571,8 +3032,7 @@ Diabetes Technol Ther 2019;21:S79–S94
 266. €Oberg U, Isaksson U, Jutterstr€om L, Orre CJ,
 H€ornsten Å. Perceptions of persons with type 2
 diabetes treated in swedish primary health care:
-qualitative study on using eHealth services for self-
-management support. JMIR Diabetes 2018;3:e7
+qualitative study on using eHealth services for self-management support. JMIR Diabetes 2018;3:e7
 267. Bollyky JB, Bravata D,Yang J,Williamson M,
 Schneider J. Remote lifestyle coaching plus a
 connected glucose meter with certiﬁed diabetes
@@ -3592,8 +3052,7 @@ type 2 diabetes clinic using continuous glucose
 monitoring and endocrinology visits. J Diabetes
 Sci Technol 2020;14:908–911
 270. Yang Y, Lee EY, Kim H-S, Lee S-H, Yoon K-H,
-Cho J-H. Effect of a mobile phone-based glucose-
-monitoring and feedback system for type 2
+Cho J-H. Effect of a mobile phone-based glucosemonitoring and feedback system for type 2
 diabetes management in multiple primary care
 clinic settings: cluster randomized controlled
 trial. JMIR Mhealth Uhealth 2020;8:e16266
@@ -3605,8 +3064,7 @@ DE, Volkening
 LK,
 Butler
 DA,
-Wasserman RM, Anderson BJ, Laffel LM. Text-
-message
+Wasserman RM, Anderson BJ, Laffel LM. Textmessage
 responsiveness
 to
 blood
@@ -3614,15 +3072,11 @@ glucose
 monitoring reminders is associated with HbA1c
 beneﬁt in teenagers with type 1 diabetes.
 Diabet Med 2019;36:600–605
-273. Shen Y, Wang F, Zhang X, et al. Effective-
-ness of internet-based interventions on glycemic
-control in patients with type 2 diabetes: meta-
-analysis of randomized controlled trials. J Med
+273. Shen Y, Wang F, Zhang X, et al. Effectiveness of internet-based interventions on glycemic
+control in patients with type 2 diabetes: meta-analysis of randomized controlled trials. J Med
 Internet Res 2018;20:e172
 274. Kumbara AB, Iyer AK, Green CR, et al. Impact
-of a combined continuous glucose monitoring-
-digital health solution on glucose metrics and self-
-management behavior for adults with type 2
+of a combined continuous glucose monitoringdigital health solution on glucose metrics and self-management behavior for adults with type 2
 diabetes: real-world, observational study. JMIR
 Diabetes 2023;8:e47638
 275. Umpierrez
@@ -3671,8 +3125,7 @@ Monitoring During the Coronavirus Disease 2019
 2020. Accessed 15 August 2024. Available from
 https://www.fda.gov/media/136290/download
 283. Davis GM, Faulds E, Walker T, et al. Remote
-continuous glucose monitoring with a compu-
-terized insulin infusion protocol for critically ill
+continuous glucose monitoring with a computerized insulin infusion protocol for critically ill
 patients in a COVID-19 medical ICU: proof of
 concept. Diabetes Care 2021;44:1055–1058
 284. Sadhu AR, Serrano IA, Xu J, et al. Continuous
@@ -3754,22 +3207,16 @@ Attitudes and behaviors with diabetes technology
 use in the hospital: multicenter survey study in the
 United States. Diabetes Technol Ther 2023;25:
 39–49
-298. U.S. Food and Drug Administration. Self-
-Monitoring Blood Glucose Test Systems for Over-
-the-Counter Use. Guidance for Industry and Food
+298. U.S. Food and Drug Administration. Self-Monitoring Blood Glucose Test Systems for Over-the-Counter Use. Guidance for Industry and Food
 and Drug Administration Staff, September 2020.
 Accessed 19 August 2024. Available from https://
-www.fda.gov/regulatory-information/search-fda-
-guidance-documents/self-monitoring-blood-
-glucose-test-systems-over-counter-use
+www.fda.gov/regulatory-information/search-fda-guidance-documents/self-monitoring-blood-glucose-test-systems-over-counter-use
 299. U.S. Food and Drug Administration. Blood
 Glucose Monitoring Test Systems for Prescription
 Point-of-Care Use: Guidance for Industry and
 Food and Drug Administration Staff, September
 2020. Accessed 15 Aug 2024. Available from
-https://www.fda.gov/regulatory-information/search-
-fda-guidance-documents/blood-glucose-monitoring-
-test-systems-prescription-point-care-use
+https://www.fda.gov/regulatory-information/search-fda-guidance-documents/blood-glucose-monitoringtest-systems-prescription-point-care-use
 300. Pardo S, Simmons DA. The quantitative
 relationship
 between
@@ -3777,8 +3224,7 @@ ISO
 15197
 accuracy
 criteria and mean absolute relative difference
-(MARD) in the evaluation of analytical per-
-formance of self-monitoring of blood glucose
+(MARD) in the evaluation of analytical performance of self-monitoring of blood glucose
 (SMBG) systems. J Diabetes Sci Technol 2016;10:
 1182–1187
 S166

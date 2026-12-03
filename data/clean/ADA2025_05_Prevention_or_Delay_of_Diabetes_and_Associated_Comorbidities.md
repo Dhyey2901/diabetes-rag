@@ -5,10 +5,8 @@ in Diabetes—2025
 Diabetes Care 2025;48(Suppl. 1):S50–S58 | https://doi.org/10.2337/dc25-S003
 American Diabetes Association
 Professional Practice Committee*
-The American Diabetes Association (ADA) “Standards of Care in Diabetes” in-
-cludes the ADA’s current clinical practice recommendations and is intended to
-provide the components of diabetes care, general treatment goals and guide-
-lines, and tools to evaluate quality of care. Members of the ADA Professional
+The American Diabetes Association (ADA) “Standards of Care in Diabetes” includes the ADA’s current clinical practice recommendations and is intended to
+provide the components of diabetes care, general treatment goals and guidelines, and tools to evaluate quality of care. Members of the ADA Professional
 Practice Committee, an interprofessional expert committee, are responsible for
 updating the Standards of Care annually, or more frequently as warranted. For a
 detailed description of ADA standards, statements, and reports, as well as the
@@ -16,28 +14,19 @@ evidence-grading system for ADA’s clinical practice recommendations and a full
 list of Professional Practice Committee members, please refer to Introduction
 and Methodology. Readers who wish to comment on the Standards of Care are
 invited to do so at professional.diabetes.org/SOC.
-For guidelines related to screening for increased risk for type 1 diabetes, prediabe-
-tes and type 2 diabetes, and other forms of diabetes, please refer to Section 2,
-“Diagnosis and Classiﬁcation of Diabetes.” For guidelines related to screening, diag-
-nosis, and management of type 2 diabetes in youth, please refer to Section 14
+For guidelines related to screening for increased risk for type 1 diabetes, prediabetes and type 2 diabetes, and other forms of diabetes, please refer to Section 2,
+“Diagnosis and Classiﬁcation of Diabetes.” For guidelines related to screening, diagnosis, and management of type 2 diabetes in youth, please refer to Section 14
 “Children and Adolescents.”
 Recommendations
 3.1 In people with prediabetes, monitor for the development of type 2 diabetes
-at least annually; modify frequency of testing based on individual risk assess-
-ment. E
-3.2 In people with presymptomatic type 1 diabetes, monitor for disease pro-
-gression using A1C approximately every 6 months and 75-g oral glucose toler-
-ance test (i.e., fasting and 2-h plasma glucose) annually; modify frequency of
+at least annually; modify frequency of testing based on individual risk assessment. E
+3.2 In people with presymptomatic type 1 diabetes, monitor for disease progression using A1C approximately every 6 months and 75-g oral glucose tolerance test (i.e., fasting and 2-h plasma glucose) annually; modify frequency of
 monitoring based on individual risk assessment based on age, number and
 type of autoantibodies, and glycemic metrics. E
 Screening for prediabetes and type 2 diabetes risk through an assessment of risk
-factors (Table 2.5) or with an assessment tool, such as the American Diabetes As-
-sociation risk test, which can be used by either a layperson or a health care profes-
-sional (Fig. 2.2), is recommended to guide whether to perform a diagnostic test for
+factors (Table 2.5) or with an assessment tool, such as the American Diabetes Association risk test, which can be used by either a layperson or a health care professional (Fig. 2.2), is recommended to guide whether to perform a diagnostic test for
 prediabetes (Table 2.2) and type 2 diabetes (Table 2.1) (see Section 2, “Diagnosis
-and Classiﬁcation of Diabetes”). Testing high-risk adults for prediabetes is war-
-ranted because the laboratory assessment is safe and reasonable in cost. In addi-
-tion, substantial time exists before the development of type 2 diabetes and its
+and Classiﬁcation of Diabetes”). Testing high-risk adults for prediabetes is warranted because the laboratory assessment is safe and reasonable in cost. In addition, substantial time exists before the development of type 2 diabetes and its
 *A complete list of members of the American
 Diabetes Association Professional Practice Committee
 can be found at https://doi.org/10.2337/dc25-SINT.
@@ -59,20 +48,13 @@ S50
 Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
-complications during which one can inter-
-vene. Once identiﬁed, several effective
-therapeutic approaches exist that can de-
-lay type 2 diabetes in those with prediabe-
-tes with an A1C 5.7–6.4% (39–47 mmol/
+complications during which one can intervene. Once identiﬁed, several effective
+therapeutic approaches exist that can delay type 2 diabetes in those with prediabetes with an A1C 5.7–6.4% (39–47 mmol/
 mol), impaired glucose tolerance (IGT) on
 75-g oral glucose tolerance test (OGTT), or
-impaired fasting glucose (IFG). The util-
-ity of screening with A1C for prediabe-
-tes and diabetes may be limited in the
-presence of certain hemoglobinopa-
-thies and conditions that affect red
-blood cell turnover (Table 2.3). See Sec-
-tion 2, “Diagnosis and Classiﬁcation of
+impaired fasting glucose (IFG). The utility of screening with A1C for prediabetes and diabetes may be limited in the
+presence of certain hemoglobinopathies and conditions that affect red
+blood cell turnover (Table 2.3). See Section 2, “Diagnosis and Classiﬁcation of
 Diabetes,” and Section 6, “Glycemic Goals
 and Hypoglycemia,” for additional details
 on the appropriate use and limitations of
@@ -83,83 +65,57 @@ type 1 diabetes being stage 3 (Table 2.4).
 In individuals at risk for developing
 clinical type 1 diabetes, younger age
 of seroconversion (particularly under age
-3 years), the total number of diabetes-
-related autoantibodies (1), and the de-
-velopment of autoantibodies against islet
+3 years), the total number of diabetes-related autoantibodies (1), and the development of autoantibodies against islet
 antigen 2 (IA-2) have been associated
 with a more rapid progression to clinical
-type 1 diabetes. While continuous glu-
-cose monitoring can predict progression
-to overt diabetes in children with autoan-
-tibodies (2), OGTT-based metrics appear
+type 1 diabetes. While continuous glucose monitoring can predict progression
+to overt diabetes in children with autoantibodies (2), OGTT-based metrics appear
 to be better at predicting progression
-compared with continuous glucose moni-
-toring (3). The decision to perform an
-OGTT may depend on such factors as eli-
-gibility and interest for stage-speciﬁc treat-
-ments, participation in clinical research,
+compared with continuous glucose monitoring (3). The decision to perform an
+OGTT may depend on such factors as eligibility and interest for stage-speciﬁc treatments, participation in clinical research,
 availability, and the burden of testing. A
-consensus guidance provides expert rec-
-ommendations on what should be moni-
-tored and how often in people with
+consensus guidance provides expert recommendations on what should be monitored and how often in people with
 presymptomatic type 1 diabetes (4).
 LIFESTYLE BEHAVIOR CHANGE
 FOR TYPE 2 DIABETES
 PREVENTION
 Recommendations
 3.3 Refer adults with overweight or
-obesity at high risk of type 2 diabe-
-tes, as seen in the Diabetes Preven-
-tion Program (DPP), to an intensive
+obesity at high risk of type 2 diabetes, as seen in the Diabetes Prevention Program (DPP), to an intensive
 lifestyle behavior change program to
-achieve and maintain a weight reduc-
-tion of at least 7% of initial body
+achieve and maintain a weight reduction of at least 7% of initial body
 weight through healthy reduced-calorie
-diet and $150 min/week of moder-
-ate-intensity physical activity. A
+diet and $150 min/week of moderate-intensity physical activity. A
 3.4 Prescribe an eating pattern known
-to be effective in preventing type 2 dia-
-betes to individuals with prediabetes.
+to be effective in preventing type 2 dia-betes to individuals with prediabetes.
 A variety of eating patterns, such as
-Mediterranean style, intermittent fast-
-ing, and low carbohydrate, have shown
+Mediterranean style, intermittent fasting, and low carbohydrate, have shown
 beneﬁt. B
-3.5 Given the cost-effectiveness of life-
-style behavior modiﬁcation programs
+3.5 Given the cost-effectiveness of life-style behavior modiﬁcation programs
 for diabetes prevention, such diabetes
 prevention programs should be offered
 to adults at high riskof type 2 diabetes. A
 Diabetes prevention programs should
 be covered by third-party payors, and
-inconsistencies in access should be ad-
-dressed. E
+inconsistencies in access should be addressed. E
 3.6 Based on individual preference,
 certiﬁed technology-assisted diabetes
 prevention programs may be effective
 in preventing type 2 diabetes and
 should be considered. B
 The Diabetes Prevention Program
-Several major randomized controlled tri-
-als, including the Diabetes Prevention
-Program (DPP) trial (5), the Finnish Diabe-
-tes Prevention Study (DPS) (6), and the
+Several major randomized controlled trials, including the Diabetes Prevention
+Program (DPP) trial (5), the Finnish Diabetes Prevention Study (DPS) (6), and the
 Da Qing Diabetes Prevention Study (Da
-Qing study) (7), demonstrate that life-
-style/behavioral intervention with an in-
-dividualized reduced-calorie meal plan is
+Qing study) (7), demonstrate that life-style/behavioral intervention with an individualized reduced-calorie meal plan is
 highly effective in preventing or delaying
-type 2 diabetes and improving other car-
-diometabolic risk factors (such as blood
+type 2 diabetes and improving other cardiometabolic risk factors (such as blood
 pressure, lipids, and inﬂammation) (8).
-The strongest evidence for diabetes pre-
-vention in the U.S. comes from the DPP
-trial (5). The DPP demonstrated that in-
-tensive lifestyle intervention could reduce
+The strongest evidence for diabetes prevention in the U.S. comes from the DPP
+trial (5). The DPP demonstrated that intensive lifestyle intervention could reduce
 the risk of incident type 2 diabetes by
 58% over 3 years. Follow-up of three
-large trials of lifestyle intervention for dia-
-betes prevention showed sustained re-
-duction in the risk of progression to type 2
+large trials of lifestyle intervention for dia-betes prevention showed sustained reduction in the risk of progression to type 2
 diabetes: 39% reduction at 30 years in the
 Da Qing study (9), 43% reduction at 7 years
 in the Finnish DPS (6), and 34% reduction
@@ -169,10 +125,8 @@ Program Outcomes Study (DPPOS).
 The DPP lifestyle intervention was a
 goal-based intervention. All participants
 were given the same weight loss and
-physical activity goals, but individualiza-
-tion was permitted to achieve the goals
-(12). The two major goals of the DPP in-
-tensive lifestyle intervention were to
+physical activity goals, but individualization was permitted to achieve the goals
+(12). The two major goals of the DPP intensive lifestyle intervention were to
 achieve and maintain a minimum of 7%
 weight loss and to partake in 150 min of
 moderate-intensity physical activity per
@@ -182,37 +136,28 @@ in reducing the risk of incident diabetes,
 achieving the behavioral goal of at least
 150 min of physical activity per week,
 even without achieving the weight loss
-goal, reduced the incidence of type 2 dia-
-betes by 44% (13).
+goal, reduced the incidence of type 2 dia-betes by 44% (13).
 The 7% weight loss goal was selected
 because it was feasible to achieve and
-maintain and likely to lessen the risk of de-
-veloping diabetes (as well as improve
-other cardiometabolic risk factors). Partici-
-pants were encouraged to achieve the
+maintain and likely to lessen the risk of developing diabetes (as well as improve
+other cardiometabolic risk factors). Participants were encouraged to achieve the
 $7% weight loss during the ﬁrst 6 months
-of the intervention. Further analysis sug-
-gests higher beneﬁt for prevention of dia-
-betes with at least 7–10% weight loss with
-lifestyle interventions (13). The recom-
-mended pace of weight loss was 1–2
+of the intervention. Further analysis suggests higher beneﬁt for prevention of dia-betes with at least 7–10% weight loss with
+lifestyle interventions (13). The recommended pace of weight loss was 1–2
 lb/week. Calorie goals were calculated
 by estimating the daily calories needed
 to maintain the participant’s initial weight
 and subtracting 500–1,000 calories/day
 (depending on initial body weight). The
 initial focus of the nutrition intervention
-was on reducing total fat rather than cal-
-ories. After several weeks, the concepts
+was on reducing total fat rather than calories. After several weeks, the concepts
 of calorie balance and the need to restrict
 calories and fat were introduced (12).
 The goal for physical activity was selected
-to approximate at least 700 kcal/week ex-
-penditure from physical activity. For ease
+to approximate at least 700 kcal/week expenditure from physical activity. For ease
 of translation, this goal was described as
 at least 150 min of moderate-intensity
-physical activity per week, similar in in-
-tensity to brisk walking. Participants were
+physical activity per week, similar in intensity to brisk walking. Participants were
 encouraged to distribute their activity
 throughout the week with a minimum
 frequency of three times per week and
@@ -220,12 +165,9 @@ at least 10 min per session. A maximum
 of 75 min of strength training could be
 applied toward the total 150 min/week
 physical activity goal (12).
-To implement the weight loss and phys-
-ical activity goals, the DPP used an individ-
-ual model of treatment rather than a
+To implement the weight loss and physical activity goals, the DPP used an individual model of treatment rather than a
 group-based approach. This choice was
-based on a desire to intervene before par-
-ticipants had the possibility of developing
+based on a desire to intervene before participants had the possibility of developing
 diabetes or losing interest in the program.
 The individual approach also allowed for
 the tailoring of interventions to reﬂect the
@@ -246,21 +188,15 @@ motivational
 campaigns,
 and
 restart
-opportunities. The 16-session core cur-
-riculum was completed within the ﬁrst
-24 weeks of the program. It included ses-
-sions on lowering calories, increasing
-physical activity, self-monitoring, main-
-taining healthy lifestyle behaviors (such
+opportunities. The 16-session core curriculum was completed within the ﬁrst
+24 weeks of the program. It included sessions on lowering calories, increasing
+physical activity, self-monitoring, maintaining healthy lifestyle behaviors (such
 as how to choose healthy food options
-when eating out), and guidance on manag-
-ing psychological, social, and motivational
+when eating out), and guidance on managing psychological, social, and motivational
 challenges (12).
-While the DPP interventions were suc-
-cessful in preventing or delaying the onset
+While the DPP interventions were successful in preventing or delaying the onset
 of type 2 diabetes, long-term effects on
-clinically meaningful events (microvascu-
-lar and macrovascular disease) have not
+clinically meaningful events (microvascular and macrovascular disease) have not
 been established (14). However, there is
 potential beneﬁt without the risk of harm
 with these interventions.
@@ -270,30 +206,21 @@ DPP lifestyle intervention arm included a
 reduction of total fat and calories (5,12,13).
 However, evidence suggests that there is
 not an ideal percentage of calories from
-carbohydrate, protein, and fat for all peo-
-ple to prevent diabetes; therefore, macro-
-nutrient distribution should be based on
+carbohydrate, protein, and fat for all people to prevent diabetes; therefore, macronutrient distribution should be based on
 an individualized assessment of current
-eating patterns, preferences, and meta-
-bolic goals (15). Based on other trials, a va-
-riety of eating patterns (15,16) may also be
-appropriate for individuals with prediabe-
-tes (15), including Mediterranean-style and
-low-carbohydrate eating plans (17–19). Ob-
-servational studies have also shown that
+eating patterns, preferences, and metabolic goals (15). Based on other trials, a variety of eating patterns (15,16) may also be
+appropriate for individuals with prediabetes (15), including Mediterranean-style and
+low-carbohydrate eating plans (17–19). Observational studies have also shown that
 vegetarian, plant-based (may include some
 animal products), and Dietary Approaches
-to Stop Hypertension (DASH) eating pat-
-terns are associated with a lower risk of
-developing type 2 diabetes (20–23). Ev-
-idence suggests that the overall quality
+to Stop Hypertension (DASH) eating patterns are associated with a lower risk of
+developing type 2 diabetes (20–23). Evidence suggests that the overall quality
 of food consumed (as measured by the
 Healthy Eating Index, Alternative Healthy
 Eating Index, and DASH score), with an
 emphasis on whole grains, legumes,
 nuts, fruits, and vegetables and minimal
-reﬁned and processed foods, is also asso-
-ciated with a lower risk of type 2 diabetes
+reﬁned and processed foods, is also associated with a lower risk of type 2 diabetes
 (22,24,25). As is the case for those with
 diabetes, individualized medical nutrition
 therapy
@@ -303,43 +230,32 @@ Section
 “Facilitating
 Positive Health Behaviors and Well-being
 to Improve Health Outcomes,” for more
-detailed information) is effective in low-
-ering A1C in individuals diagnosed with
+detailed information) is effective in lowering A1C in individuals diagnosed with
 prediabetes (26).
 Physical Activity
 Moderate-intensity physical activity, such
 as brisk walking for 150 min/week, has
-shown beneﬁcial effects in those with pre-
-diabetes (5). Similarly, moderate-intensity
-physical activity has been shown to im-
-prove insulin sensitivity and reduce ab-
-dominal fat in children and young adults
-(27,28). Health care professionals are en-
-couraged to promote a DPP-style pro-
-gram to all individuals who have been
+shown beneﬁcial effects in those with pre-diabetes (5). Similarly, moderate-intensity
+physical activity has been shown to improve insulin sensitivity and reduce abdominal fat in children and young adults
+(27,28). Health care professionals are encouraged to promote a DPP-style program to all individuals who have been
 identiﬁed to be at an increased risk of
-type 2 diabetes. In addition to aerobic ac-
-tivity, a physical activity plan designed to
+type 2 diabetes. In addition to aerobic activity, a physical activity plan designed to
 prevent diabetes may include resistance
 training (12,29). Breaking up prolonged
 sedentary time may also be encouraged,
 as it lowers postprandial glucose levels
-(30). The effects of physical activity ap-
-pear to extend to the prevention of ges-
-tational diabetes mellitus (GDM) (31).
+(30). The effects of physical activity appear to extend to the prevention of gestational diabetes mellitus (GDM) (31).
 Sleep Characteristics Associated With
 Increased Risk of Type 2 Diabetes
 Sleep occupies approximately one-third
-of the day for most people and modu-
-lates a variety of metabolic, endocrine,
+of the day for most people and modulates a variety of metabolic, endocrine,
 and cardiovascular processes (32). The
 latest ADA-EASD consensus report on
 management of hyperglycemia highlights
 sleep as a central component in the
 management of prediabetes and type 2
 diabetes, placing it, for the ﬁrst time, on
-the same level as other lifestyle behav-
-iors (e.g., physical activity and nutrition)
+the same level as other lifestyle behaviors (e.g., physical activity and nutrition)
 (33). Sleep can be characterized using
 three key constructs: quantity, quality,
 and timing (i.e., chronotype). There is
@@ -348,20 +264,13 @@ association between sleep duration and
 type 2 diabetes incidence, with the nadir
 typically occurring at 7 h per day, with
 short (typically deﬁned as <6 h) and
-long (typically deﬁned as >9 h) sleep du-
-ration having up to a 50% increase in the
-risk of type 2 diabetes, including progres-
-sion from prediabetes (33). Sleep quality
-has recently been deﬁned as “an individ-
-ual’s self-satisfaction with all aspects of
+long (typically deﬁned as >9 h) sleep duration having up to a 50% increase in the
+risk of type 2 diabetes, including progression from prediabetes (33). Sleep quality
+has recently been deﬁned as “an individual’s self-satisfaction with all aspects of
 the sleep experience” (34,35). Poor sleep
-quality was associated with a 40–84% in-
-creased risk of developing type 2 diabe-
-tes in a meta-analysis (36). Chronotype
+quality was associated with a 40–84% increased risk of developing type 2 diabetes in a meta-analysis (36). Chronotype
 preference has been linked with many
-chronic diseases, including type 2 diabe-
-tes. For example, for those with a prefer-
-ence for evenings (i.e., going to bed late
+chronic diseases, including type 2 diabetes. For example, for those with a preference for evenings (i.e., going to bed late
 and getting up late), there was a 2.5-fold
 higher odds ratio for type 2 diabetes
 than for those with a preference for
@@ -371,9 +280,7 @@ duration and sleep sufﬁciency (37).
 Delivery and Dissemination of
 Lifestyle Behavior Change for
 Diabetes Prevention
-Because the intensive lifestyle interven-
-tion in the DPP was effective in prevent-
-ing type 2 diabetes among those at high
+Because the intensive lifestyle intervention in the DPP was effective in preventing type 2 diabetes among those at high
 risk for the disease and lifestyle behavior
 change programs for diabetes prevention
 were shown to be cost-effective, broader
@@ -382,31 +289,21 @@ behavior change programs for diabetes
 prevention with coverage by third-party
 payors ensued (38–42). Group delivery of
 DPP content in community or primary
-care settings has demonstrated the po-
-tential to reduce overall program costs
-while still producing weight loss and dia-
-betes risk reduction (43,44).
-The Centers for Disease Control and Pre-
-vention (CDC) developed the National Dia-
-betes Prevention Program (National DPP), a
-resource designed to bring such evidence-
-based lifestyle change programs for pre-
-venting type 2 diabetes to communities
+care settings has demonstrated the potential to reduce overall program costs
+while still producing weight loss and dia-betes risk reduction (43,44).
+The Centers for Disease Control and Prevention (CDC) developed the National Dia-betes Prevention Program (National DPP), a
+resource designed to bring such evidence-based lifestyle change programs for preventing type 2 diabetes to communities
 (cdc.gov/diabetes-prevention). This online
-resource includes locations of CDC-recog-
-nized diabetes prevention lifestyle change
+resource includes locations of CDC-recognized diabetes prevention lifestyle change
 programs (cdc.gov/diabetes/prevention/
 ﬁnd-a-program.html). To be eligible for
 this program, individuals must have a
 BMI in the overweight range and be at
-risk for diabetes based on laboratory test-
-ing, a previous diagnosis of GDM, or a
+risk for diabetes based on laboratory testing, a previous diagnosis of GDM, or a
 positive risk test (cdc.gov/prediabetes/
-risktest/). During the ﬁrst 4 years of im-
-plementation of the CDC’s National DPP,
+risktest/). During the ﬁrst 4 years of implementation of the CDC’s National DPP,
 36% achieved the 5% weight loss goal
-(45).The CDC has also developed the Dia-
-betes Prevention Impact Tool Kit (nccd.
+(45).The CDC has also developed the Dia-betes Prevention Impact Tool Kit (nccd.
 cdc.gov/toolkit/diabetesimpact) to help
 organizations assess the economics of
 providing or covering the National DPP
@@ -414,11 +311,9 @@ providing or covering the National DPP
 a cost-effective model, the Centers for
 Medicare & Medicaid Services expanded
 Medicare reimbursement coverage for
-the National DPP to organizations recog-
-nized by the CDC that become Medicare
+the National DPP to organizations recognized by the CDC that become Medicare
 suppliers for this service (innovation.cms.
-gov/innovation-models/medicare-diabetes-
-prevention-program). The locations of
+gov/innovation-models/medicare-diabetes-prevention-program). The locations of
 Medicare DPPs are available online at
 innovation.cms.gov/innovation-models/
 medicare-diabetes-prevention-program/
@@ -429,25 +324,19 @@ Prevention or Delay of Diabetes
 Diabetes Care Volume 48, Supplement 1, January 2025
 ©AmericanDiabetesAssociation
 
->25 kg/m2 (or BMI >23 kg/m2 if self-
-identiﬁed as Asian) and glycemic testing
+>25 kg/m2 (or BMI >23 kg/m2 if selfidentiﬁed as Asian) and glycemic testing
 consistent with prediabetes in the last
 year. Medicaid DPP is also expanding
 on a state-by-state basis.
 While CDC-recognized behavioral
-counseling programs, including Medi-
-care DPP services, have met minimum
+counseling programs, including Medicare DPP services, have met minimum
 quality standards and are reimbursed
 by many payors, lower retention rates
 have been reported for younger adults
-and racial and ethnic minoritized popu-
-lations (47). Therefore, other programs
-and modalities of behavioral counsel-
-ing for diabetes prevention may also
+and racial and ethnic minoritized populations (47). Therefore, other programs
+and modalities of behavioral counseling for diabetes prevention may also
 be appropriate and efﬁcacious based
-on individual preferences and availabil-
-ity. The use of community health work-
-ers to support DPP-like interventions
+on individual preferences and availability. The use of community health workers to support DPP-like interventions
 has been shown to be effective and
 cost-effective (48,49) (see Section 1,
 “Improving Care and Promoting Health
@@ -455,23 +344,19 @@ in Populations,” for more information).
 The use of community health workers
 may facilitate the adoption of behavior
 changes for diabetes prevention while
-bridging barriers related to social deter-
-minants of health. However, coverage
+bridging barriers related to social determinants of health. However, coverage
 by third-party payors remains limited.
 Counseling by a registered dietitian/
 nutritionist (RDN) has been shown to
 help individuals with prediabetes improve
 eating habits, increase physical activity, and
-achieve 7–10% weight loss (15,50–52). In-
-dividualized medical nutrition therapy (see
+achieve 7–10% weight loss (15,50–52). Individualized medical nutrition therapy (see
 Section 5, “Facilitating Positive Health
 Behaviors and Well-being to Improve
 Health Outcomes,” for more detailed
-information) is also effective in improv-
-ing glycemia in individuals diagnosed
+information) is also effective in improving glycemia in individuals diagnosed
 with prediabetes (26,50). Furthermore,
-trials involving medical nutrition ther-
-apy for adults with prediabetes found
+trials involving medical nutrition therapy for adults with prediabetes found
 signiﬁcant reductions in weight, waist
 circumference, and glycemia (23,26).
 Individuals with prediabetes can beneﬁt
@@ -479,36 +364,25 @@ from referral to an RDN for individualized
 medical nutrition therapy upon diagnosis
 and at regular intervals throughout their
 treatment plan (51,53). Other health care
-professionals, such as pharmacists and dia-
-betes care and education specialists, may
+professionals, such as pharmacists and dia-betes care and education specialists, may
 also be considered for diabetes prevention
 efforts (53,54).
-Technology-assisted programs may ef-
-fectively deliver a DPP-like intervention
+Technology-assisted programs may effectively deliver a DPP-like intervention
 (55–58). A digital diabetes prevention
 program improved cardiovascular risk at
 4 months but not at 12 months (59).
 Such technology-assisted programs may
 deliver content through smartphones,
 web-based applications, and telehealth
-and may be an acceptable and efﬁca-
-cious option to bridge barriers, particu-
-larly for individuals with low income
+and may be an acceptable and efﬁcacious option to bridge barriers, particularly for individuals with low income
 and/or in rural locations; however, not
-all technology-assisted programs are ef-
-fective (55,60–62). The CDC Diabetes
+all technology-assisted programs are effective (55,60–62). The CDC Diabetes
 Prevention Recognition Program (DPRP)
-(cdc.gov/diabetes/prevention/requirements-
-recognition.htm) certiﬁes technology-
-assisted modalities as effective vehicles
-for DPP-based interventions; such pro-
-grams must use an approved curricu-
-lum, include interaction with a coach,
-and attain the DPP outcomes of partici-
-pation, physical activity reporting, and
+(cdc.gov/diabetes/prevention/requirementsrecognition.htm) certiﬁes technology-assisted modalities as effective vehicles
+for DPP-based interventions; such programs must use an approved curriculum, include interaction with a coach,
+and attain the DPP outcomes of participation, physical activity reporting, and
 weight loss. Health care professionals
-should consider referring adults with pre-
-diabetes to certiﬁed technology-assisted
+should consider referring adults with pre-diabetes to certiﬁed technology-assisted
 programs.
 PHARMACOLOGIC INTERVENTIONS
 TO DELAY TYPE 2 DIABETES
@@ -526,54 +400,37 @@ diabetes mellitus. A
 3.8 Long-term use of metformin may
 be associated with vitamin B12 deﬁ-
 ciency; consider periodic assessment
-of vitamin B12 level in metformin-
-treated individuals, especially in those
-with anemia or peripheral neuropa-
-thy. B
+of vitamin B12 level in metformintreated individuals, especially in those
+with anemia or peripheral neuropathy. B
 Because weight loss through behavior
 changes in nutrition and physical activity
 may not be sufﬁcient on their own and
 can be difﬁcult to maintain long term (10),
-some people at high risk of type 2 diabe-
-tes may beneﬁt from additional support
-and pharmacotherapeutic options. Vari-
-ous pharmacologic agents used to treat di-
-abetes have been evaluated for diabetes
-prevention. Metformin, a-glucosidase in-
-hibitors, incretin receptor agonists (e.g.,
-liraglutide and semaglutide), thiazolidine-
-diones, and insulin have been shown to
+some people at high risk of type 2 diabetes may beneﬁt from additional support
+and pharmacotherapeutic options. Various pharmacologic agents used to treat diabetes have been evaluated for diabetes
+prevention. Metformin, a-glucosidase inhibitors, incretin receptor agonists (e.g.,
+liraglutide and semaglutide), thiazolidinediones, and insulin have been shown to
 lower the incidence of diabetes in speciﬁc
 populations (63–68), whereas diabetes
 prevention was not seen with nateglinide
 (69).
-In the DPP, weight loss was an impor-
-tant factor in reducing the risk of pro-
-gression, with every kilogram of weight
+In the DPP, weight loss was an important factor in reducing the risk of progression, with every kilogram of weight
 loss conferring a 16% reduction in risk
-of progression over 3.2 years (13). In in-
-dividuals with previous history of GDM,
+of progression over 3.2 years (13). In individuals with previous history of GDM,
 the risk of type 2 diabetes increased by
-18% for every 1 unit BMI above the pre-
-conception baseline (70). Several medi-
-cations evaluated for weight loss (e.g.,
+18% for every 1 unit BMI above the preconception baseline (70). Several medications evaluated for weight loss (e.g.,
 orlistat, phentermine and topiramate,
 liraglutide, semaglutide, and tirzepatide)
-have been shown to decrease the inci-
-dence of type 2 diabetes in those with
+have been shown to decrease the incidence of type 2 diabetes in those with
 prediabetes (68,71–73).
 Studies of other pharmacologic agents
 have shown some efﬁcacy in diabetes
-prevention with valsartan or testoster-
-one (74,75) but no efﬁcacy in preventing
-diabetes with ramipril or anti-inﬂamma-
-tory drugs (75–78). Vitamin D therapy
+prevention with valsartan or testosterone (74,75) but no efﬁcacy in preventing
+diabetes with ramipril or anti-inﬂammatory drugs (75–78). Vitamin D therapy
 has recently been advocated by the U.S.
 Endocrine Society to prevent progression
 of high-risk prediabetes to type 2 diabetes
-in adults (79). Three randomized con-
-trolled trials have been designed and con-
-ducted to test whether vitamin D therapy
+in adults (79). Three randomized controlled trials have been designed and conducted to test whether vitamin D therapy
 in combination with lifestyle modiﬁcation
 reduces the risk of developing diabetes in
 adults with high-risk prediabetes (i.e., IGT
@@ -585,21 +442,16 @@ the Vitamin D and Type 2 Diabetes (D2d)
 study in the U.S., with 2,423 participants;
 and the Diabetes Prevention with Active
 Vitamin D (DPVD) study in Japan, with
-1,256 participants (80–82). Although vita-
-min D therapy modestly reduced the risk
+1,256 participants (80–82). Although vitamin D therapy modestly reduced the risk
 of developing diabetes compared with the
 placebo to a nearly identical degree in all
-three trials, none of the results of the indi-
-vidual studies were statistically signiﬁcant
+three trials, none of the results of the individual studies were statistically signiﬁcant
 (reportedly due to insufﬁcient power).
-Subsequently, several meta-analyses re-
-lated to these (and other smaller) studies
+Subsequently, several meta-analyses related to these (and other smaller) studies
 have suggested a modest potential beneﬁt
 in speciﬁc populations (83,84). However,
-there are several concerns and uncertain-
-ties regarding recommending widespread
-vitamin D therapy for adults with high-
-risk prediabetes. 1) The recommended
+there are several concerns and uncertainties regarding recommending widespread
+vitamin D therapy for adults with high-risk prediabetes. 1) The recommended
 vitamin D dose is unclear. The included
 trials used varying dosages of vitamin D
 that were higher than the recommended
@@ -613,32 +465,25 @@ S53
 and 800 IU for those older than 70 years).
 Due to this variability, it is not possible to
 recommend a speciﬁc vitamin D dosage
-for diabetes prevention. 2) The beneﬁt-to-
-risk ratio of vitamin D therapy for high-risk
+for diabetes prevention. 2) The beneﬁt-torisk ratio of vitamin D therapy for high-risk
 prediabetes remains uncertain. Although
 there was no evidence of safety concerns
-with vitamin D therapy in study partici-
-pants with prediabetes, the numbers of
+with vitamin D therapy in study participants with prediabetes, the numbers of
 adults included in these studies are small
-compared with the potentially many mil-
-lions of adults with prediabetes in the U.S.
+compared with the potentially many millions of adults with prediabetes in the U.S.
 and globally who may have risk of adverse
 events if treated with unspeciﬁed doses
 of vitamin D without monitoring blood
 25-hydroxy vitamin D levels. In light of
 these and other issues, further research
-is warranted to better deﬁne the popu-
-lation characteristics and determine the
+is warranted to better deﬁne the population characteristics and determine the
 dose and clinical pathway of vitamin D
 therapy for diabetes prevention.
-No pharmacologic agent has been ap-
-proved by the U.S. Food and Drug Admin-
-istration for prevention of type 2 diabetes.
+No pharmacologic agent has been approved by the U.S. Food and Drug Administration for prevention of type 2 diabetes.
 The risk versus beneﬁt of each medication
 in support of person-centered goals must
 be weighed in addition to cost and burden
-of administration. Additionally, pharmaco-
-logic interventions must be long-term
+of administration. Additionally, pharmacologic interventions must be long-term
 because of the waning of effect after
 stopping the medication.
 Metformin
@@ -646,8 +491,7 @@ Metformin has the most safety data as
 a pharmacologic therapy for diabetes
 prevention (85). Metformin was overall
 less effective than lifestyle modiﬁcation
-in the DPP, though group differences at-
-tenuated over time in the DPPOS (11),
+in the DPP, though group differences attenuated over time in the DPPOS (11),
 and metformin may be cost-saving over a
 10-year period (40). In the DPP, metformin
 was as effective as lifestyle modiﬁcation in
@@ -655,37 +499,28 @@ participants with BMI $35 kg/m2 and in
 younger participants aged 25–44 years
 (5). In individuals with a history of GDM in
 the DPP, metformin and intensive lifestyle
-modiﬁcation led to an equivalent 50% re-
-duction in diabetes risk (86). Both inter-
-ventions remained highly effective during
+modiﬁcation led to an equivalent 50% reduction in diabetes risk (86). Both interventions remained highly effective during
 a 10-year follow-up period (87). By the
-time of the 15-year follow-up (DPPOS), ex-
-ploratory analyses demonstrated that par-
-ticipants with a higher baseline fasting
+time of the 15-year follow-up (DPPOS), exploratory analyses demonstrated that participants with a higher baseline fasting
 glucose ($110 mg/dL [$6 mmol/L] vs.
 95–109 mg/dL [5.3–5.9 mmol/L]), those with
 a higher A1C (6.0–6.4% [42–46 mmol/mol]
-vs. <6.0% [<42 mmol/mol]), and individ-
-uals with a history of GDM (vs. individuals
+vs. <6.0% [<42 mmol/mol]), and individuals with a history of GDM (vs. individuals
 without a history of GDM) experienced
 higher risk reductions with metformin,
 identifying subgroups of participants that
 may beneﬁt the most from metformin
 (88). In the Indian Diabetes Prevention
 Program (IDPP-1), metformin and lifestyle
-intervention reduced diabetes risk simi-
-larly at 30 months; however, the lifestyle
+intervention reduced diabetes risk similarly at 30 months; however, the lifestyle
 intervention in IDPP-1 was less intensive
-than that in the DPP (89). Based on ﬁnd-
-ings from the DPP, metformin should be
+than that in the DPP (89). Based on ﬁndings from the DPP, metformin should be
 recommended as an option for high-risk
 individuals (e.g., younger individuals, those
 with history of GDM, or those with BMI
 $35 kg/m2).
 Decreased vitamin B12 levels are a
-known consequence of long-term treat-
-ment with metformin (90). Periodic as-
-sessment of vitamin B12 level in those
+known consequence of long-term treatment with metformin (90). Periodic assessment of vitamin B12 level in those
 taking metformin chronically should be
 considered to check for possible deﬁ-
 ciency, especially in those receiving a
@@ -704,46 +539,34 @@ ciency (<200 pg/mL [<150 pmol/L]) noted
 at 4–5 years of treatment. A person who
 has been taking metformin for more than
 4 years or is at risk for vitamin B12 deﬁ-
-ciency for other reasons (e.g., vegan die-
-tary pattern, previous gastric/small bowel
+ciency for other reasons (e.g., vegan dietary pattern, previous gastric/small bowel
 surgery) should be monitored for vitamin
 B12 deﬁciency annually (94).
 PREVENTION OF VASCULAR
 DISEASE AND MORTALITY
 Recommendations
 3.9 Prediabetes is associated with
-heightened cardiovascular risk; there-
-fore, screening for and treatment of
-modiﬁable risk factors for cardiovascu-
-lar disease are suggested. B
+heightened cardiovascular risk; therefore, screening for and treatment of
+modiﬁable risk factors for cardiovascular disease are suggested. B
 3.10 Statin therapy may increase the
 risk of type 2 diabetes in people at
-high risk of developing type 2 diabe-
-tes. In such individuals, glucose status
-should be monitored regularly and di-
-abetes prevention approaches rein-
-forced. It is not recommended that
+high risk of developing type 2 diabetes. In such individuals, glucose status
+should be monitored regularly and diabetes prevention approaches reinforced. It is not recommended that
 statins be avoided or discontinued for
 this adverse effect. B
 3.11 In people with a history of stroke
 and evidence of insulin resistance and
-prediabetes, pioglitazone may be con-
-sidered to lower the risk of stroke or
+prediabetes, pioglitazone may be considered to lower the risk of stroke or
 myocardial infarction. However, this
 beneﬁt needs to be balanced with the
 increased risk of weight gain, edema,
-and fractures. A Lower doses may mit-
-igate the risk of adverse effects but
+and fractures. A Lower doses may mitigate the risk of adverse effects but
 may be less effective. C
 People with prediabetes often have other
-cardiovascular risk factors, including hy-
-pertension and dyslipidemia (95), and are
+cardiovascular risk factors, including hypertension and dyslipidemia (95), and are
 at increased risk for cardiovascular disease
-(96,97). Evaluation for tobacco use and re-
-ferral for tobacco cessation should be part
-of routine care for those at risk for diabe-
-tes. Of note, the years immediately follow-
-ing smoking cessation may represent a
+(96,97). Evaluation for tobacco use and referral for tobacco cessation should be part
+of routine care for those at risk for diabetes. Of note, the years immediately following smoking cessation may represent a
 time of increased risk for diabetes (98,99),
 and individuals should be monitored
 for diabetes development and receive
@@ -752,36 +575,27 @@ for diabetes prevention as described in
 this section. See Section 5, “Facilitating
 Positive Health Behaviors and Well-being
 to Improve Health Outcomes,” for more
-detailed information. The lifestyle inter-
-ventions for weight loss in study popula-
-tions at risk for type 2 diabetes have
+detailed information. The lifestyle interventions for weight loss in study populations at risk for type 2 diabetes have
 shown a reduction in cardiovascular risk
 factors and the need for medications used
 to treat these cardiovascular risk factors
 (100,101). The lifestyle intervention in the
-Da Qing study was associated with lower-
-ing cardiovascular disease and mortality
+Da Qing study was associated with lowering cardiovascular disease and mortality
 at 23 and 30 years of observational
-follow-up (7,9). Treatment goals and ther-
-apies for hypertension and dyslipidemia in
+follow-up (7,9). Treatment goals and therapies for hypertension and dyslipidemia in
 the primary and secondary prevention of
 cardiovascular disease for people with
 prediabetes should be based on their level
 of cardiovascular risk. Increased vigilance
 is warranted to identify and treat these
-and other cardiovascular disease risk fac-
-tors (102). Statin use increases risk of dia-
-betes (103–105). In the DPP, statin use was
-associated with greater diabetes risk irre-
-spective of the treatment group (pooled
-hazard ratio [HR] [95% CI] for incident dia-
-betes 1.36 [1.17–1.58]) (104). In trials of
+and other cardiovascular disease risk factors (102). Statin use increases risk of dia-betes (103–105). In the DPP, statin use was
+associated with greater diabetes risk irrespective of the treatment group (pooled
+hazard ratio [HR] [95% CI] for incident dia-betes 1.36 [1.17–1.58]) (104). In trials of
 primary and secondary prevention of
 cardiovascular disease, cardiovascular
 and mortality beneﬁts of statin therapy
 exceed the risk of diabetes (106,107),
-suggesting a highly favorable beneﬁt-to-
-harm balance with statin therapy. Hence,
+suggesting a highly favorable beneﬁt-toharm balance with statin therapy. Hence,
 discontinuation of statins due to concerns
 S54
 Prevention or Delay of Diabetes
@@ -791,8 +605,7 @@ Diabetes Care Volume 48, Supplement 1, January 2025
 of diabetes risk is not recommended in this
 population.
 Cardiovascular outcome trials in people
-without diabetes also inform risk reduc-
-tion potential in people without diabetes
+without diabetes also inform risk reduction potential in people without diabetes
 at increased cardiometabolic risk (see
 Section 10, “Cardiovascular Disease and
 Risk Management,” for more details).
@@ -800,14 +613,12 @@ The IRIS (Insulin Resistance Intervention
 after Stroke) trial of people with a recent
 (<6 months) stroke or transient ischemic
 attack, without diabetes but with insulin
-resistance (as deﬁned by a HOMA of in-
-sulin resistance index of $3.0), evaluated
+resistance (as deﬁned by a HOMA of insulin resistance index of $3.0), evaluated
 pioglitazone (goal dose of 45 mg daily)
 compared with placebo. At 4.8 years, the
 risk of stroke or myocardial infarction, as
 well as the risk of diabetes, was lower in
-the pioglitazone group than in the pla-
-cebo group; weight gain, edema, and
+the pioglitazone group than in the placebo group; weight gain, edema, and
 fractures were higher in the pioglitazone
 treatment group (108–110). Lower doses
 may mitigate the adverse effects but may
@@ -817,36 +628,25 @@ Recommendations
 3.12 In adults with overweight or
 obesity at high risk of type 2 diabetes,
 care goals should include weight loss
-and maintenance, minimizing the pro-
-gression of hyperglycemia, and atten-
-tion to cardiovascular risk. B
+and maintenance, minimizing the progression of hyperglycemia, and attention to cardiovascular risk. B
 3.13 Pharmacotherapy (e.g., for weight
-management, minimizing the progres-
-sion of hyperglycemia, and cardiovas-
-cular risk reduction) should be con-
-sidered to support person-centered
+management, minimizing the progression of hyperglycemia, and cardiovascular risk reduction) should be considered to support person-centered
 care goals. B
-3.14 More intensive preventive ap-
-proaches should be considered in indi-
-viduals who are at particularly high risk
+3.14 More intensive preventive approaches should be considered in individuals who are at particularly high risk
 of progression to diabetes, including
 individuals with BMI $35 kg/m2,
 those at higher glucose levels (e.g.,
 fasting plasma glucose 110–125 mg/dL
-[6.1–6.9 mmol/L], 2-h postchallenge glu-
-cose 173–199 mg/dL [9.6–11.0 mmol/L],
+[6.1–6.9 mmol/L], 2-h postchallenge glucose 173–199 mg/dL [9.6–11.0 mmol/L],
 and A1C $6.0% [$42 mmol/mol]),
-and individuals with a history of gesta-
-tional diabetes mellitus. A
+and individuals with a history of gestational diabetes mellitus. A
 Individualized risk-to-beneﬁt ratio should
 be considered in screening, intervention,
 and monitoring to lower the risk of type 2
 diabetes and associated comorbidities.
 Multiple factors, including age, BMI, and
 other comorbidities, may inﬂuence the
-risk of progression to diabetes and life-
-time risk of complications (112,113). Pre-
-diabetes is associated with increased
+risk of progression to diabetes and lifetime risk of complications (112,113). Pre-diabetes is associated with increased
 cardiovascular
 disease
 and
@@ -855,18 +655,14 @@ mortality
 of attending to cardiovascular risk in this
 population. However, the new diagnosis
 of prediabetes in older adults (aged
->70 years) is less relevant for progres-
-sion to diabetes, because regression to
-normoglycemia or death was more fre-
-quent than progression to diabetes in
+>70 years) is less relevant for progression to diabetes, because regression to
+normoglycemia or death was more frequent than progression to diabetes in
 the Atherosclerosis Risk in Communities
 (ARIC) study (113).
-In the DPP, which enrolled high-risk indi-
-viduals with IGT, elevated fasting glucose,
+In the DPP, which enrolled high-risk individuals with IGT, elevated fasting glucose,
 and elevated BMI, the crude incidence of
 diabetes within the placebo group was
-11 cases per 100 person-years, with a cu-
-mulative 3-year incidence of diabetes of
+11 cases per 100 person-years, with a cumulative 3-year incidence of diabetes of
 29% (5). Characteristics of individuals in
 the DPP/DPPOS who were at particularly
 high risk of progression to diabetes (crude
@@ -889,42 +685,30 @@ lower progression to diabetes over 6 years:
 and 8% of those with IFG (113).
 Thus, it is important to individualize the
 risk-to-beneﬁt ratio of intervention and
-consider person-centered goals. Risk mod-
-els have generally found a higher beneﬁt
+consider person-centered goals. Risk models have generally found a higher beneﬁt
 of the intervention in those at highest risk
-(13). Diabetes prevention trials and obser-
-vational studies highlight key principles
+(13). Diabetes prevention trials and observational studies highlight key principles
 that may guide person-centered goals. In
-the DPP, which enrolled a high-risk popu-
-lation meeting criteria for overweight or
-obesity, weight loss was an important me-
-diator of diabetes prevention or delay,
+the DPP, which enrolled a high-risk population meeting criteria for overweight or
+obesity, weight loss was an important mediator of diabetes prevention or delay,
 with greater metabolic beneﬁt seen with
 greater weight loss (13,114). In the DPP/
 DPPOS, progression to diabetes, duration
 of diabetes, and mean level of glycemia
-were important determinants of the de-
-velopment of microvascular complications
+were important determinants of the development of microvascular complications
 (11). Achieving normal glucose regulation,
 even once, during the DPP was associated
 with a lower risk of diabetes and lower
-risk of microvascular complications irre-
-spective of the treatment arm (115). Ob-
-servational follow-up of the Da Qing study
+risk of microvascular complications irrespective of the treatment arm (115). Observational follow-up of the Da Qing study
 also showed that regression from IGT to
 normal glucose tolerance or remaining
 with IGT rather than progressing to type 2
-diabetes at the end of the 6-year interven-
-tion trial resulted in signiﬁcantly lower risk
-of cardiovascular disease and microvascu-
-lar disease over 30 years (116).
-Pharmacotherapy for weight manage-
-ment and cardiovascular risk reduction
+diabetes at the end of the 6-year intervention trial resulted in signiﬁcantly lower risk
+of cardiovascular disease and microvascular disease over 30 years (116).
+Pharmacotherapy for weight management and cardiovascular risk reduction
 (see Section 10, “Cardiovascular Disease
 and Risk Management,” for more details)
-can be considered to support individual-
-ized person-centered goals, with more in-
-tensive preventive approaches considered
+can be considered to support individualized person-centered goals, with more intensive preventive approaches considered
 in individuals at high risk of progression.
 PREVENTION OR DELAY OF
 SYMPTOMATIC TYPE 1 DIABETES
@@ -932,34 +716,23 @@ Lifestyle and Type 1 Diabetes
 Progression
 Observational studies suggest that in
 those with islet autoantibodies, factors
-that may increase b-cell demand, includ-
-ing less physical activity (117), higher gly-
-cemic index (118), and total sugar intake
+that may increase b-cell demand, including less physical activity (117), higher glycemic index (118), and total sugar intake
 (119), are associated with progression to
 clinical diabetes. Similar associations have
-not been seen in the development of auto-
-antibodies. In The Environmental Determi-
-nants of Diabetes in the Young (TEDDY)
+not been seen in the development of autoantibodies. In The Environmental Determinants of Diabetes in the Young (TEDDY)
 longitudinal study, daily minutes spent
 in moderate to vigorous physical activity
-were associated with a reduced risk of pro-
-gression to type 1 diabetes in children
-5–15 years of age with multiple islet auto-
-antibodies (HR 0.92 [95% CI 0.86–0.99] per
-10-min increase; P = 0.021) (117). In the Di-
-abetes Autoimmunity Study in the Young
-(DAISY), in children with islet autoantibod-
-ies, progression to type 1 diabetes was as-
-sociated with higher glycemic index (HR
+were associated with a reduced risk of progression to type 1 diabetes in children
+5–15 years of age with multiple islet autoantibodies (HR 0.92 [95% CI 0.86–0.99] per
+10-min increase; P = 0.021) (117). In the Diabetes Autoimmunity Study in the Young
+(DAISY), in children with islet autoantibodies, progression to type 1 diabetes was associated with higher glycemic index (HR
 2.20 [95% CI 1.17–4.15]) and total sugar
 intake (HR 1.75 [95% CI 1.07–2.85])
 (118,119). In nonobese diabetic mice, an
 animal model for the development of type 1
 diabetes, sustained high-glucose drinking
-signiﬁcantly aggravated islet inﬂamma-
-tion and accelerated the onset of type 1
-diabetes (120). Lifestyle interventions fo-
-cusing on such factors in those with
+signiﬁcantly aggravated islet inﬂammation and accelerated the onset of type 1
+diabetes (120). Lifestyle interventions focusing on such factors in those with
 diabetesjournals.org/care
 Prevention or Delay of Diabetes
 S55
@@ -970,13 +743,10 @@ not yet been reported.
 Pharmacologic Interventions to
 Delay Symptomatic Type 1 Diabetes
 Recommendation
-3.15 Teplizumab-mzwv infusion to de-
-lay the onset of symptomatic type 1 di-
-abetes (stage 3) should be discussed
+3.15 Teplizumab-mzwv infusion to delay the onset of symptomatic type 1 diabetes (stage 3) should be discussed
 with selected individuals aged $8 years
 with stage 2 type 1 diabetes.Treatment
-should be in a setting with appropri-
-ately trained personnel. B
+should be in a setting with appropriately trained personnel. B
 Teplizumab, a CD3-directed humanized
 monoclonal antibody engineered to have
 decreased Fc receptor binding, has been
@@ -984,10 +754,8 @@ approved to delay the onset of stage 3
 type 1 diabetes in people 8 years of age
 and older with stage 2 type 1 diabetes
 based in part on the results of a single
-trial in relatives of people with type 1 di-
-abetes (121). In this study, 44 individuals
-were randomized to a 14-day course of te-
-plizumab and 32 to placebo. The median
+trial in relatives of people with type 1 diabetes (121). In this study, 44 individuals
+were randomized to a 14-day course of teplizumab and 32 to placebo. The median
 time to stage 3 type 1 diabetes diagnosis
 was 48.4 months in the teplizumab group
 and 24.4 months in the placebo group.
@@ -996,8 +764,7 @@ participants who received teplizumab
 and 23 (72%) participants who received
 placebo (HR 0.41 [95% CI 0.22–0.78]). In
 prespeciﬁed analyses, the presence of
-HLA-DR4, absence of HLA-DR3, and ab-
-sence of anti-zinc transporter 8 antibody
+HLA-DR4, absence of HLA-DR3, and absence of anti-zinc transporter 8 antibody
 predicted response to teplizumab (HR
 0.20 [95% CI 09.0.45], 0.18 [0.07–0.45],
 and 0.07 [0.02–0.26], respectively). The
@@ -1005,12 +772,10 @@ most common adverse reactions were
 transient lymphopenia (73%) followed
 by rash (36%).
 Numerous clinical studies are being
-conducted to test methods for prevent-
-ing or delaying the onset of stage 3
+conducted to test methods for preventing or delaying the onset of stage 3
 type 1 diabetes in those with evidence
 of autoimmunity without symptoms or
-for delaying loss of insulin secretory ca-
-pacity after onset of stage 3, some with
+for delaying loss of insulin secretory capacity after onset of stage 3, some with
 promising results (see ClinicalTrials.gov
 and TrialNet.org).
 References
@@ -1023,9 +788,7 @@ glucose monitoring predicts progression to diabetes
 in autoantibody positive children. J Clin Endocrinol
 Metab 2019;104:3337–3344
 3. Ylescupidez A, Speake C, Pietropaolo SL, et al.
-OGTT metrics surpass continuous glucose moni-
-toring data for T1D prediction in multiple-
-autoantibody-positive individuals. J Clin Endocrinol
+OGTT metrics surpass continuous glucose monitoring data for T1D prediction in multipleautoantibody-positive individuals. J Clin Endocrinol
 Metab 2023;109:57–67
 4. Phillip M, Achenbach P, Addala A, et al.
 Consensus guidance for monitoring individuals
@@ -1041,8 +804,7 @@ diabetes by lifestyle intervention: follow-up of the
 Finnish Diabetes Prevention Study. Lancet 2006;
 368:1673–1679
 7. Li G, Zhang P, Wang J, et al. Cardiovascular
-mortality, all-cause mortality, and diabetes in-
-cidence after lifestyle intervention for people with
+mortality, all-cause mortality, and diabetes incidence after lifestyle intervention for people with
 impaired glucose tolerance in the Da Qing Diabetes
 Prevention Study: a 23-year follow-up study. Lancet
 Diabetes Endocrinol 2014;2:474–480
@@ -1065,9 +827,7 @@ Endocrinol
 weight loss in the Diabetes Prevention Program
 Outcomes Study. Lancet 2009;374:1677–1686
 11. Diabetes Prevention Program Research Group.
-Long-term effects of lifestyle intervention or met-
-formin on diabetes development and micro-
-vascular complications over 15-year follow-up: the
+Long-term effects of lifestyle intervention or metformin on diabetes development and microvascular complications over 15-year follow-up: the
 Diabetes Prevention Program Outcomes Study.
 Lancet Diabetes Endocrinol 2015;3:866–875
 12. Diabetes Prevention Program (DPP) Research
@@ -1112,8 +872,7 @@ eating pattern for type 2 diabetes prevention and
 treatment: efﬁcacy, mechanisms, and practical
 considerations. Adv Nutr 2021;12:2045–2055
 21. Lee Y, Park K. Adherence to a vegetarian diet
-and diabetes risk: a systematic review and meta-
-analysis of observational studies. Nutrients 2017;
+and diabetes risk: a systematic review and meta-analysis of observational studies. Nutrients 2017;
 9:603
 22. Qian F, Liu G, Hu FB, Bhupathiraju SN, Sun Q.
 Association between plant-based dietary patterns
@@ -1127,8 +886,7 @@ P,
 Maiorino
 MI,
 Bellastella G, Panagiotakos D, Giugliano D. Which
-diet for prevention of type 2 diabetes? A meta-
-analysis of prospective studies. Endocrine 2014;
+diet for prevention of type 2 diabetes? A meta-analysis of prospective studies. Endocrine 2014;
 47:107–116
 24. Yau JW, Thor SM, Ramadas A. Nutritional
 strategies in prediabetes: a scoping review of
@@ -1150,15 +908,12 @@ meta-analysis. Pediatrics 2014;133:e163–e174
 dose and diabetes risk in overweight and obese
 children: a randomized controlled trial. JAMA
 2012;308:1103–1112
-29. Dai X, Zhai L, Chen Q, et al. Two-year-
-supervised resistance training prevented dia-
-betes incidence in people with prediabetes: a
+29. Dai X, Zhai L, Chen Q, et al. Two-yearsupervised resistance training prevented dia-betes incidence in people with prediabetes: a
 randomised control trial. Diabetes Metab Res
 Rev 2019;35:e3143
 30. Thorp AA, Kingwell BA, Sethi P, Hammond L,
 Owen N, Dunstan DW. Alternating bouts of sitting
-and standing attenuate postprandial glucose res-
-ponses. Med Sci Sports Exerc 2014;46:2053–2061
+and standing attenuate postprandial glucose responses. Med Sci Sports Exerc 2014;46:2053–2061
 31. Russo LM, Nobles C, Ertel KA, Chasan-Taber
 L,Whitcomb BW. Physical activity interventions in
 pregnancy and risk of gestational diabetes
@@ -1181,8 +936,7 @@ Association for the Study of Diabetes (EASD).
 Diabetes Care 2022;45:2753–2786
 34. Mostafa SA, Mena SC, Antza C, Balanos G,
 Nirantharakumar K, Tahrani AA. Sleep behaviours
-and associated habits and the progression of pre-
-diabetes to type 2 diabetes mellitus in adults: a
+and associated habits and the progression of pre-diabetes to type 2 diabetes mellitus in adults: a
 systematic review and meta-analysis. Diab Vasc
 Dis Res 2022;19:14791641221088824
 35. Nelson KL, Davis JE, Corbett CF. Sleep
@@ -1190,8 +944,7 @@ quality: an evolutionary concept analysis. Nurs
 Forum 2022;57:144–151
 36. Anothaisintawee T, Reutrakul S, Van Cauter
 E, Thakkinstian A. Sleep disturbances compared
-to traditional risk factors for diabetes de-
-velopment: systematic review and meta-analysis.
+to traditional risk factors for diabetes development: systematic review and meta-analysis.
 Sleep Med Rev 2016;30:11–24
 37. Merikanto I, Lahti T, Puolijoki H, et al.
 Associations of chronotype and sleep with
@@ -1204,8 +957,7 @@ with impaired glucose tolerance. Ann Intern Med
 2005;142:323–332
 39. Chen F, Su W, Becker SH, et al. Clinical and
 economic impact of a digital, remotely-delivered
-intensive behavioral counseling program on Medi-
-care
+intensive behavioral counseling program on Medicare
 beneﬁciaries
 at
 risk
@@ -1218,8 +970,7 @@ Prevention
 Program
 Research
 Group. The 10-year cost-effectiveness of lifestyle
-intervention or metformin for diabetes pre-
-vention: an intent-to-treat analysis of the DPP/
+intervention or metformin for diabetes prevention: an intent-to-treat analysis of the DPP/
 DPPOS. Diabetes Care 2012;35:723–730
 41. Alva ML, Hoerger TJ, Jeyaraman R, Amico P,
 Rojas-Smith L. Impact of the YMCA of the USA
@@ -1230,21 +981,17 @@ on
 Medicare
 spending and utilization. Health Aff (Millwood)
 2017;36:417–424
-42. Zhou X, Siegel KR, Ng BP, et al. Cost-
-effectiveness of diabetes prevention interventions
-targeting high-risk individuals and whole po-
-pulations: a systematic review. Diabetes Care
+42. Zhou X, Siegel KR, Ng BP, et al. Cost-effectiveness of diabetes prevention interventions
+targeting high-risk individuals and whole populations: a systematic review. Diabetes Care
 2020;43:1593–1616
 43. Balk EM, Earley A, Raman G, Avendano EA,
 Pittas AG, Remington PL. Combined diet and
 physical activity promotion programs to prevent
 type 2 diabetes among persons at increased risk:
-a systematic review for the Community Pre-
-ventive Services Task Force. Ann Intern Med
+a systematic review for the Community Preventive Services Task Force. Ann Intern Med
 2015;163:437–451
 44. Ackermann RT, Kang R, Cooper AJ, et al.
-Effect on health care expenditures during nation-
-wide implementation of the Diabetes Prevention
+Effect on health care expenditures during nationwide implementation of the Diabetes Prevention
 Program as a health insurance beneﬁt. Diabetes
 Care 2019;42:1776–1783
 45. Ely EK, Gruss SM, Luman ET, et al. A national
@@ -1265,8 +1012,7 @@ program, 2012–2017. Diabetes Care 2020;43:
 Interventions Engaging Community Health Workers,
 2016. Accessed 7 August 2024. Available from
 https://www.thecommunityguide.org/ﬁndings/
-diabetes-prevention-interventions-engaging-
-community-health-workers
+diabetes-prevention-interventions-engagingcommunity-health-workers
 49. Zare H, Delgado P, Spencer M, et al. Using
 community health workers to address barriers to
 participation and retention in Diabetes Prevention
@@ -1292,8 +1038,7 @@ prediabetes and type 2 diabetes. J Acad Nutr Diet
 53. Powers MA, Bardsley JK, Cypress M, et al.
 Diabetes self-management education and support
 in adults with type 2 diabetes: a consensus report
-of the American Diabetes Association, the Asso-
-ciation of Diabetes Care & Education Specialists,
+of the American Diabetes Association, the Association of Diabetes Care & Education Specialists,
 the Academy of Nutrition and Dietetics,the American
 Academy of Family Physicians, the American
 Academy of PAs, the American Association of
@@ -1306,8 +1051,7 @@ Diabetes Spectr 2018;31:320–323
 technology-assisted interventions for diabetes
 prevention. Curr Diab Rep 2017;17:107
 56. Bian RR, Piatt GA, Sen A, et al. The effect of
-technology-mediated diabetes prevention inter-
-ventions on weight: a meta-analysis. J Med
+technology-mediated diabetes prevention interventions on weight: a meta-analysis. J Med
 Internet Res 2017;19:e76
 57. Moin T, Damschroder LJ, AuYoung M, et al.
 Results from a trial of an online Diabetes
@@ -1351,8 +1095,7 @@ glucose tolerance. N Engl J Med 2011;364:
 65. Gerstein HC, Yusuf S, Bosch J, et al. Effect of
 rosiglitazone on the frequency of diabetes in
 patients with impaired glucose tolerance or
-impaired fasting glucose: a randomised con-
-trolled trial. Lancet 2006;368:1096–1105
+impaired fasting glucose: a randomised controlled trial. Lancet 2006;368:1096–1105
 66. le Roux CW, Astrup A, Fujioka K, et al. 3 years
 of liraglutide versus placebo for type 2 diabetes risk
 reduction and weight management in individuals
@@ -1360,8 +1103,7 @@ with prediabetes: a randomised, double-blind trial.
 Lancet 2017;389:1399–1409
 67. Chiasson JL, Josse RG, Gomis R, Hanefeld M,
 Karasik A, Laakso M. Acarbose for prevention of
-type 2 diabetes mellitus: the STOP-NIDDM ran-
-domised trial. Lancet 2002;359:2072–2077
+type 2 diabetes mellitus: the STOP-NIDDM randomised trial. Lancet 2002;359:2072–2077
 68. Wilding JPH, Batterham RL, Calanna S, et al.
 Once-weekly semaglutide in adults with overweight
 or obesity. N Engl J Med 2021;384:989–1002
@@ -1391,8 +1133,7 @@ obesity. N Engl J Med 2022;387:205–216
 74. Wittert G, Bracken K, Robledo KP, et al.
 Testosterone treatment to prevent or revert type 2
 diabetes in men enrolled in a lifestyle programme
-(T4DM): a randomised, double-blind, placebo-
-controlled, 2-year, phase 3b trial. Lancet Diabetes
+(T4DM): a randomised, double-blind, placebo-controlled, 2-year, phase 3b trial. Lancet Diabetes
 Endocrinol 2021;9:32–45
 75. McMurray JJ, Holman RR, Haffner SM, et al.
 Effect of valsartan on the incidence of diabetes
@@ -1435,8 +1176,7 @@ type 2 diabetes: DPVD randomised controlled trial
 in Japanese population. BMJ 2022;377:e066222
 83. Pittas AG, Kawahara T, Jorde R, et al.Vitamin
 D and risk for type 2 diabetes in people with
-prediabetes: a systematic review and meta-
-analysis of individual participant data from 3
+prediabetes: a systematic review and meta-analysis of individual participant data from 3
 randomized clinical trials. Ann Intern Med 2023;
 176:355–363
 84. Shah VP, Nayfeh T, Alsawaf Y, et al. A
@@ -1461,8 +1201,7 @@ Diabetes Prevention Program outcomes study
 10-year follow-up. J Clin Endocrinol Metab
 2015;100:1646–1653
 88. Diabetes Prevention Program Research Group.
-Long-term effects of metformin on diabetes pre-
-vention: identiﬁcation of subgroups that beneﬁted
+Long-term effects of metformin on diabetes prevention: identiﬁcation of subgroups that beneﬁted
 most in the Diabetes Prevention Program and
 Diabetes Prevention Program Outcomes Study.
 Diabetes Care 2019;42:601–608
@@ -1549,8 +1288,7 @@ diabetes:
 a
 network
 meta-analysis.
-Pharma-
-coepidemiol Drug Saf 2016;25:1131–1149
+Pharmacoepidemiol Drug Saf 2016;25:1131–1149
 104. Crandall JP, Mather K, Rajpathak SN, et al.
 Statin use and risk of developing diabetes: results
 from the Diabetes Prevention Program. BMJ
@@ -1573,8 +1311,7 @@ with
 pairwise,
 network,
 and
-dose-
-response meta-analyses. BMJ 2021;374:n1537
+dose-response meta-analyses. BMJ 2021;374:n1537
 108. Kernan WN, Viscoli CM, Furie KL, et al.
 Pioglitazone after ischemic stroke or transient
 ischemic attack. N Engl J Med 2016;374:1321–1331
@@ -1625,27 +1362,23 @@ secondary analysis of the 30 year Da Qing
 Diabetes Prevention Outcome Study. Diabetologia
 2021;64:1279–1287
 117. Liu X, Johnson SB, Lynch KF, et al. Physical
-activity and the development of islet auto-
-immunity and type 1 diabetes in 5- to 15-year-old
+activity and the development of islet autoimmunity and type 1 diabetes in 5- to 15-year-old
 children followed in the TEDDY study. Diabetes
 Care 2023;46:1409–1416
 118. Lamb MM, Yin X, Barriga K, et al. Dietary
-glycemic index, development of islet auto-
-immunity, and subsequent progression to type 1
+glycemic index, development of islet autoimmunity, and subsequent progression to type 1
 diabetes in young children. J Clin Endocrinol
 Metab 2008;93:3936–3942
 119. Lamb MM, Frederiksen B, Seifert JA, Kroehl
 M, Rewers M, Norris JM. Sugar intake is
-associated with progression from islet auto-
-immunity to type 1 diabetes: the Diabetes
+associated with progression from islet autoimmunity to type 1 diabetes: the Diabetes
 Autoimmunity Study in the Young. Diabetologia
 2015;58:2027–2034
 120. Li X, Wang L, Meng G, et al. Sustained high
 glucose intake accelerates type 1 diabetes in
 NOD mice. Front Endocrinol (Lausanne) 2022;13:
 1037822
-121. Herold KC, Bundy BN, Long SA, et al. An anti-
-CD3 antibody, teplizumab, in relatives at risk for
+121. Herold KC, Bundy BN, Long SA, et al. An anti-CD3 antibody, teplizumab, in relatives at risk for
 type 1 diabetes. N Engl J Med 2019;381:603–613
 S58
 Prevention or Delay of Diabetes
