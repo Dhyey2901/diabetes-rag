@@ -31,7 +31,9 @@ ingest.py  ──  TOC-based page extraction (PyMuPDF)
 data/clean/  ──  19 Markdown files, one per ADA chapter
     │
     ▼
-chunk.py  ──  sliding-window chunker  →  index/chunks.jsonl  (912 chunks)
+chunk.py  ──  sliding-window chunker  →  index/chunks.jsonl  (893 chunks)
+    │        (chunk.py now also contains an experimental recommendation-aware
+    │         chunker, not used to build the index above — see Evaluation)
     │
     ├──────────────────────────────────────┐
     ▼                                      ▼
@@ -95,23 +97,35 @@ BM25Okapi sparse index             fastembed MiniLM-L6-v2
 
 84-question gold set with answerable/unanswerable split (`data/eval/gold_diabetes_80.json`):
 
-| Metric | Score |
-| --- | --- |
-| Answerable accuracy | **86.7%** |
-| Correct abstention rate | 58.3% |
-| Overall accuracy | 76.2% |
-| Avg retrieval confidence | 0.66 |
-| Avg answer relevance | 0.50 |
+| Metric | Original evaluator | Refusal-aware evaluator |
+| --- | --- | --- |
+| Overall accuracy | 88.10% | 72.62% |
+| Answerable accuracy | 83.33% | 61.67% |
+| Unanswerable accuracy | 100% | 100% |
+| False positive rate | 0% | 0% |
 
-**Strong categories:** cardiovascular risk, care coordination, education, lifestyle, monitoring, technology, weight management.
+### Evaluation methodology and limitations
 
-**Known limitation — abstention on out-of-scope queries:** Questions containing diabetes-adjacent terminology (e.g., drug dosing questions) trigger high retrieval confidence even when the specific answer isn't in the guidelines. Fixing this requires a query intent classifier or stricter cross-encoder reranker upstream of generation.
+**Why two numbers.** The original evaluator (`src/evaluate_gold.py`) scores any non-abstained answer by keyword/number overlap with the gold answer. It never checks whether the answer text is itself a refusal — a sentence like "the passage does not provide information about X, so I cannot answer this question" often shares enough vocabulary with the question (and therefore the gold answer) to clear the relevance threshold and get scored CORRECT despite answering nothing. An audit found 13 of the 50 answers the original evaluator marked CORRECT were disguised refusals of exactly this kind.
+
+`src/refusal_detection.py` + `src/evaluate_gold_v2.py` add a conservative, additive check for this one failure mode. They don't modify `evaluate_gold.py` (kept intact for historical comparison) and don't touch unanswerable-question scoring, which is unaffected (100% accuracy / 0% false positives either way).
+
+**The 72.62% figure is itself still provisional.** Two further experimental audit tools go looking for problems the refusal-aware evaluator doesn't catch:
+
+- `src/clinical_correctness_audit.py` — narrowly-scoped, source-cited checks for specific contradiction patterns (recommendation-polarity reversals, adult/pediatric or type-1/type-2 population mismatches, statin-intensity/LDL-threshold confusion, vaccination age-band reversals).
+- `src/scope_audit.py` — checks whether an answer actually addresses the question's requested action, population, and clinical indication, rather than a different-but-plausible-sounding adjacent recommendation (e.g. an SGLT2-inhibitor answer about ASCVD when the question asked about CKD).
+
+Both are deliberately conservative: a question outside their hand-curated registry returns `INSUFFICIENT_EVIDENCE` rather than a guess, so a `PASS` or `INSUFFICIENT_EVIDENCE` result is *not* confirmation that an answer is correct — only a `FLAG_FOR_REVIEW` / `TOPIC_MISMATCH` result is actionable. Neither tool changes any evaluation label; each only writes a separate report under `results/audit/` for manual review. A follow-up root-cause trace (`results/audit/root_cause_trace.md`) found the largest systemic issue is cross-population retrieval contamination — pediatric-chapter content being retrieved and used to answer adult-framed questions — confirmed via verbatim text matches in multiple cases.
+
+**Known limitation — abstention on out-of-scope queries:** Questions containing diabetes-adjacent terminology (e.g., drug dosing questions) trigger high retrieval confidence even when the specific answer isn't in the guidelines. Fixing this requires a query intent classifier or stricter cross-encoder reranker upstream of generation. (This is now largely handled for the specific categories in the gold set by the safety gate in `src/qa.py`, which checks query intent *before* retrieval.)
 
 Run it yourself:
 
 ```bash
-python src/evaluate_gold.py        # full 84 questions
-python src/evaluate_gold.py 20     # quick 20-question sample
+python src/evaluate_gold.py                   # original evaluator, full 84 questions
+python src/evaluate_gold.py 20                 # quick 20-question sample
+python -m src.generate_clinical_audit_report   # clinical-correctness audit report
+python -m src.generate_scope_audit_report       # scope audit report
 ```
 
 ---
@@ -175,19 +189,25 @@ diabetes-rag/
 │   ├── clean/                    # 19 Markdown chapter files
 │   └── eval/gold_diabetes_80.json
 ├── index/
-│   ├── chunks.jsonl              # 912 chunks with section metadata
-│   ├── bm25.pkl                  # Serialised BM25 index
-│   ├── embeddings.npy            # L2-normalised MiniLM embeddings (912 × 384)
+│   ├── chunks.jsonl              # 893 chunks with section metadata
+│   ├── bm25.pkl                  # Serialised BM25 index (not committed)
+│   ├── embeddings.npy            # L2-normalised MiniLM embeddings (893 × 384, not committed)
 │   └── meta.jsonl
 ├── src/
 │   ├── ingest.py                 # PDF → Markdown (TOC page-based)
-│   ├── chunk.py                  # Sliding-window chunker
+│   ├── chunk.py                  # Experimental recommendation-aware chunker
+│   │                              #   (NOT the chunker used to build index/ above — see Evaluation)
 │   ├── bm25.py                   # BM25 index builder
 │   ├── embed_index.py            # fastembed dense index builder
 │   ├── retrieve.py               # Hybrid retriever (BM25 + dense + RRF + MMR)
-│   ├── qa.py                     # QA pipeline (retrieval → LLM → QAResult)
-│   ├── evaluate_gold.py          # Gold-set evaluator
+│   ├── qa.py                     # QA pipeline (retrieval → LLM → QAResult) + safety gate
+│   ├── evaluate_gold.py          # Original gold-set evaluator
+│   ├── evaluate_gold_v2.py       # Refusal-aware evaluator (additive, see Evaluation)
+│   ├── refusal_detection.py      # Disguised-refusal detector used by evaluate_gold_v2
+│   ├── clinical_correctness_audit.py  # Experimental contradiction-detection audit
+│   ├── scope_audit.py            # Experimental question/answer scope-match audit
 │   └── web_ui.py                 # Flask app + streaming + metrics dashboard
+├── results/audit/                # Reports from the experimental audit tools above
 ├── .env.example
 ├── render.yaml                   # Render deployment config
 ├── Procfile
