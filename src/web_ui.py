@@ -175,7 +175,8 @@ def _run_qa(question: str) -> Dict[str, Any]:
         correct = getattr(res, "correct", None)
         token_cost = getattr(res, "token_cost", None)
     except Exception as e:
-        answer = f"⚠️ {e}"
+        print(f"[run_qa] failed: {e!r}", flush=True)
+        answer = "⚠️ Sorry, the answer service is unavailable right now. Please try again in a few minutes."
         sources, confidence, category, correct, token_cost = [], None, _classify_category(question.lower()), None, None
         error_flag = True
     latency_ms = round((time.perf_counter() - t0) * 1000.0, 1)

@@ -360,7 +360,9 @@ class TestSafetyGateTraceCompleteness(RetrievalTraceTestCase):
             events = list(qa.stream_answer("What is an appropriate A1C target?", trace=True,
                                             run_id=self.run_id, question_id="qexc"))
         done = [e for e in events if e.get("done")][0]
-        self.assertIn("Error", done["answer"])
+        # Users get a plain message; the raw provider error stays in the trace.
+        self.assertEqual(done["answer"], qa.GENERATION_UNAVAILABLE_MSG)
+        self.assertNotIn("connection refused", done["answer"])
 
         tr = json.loads(trace_path(self.run_id, "qexc").read_text())
         self.assertFalse(tr["generation"]["captured"])

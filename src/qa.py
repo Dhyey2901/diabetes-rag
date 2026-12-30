@@ -26,6 +26,9 @@ OLLAMA_MODEL       = os.getenv("OLLAMA_MODEL", "mistral")
 # Hard cap on each LLM call so one slow free-tier request can't hang the app.
 LLM_TIMEOUT_S      = float(os.getenv("LLM_TIMEOUT_S", "45"))
 USE_CLOUD          = bool(OPENROUTER_API_KEY)
+GENERATION_UNAVAILABLE_MSG = (
+    "Sorry, the answer service is unavailable right now. Please try again in a few minutes."
+)
 
 TOP_K              = int(os.getenv("GEN_TOPK", "4"))
 CONF_ABSTAIN       = float(os.getenv("CONF_ABSTAIN", "0.35"))
@@ -495,7 +498,10 @@ def stream_answer(query: str, top_k: int = TOP_K, model: str = "", *,
         _safe_emit_trace(tr, run_id, question_id, lambda t: t.update(
             generation={"captured": False, "skipped_reason": f"generation_exception: {e}",
                         "abstained": False, "support_overlap": None}))
-        yield _done(f"[Error: {e}]", [], False)
+        # Log the real error for the operator; show users a plain message
+        # instead of a raw provider error (which can include account details).
+        print(f"[stream_answer] generation failed: {e!r}", flush=True)
+        yield _done(GENERATION_UNAVAILABLE_MSG, [], False)
         return
 
     raw = "".join(collected).strip()
