@@ -21,8 +21,10 @@ from .retrieval_trace import TRACE_SCHEMA_VERSION, write_trace
 load_dotenv()
 
 OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY", "")
-OPENROUTER_MODEL   = os.getenv("OPENROUTER_MODEL", "google/gemma-4-26b-a4b-it:free")
+OPENROUTER_MODEL   = os.getenv("OPENROUTER_MODEL", "openrouter/free")
 OLLAMA_MODEL       = os.getenv("OLLAMA_MODEL", "mistral")
+# Hard cap on each LLM call so one slow free-tier request can't hang the app.
+LLM_TIMEOUT_S      = float(os.getenv("LLM_TIMEOUT_S", "45"))
 USE_CLOUD          = bool(OPENROUTER_API_KEY)
 
 TOP_K              = int(os.getenv("GEN_TOPK", "4"))
@@ -114,8 +116,9 @@ def _cloud_chat(messages: List[Dict[str, str]]) -> str:
         api_key=OPENROUTER_API_KEY,
         base_url=_OPENROUTER_BASE,
         default_headers={"HTTP-Referer": _REFERER},
+        timeout=LLM_TIMEOUT_S, max_retries=1,
     )
-    for attempt in range(4):
+    for attempt in range(2):
         try:
             completion = client.chat.completions.create(
                 model=OPENROUTER_MODEL,
@@ -125,9 +128,9 @@ def _cloud_chat(messages: List[Dict[str, str]]) -> str:
             )
             return (completion.choices[0].message.content or "").strip()
         except RateLimitError:
-            if attempt == 3:
+            if attempt == 1:
                 raise
-            time.sleep(2 ** attempt * 5)  # 5s, 10s, 20s
+            time.sleep(5)
 
 
 def _ollama_chat(messages: List[Dict[str, str]]) -> str:
@@ -455,6 +458,7 @@ def stream_answer(query: str, top_k: int = TOP_K, model: str = "", *,
                 api_key=OPENROUTER_API_KEY,
                 base_url=_OPENROUTER_BASE,
                 default_headers={"HTTP-Referer": _REFERER},
+                timeout=LLM_TIMEOUT_S, max_retries=1,
             )
             stream = client.chat.completions.create(
                 model=OPENROUTER_MODEL, messages=msgs,
